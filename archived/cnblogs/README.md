@@ -1,29 +1,29 @@
 # 博客园热榜
 
-> 更新时间：2026-11-30 09:07:53
+> 更新时间：2026-11-30 18:17:16
 
 ## 最新帖子
 
-1. [SimdPaddleOCR 2.2：删掉 5 万行代码以后，它反而更快了](https://www.cnblogs.com/sdcb/p/23817355/20261128-simdpaddleocr-2-2)
-2. [【高等数学】最小二乘法](https://www.cnblogs.com/he-zhidan/p/23822464)
-3. [18 个开源 Agent 记忆项目 2026 全景对比与选型矩阵](https://www.cnblogs.com/aifrontiers/p/23814120)
-4. [[深度学习] Agent应用开发的基础技术与实现方法](https://www.cnblogs.com/luohenyueji/p/23822297)
-5. [拒绝单点失败：基于有限状态机（FSM）的 10 级降级链路架构设计与实现](https://www.cnblogs.com/anye1991/p/23821920)
-6. [Aspire 17：先算三笔账，再谈升级](https://www.cnblogs.com/shanyou/p/23820090)
-7. [一行 JSON 就能打崩一个服务：入站 Schema 校验的必要性、代价与 C# 示例](https://www.cnblogs.com/hnzhengfy/p/23793245/JsonSchema)
-8. [基于 .NET 11 深入理解 ThreadPool](https://www.cnblogs.com/eventhorizon/p/23819911)
-9. [【轻量化复刻大模型 / KIMI K3】MoonViT-V2 视觉通路交互式演示](https://www.cnblogs.com/rossiXYZ/p/23746165)
-10. [如何基于 uv 构建 JupyterLab 工作流](https://www.cnblogs.com/xiaoniu142857/p/23819672)
-11. [AI时代我对程序员未来的思考](https://www.cnblogs.com/xuld/p/23819506)
-12. [为什么越来越多人用Sa-Token？](https://www.cnblogs.com/12lisu/p/23818860)
-13. [GPS 模块怎么用：NMEA 语句怎么读、度分怎么换算成度、校验和怎么验，以及 GNSS、IMU 和轮子怎么融合出位置](https://www.cnblogs.com/zw-awa/p/23818734)
-14. [Antigravity 进阶工作流全解：从 Rules、Plan、Grill-me 到双模型接力、Swarm 与动态工作流](https://www.cnblogs.com/iwanc/p/23814667)
-15. [Redis 明明有 10GB 数据，fork 为什么一瞬间就完成了？](https://www.cnblogs.com/leikooo/p/23818156)
-16. [three.js/WebGL实现3D风电场运维 之 风机状态与检修工单](https://www.cnblogs.com/yeyunfei/p/23665238/threejs-webgl-3d-wind-turbine-maintenance)
-17. [26. 随机访问O(1)！ArkTS动态数组ArrayList实战](https://www.cnblogs.com/halfcode/p/23817584)
-18. [提示词工程实践——从给人像贴胡子说起](https://www.cnblogs.com/zhenl/p/23817460)
-19. [我让 AI 读了我的数据库，它编出一个不存在的外键](https://www.cnblogs.com/Y9931666/p/23817383)
-20. [Redis 核心机制 | 冷门但好用的管理命令](https://www.cnblogs.com/hugogoos/p/23811400)
+1. [WPF-通用数采上位机](https://www.cnblogs.com/wuyabaibsd/p/23829139)
+2. [Qdrant 实战学习指南](https://www.cnblogs.com/zjdxr-up/p/23827895)
+3. [手把手教你：Tokenizer 静默截断，模型只看到你以为的三分之二｜AI工程师踩坑实录·第二季第1篇](https://www.cnblogs.com/dawudexiaowu/p/23827821)
+4. [随想，用于判断图像中图形是否为立体图形的猜想](https://www.cnblogs.com/reasa/p/23827726)
+5. [CAN 总线怎么用：帧里的 ID 为什么既是身份又是优先级，位定时和总线负载怎么算，三个节点怎么互通，以及 CAN FD、ISO-TP 和 UDS 各管什么](https://www.cnblogs.com/zw-awa/p/23826884)
+6. [Polhem.Chat：Avalonia 与 Blazor 的 AI 聊天组件](https://www.cnblogs.com/jeff-tsai/p/23826380/polhem-chat)
+7. [杀疯了！agent-device帮AI操控应用，多端验证本地也能跑](https://www.cnblogs.com/jinjiangongzuoshi/p/23825769)
+8. [用现代 C# 13/14 与 .NET 10 重塑 Avalonia Markdown 渲染引擎：从 174 倍加速到 99% 内存分配削减的工程实战](https://www.cnblogs.com/token-ai/p/23825700)
+9. [上周热点回顾（11.23-11.29）](https://www.cnblogs.com/cmt/p/23825525)
+10. [语法3 - 代码规范](https://www.cnblogs.com/CCCsuper/p/23825450)
+11. [消息队列怎么保证消费不重复？](https://www.cnblogs.com/codigger/p/23824602)
+12. [Redis 核心机制 | 客户端高级话题](https://www.cnblogs.com/hugogoos/p/23814477)
+13. [百度地图视角动画 ViewAnimation：按关键帧做飞行和环绕](https://www.cnblogs.com/map-3d-vis/p/23822895)
+14. [ARTS 1129：快慢指针定位链表入环口、SQL Agent 加索引反变慢与做 Agent 靠评测磨细节](https://www.cnblogs.com/leikooo/p/23822832)
+15. [干货分享｜带你手把手搭建专属 AI 自习室，根据你教案精准问答](https://www.cnblogs.com/guoxiaoyu/p/23822819)
+16. [DTO、VO、PO 到底要不要拆？这场 Java 分层之争，今天一次讲透](https://www.cnblogs.com/zrui-xyu/p/23822827)
+17. [SimdPaddleOCR 2.2：删掉 5 万行代码以后，它反而更快了](https://www.cnblogs.com/sdcb/p/23817355/20261128-simdpaddleocr-2-2)
+18. [【高等数学】最小二乘法](https://www.cnblogs.com/he-zhidan/p/23822464)
+19. [18 个开源 Agent 记忆项目 2026 全景对比与选型矩阵](https://www.cnblogs.com/aifrontiers/p/23814120)
+20. [[深度学习] Agent应用开发的基础技术与实现方法](https://www.cnblogs.com/luohenyueji/p/23822297)
 
 ## 精华帖子
 
@@ -50,9 +50,9 @@
 
 ## 48 小时阅读排行
 
-1. [17 天，改名 3 次、停服 7 天：个人主体做小程序，红线都在这](https://www.cnblogs.com/shenchuanchao/p/23780278/individual-mini-program-red-lines-17-days-3-renames-7-days-suspension)
-2. [你有没有好奇过 Linux 定时任务如何实现的？](https://www.cnblogs.com/leikooo/p/23810623)
-3. [记录SQL Server 遭入侵：从 OPENROWSET 读文件到 xp_cmdshell，再到窃取云凭证](https://www.cnblogs.com/allen0118/p/23810243)
-4. [OAuth2 + OIDC 跨平台登录：一套 .NET 库接入各家账号](https://www.cnblogs.com/jeff-tsai/p/23810048/polhem-oauth2-oidc)
-5. [用 DispatchProxy 实现动态代理和拦截器](https://www.cnblogs.com/taotaoi/p/23692874)
-6. [AI时代我对程序员未来的思考](https://www.cnblogs.com/xuld/p/23819506)
+1. [SimdPaddleOCR 2.2：删掉 5 万行代码以后，它反而更快了](https://www.cnblogs.com/sdcb/p/23817355/20261128-simdpaddleocr-2-2)
+2. [AI时代我对程序员未来的思考](https://www.cnblogs.com/xuld/p/23819506)
+3. [用现代 C# 13/14 与 .NET 10 重塑 Avalonia Markdown 渲染引擎：从 174 倍加速到 99% 内存分配削减的工程实战](https://www.cnblogs.com/token-ai/p/23825700)
+4. [18 个开源 Agent 记忆项目 2026 全景对比与选型矩阵](https://www.cnblogs.com/aifrontiers/p/23814120)
+5. [基于 .NET 11 深入理解 ThreadPool](https://www.cnblogs.com/eventhorizon/p/23819911)
+6. [为什么越来越多人用Sa-Token？](https://www.cnblogs.com/12lisu/p/23818860)

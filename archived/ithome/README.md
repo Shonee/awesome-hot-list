@@ -1,18 +1,18 @@
 # IT之家热榜
 
-> 更新时间：2026-11-30 09:08:18
+> 更新时间：2026-11-30 18:17:50
 
 ## 日榜
 
-1. [张朝阳：“有点庆幸”搜狐没做大模型，这个钱是烧不完的](https://www.ithome.com/1/034/083.htm)
-2. [曝华为 Pura X Max 阔折叠手机销量突破 125 万台，标准版领先典藏版近 10 万台](https://www.ithome.com/1/034/147.htm)
-3. [《黑神话：悟空》制作人冯骥：无论如何论证 AI 给普通人赋能，人类智力的总稀缺性都大大下降](https://www.ithome.com/1/034/049.htm)
-4. [Telegram CEO 杜罗夫敦促苹果用户尽快更新 iOS 系统，称网络攻击风险正在扩大](https://www.ithome.com/1/034/153.htm)
-5. [爱玛科技官宣加入华为“鸿图计划”，启动开源鸿蒙在产品端的规模化搭载计划](https://www.ithome.com/1/034/076.htm)
-6. [12 月新机曝光：含 vivo S70 系列、小米 18、华为 nova 17 系列、荣耀 X90 Pro Max 等](https://www.ithome.com/1/034/230.htm)
-7. [重返中国市场！《愤怒的小鸟：经典归来》上架苹果 App Store，预计 12 月 30 日推出](https://www.ithome.com/1/034/070.htm)
-8. [消息称小米 REDMI Turbo 6 Max 搭载 7 英寸 2K 屏、天玑 9 系处理器](https://www.ithome.com/1/034/210.htm)
-9. [吉利星越 L PLUS 官宣 12 月 6 日上市，预售 15.77 万元起](https://www.ithome.com/1/034/194.htm)
-10. [微信鸿蒙版 App 获 8.0.24.37 尝鲜升级，多人通话接入 Call Service Kit（通话服务）](https://www.ithome.com/1/034/063.htm)
-11. [开发者将《CS 1.6》游戏移植到 AutoCAD，支持 Dust 2、机器人对战](https://www.ithome.com/1/034/205.htm)
-12. [微信输入法 iOS 版 TestFlight 更新 4.0.2 版本，支持语音免跳转模式输入](https://www.ithome.com/1/034/081.htm)
+1. [12 月新机曝光：含 vivo S70 系列、小米 18、华为 nova 17 系列、荣耀 X90 Pro Max 等](https://www.ithome.com/1/034/230.htm)
+2. [吉利星越 L PLUS 官宣 12 月 6 日上市，预售 15.77 万元起](https://www.ithome.com/1/034/194.htm)
+3. [消息称小米 REDMI Turbo 6 Max 搭载 7 英寸 2K 屏、天玑 9 系处理器](https://www.ithome.com/1/034/210.htm)
+4. [开发者将《CS 1.6》游戏移植到 AutoCAD，支持 Dust 2、机器人对战](https://www.ithome.com/1/034/205.htm)
+5. [鸿蒙一亿感恩有礼活动被不法分子盯上，博主曝光“积分兑华为手机手表”骗局](https://www.ithome.com/1/034/365.htm)
+6. [网易 UU 远程悄悄更新免费版权益，新增支持不限分辨率、防窥模式功能](https://www.ithome.com/1/034/361.htm)
+7. [消息称高通下一代旗舰芯片 SM8A75 内存规格倒退：不再支持 LPDDR6](https://www.ithome.com/1/034/360.htm)
+8. [曝小米 18 Fold 中折叠手机最新销量约 12.61 万台：首搭玄戒 O3、后置徕卡三摄，10999 元起](https://www.ithome.com/1/034/287.htm)
+9. [全球最轻 iOS 设备？新项目让苹果第七代 iPod nano 吃上初代 iPhone OS 到 iOS 10](https://www.ithome.com/1/034/256.htm)
+10. [韩国“满分状元”作弊全过程曝光：微型摄像头拍题、生成式 AI 解题，衣服上还有微型显示屏看答案](https://www.ithome.com/1/034/385.htm)
+11. [返回舱成功着陆，神舟二十三号载人飞行任务取得圆满成功](https://www.ithome.com/1/034/246.htm)
+12. [消息称小米要自己建 5C 充电桩，工厂实物图同步曝光](https://www.ithome.com/1/034/403.htm)

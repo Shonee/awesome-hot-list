@@ -1,16 +1,16 @@
 # 雪球热榜
 
-> 更新时间：2026-11-30 09:08:23
+> 更新时间：2026-11-30 18:18:00
 
 ## 热门话题
 
-1. [机器人板块大涨，宇树科技20cm涨停](https://xueqiu.com/hot_event/536411)
-2. [大奇迹日！创业板指大涨超10%](https://xueqiu.com/hot_event/536407)
-3. [国常会：加力发挥“国家队”稳市作用](https://xueqiu.com/hot_event/536399)
-4. [高股息红利股走弱，中国神华大跌](https://xueqiu.com/hot_event/536346)
-5. [半导体设备板块拉升，强一股份大涨](https://xueqiu.com/hot_event/536334)
-6. [华为算力链反复走强，拓维信息二连板](https://xueqiu.com/hot_event/536319)
-7. [猪肉股展开调整，金新农跌停](https://xueqiu.com/hot_event/536324)
-8. [算力芯片概念延续强势，云天励飞领涨](https://xueqiu.com/hot_event/536314)
-9. [贵金属板块再走强，四川黄金领涨](https://xueqiu.com/hot_event/536040)
-10. [化工板块异动拉升，泸天化涨停](https://xueqiu.com/hot_event/536019)
+1. [A股11月收官，科创50涨超22%](https://xueqiu.com/hot_event/537087)
+2. [半导体设备板块走强，全筑股份五连板](https://xueqiu.com/hot_event/536953)
+3. [物理AI概念走强，凡拓数创大涨](https://xueqiu.com/hot_event/536976)
+4. [CPO概念活跃，光迅科技触及涨停](https://xueqiu.com/hot_event/536955)
+5. [贵州茅台中期拟分红超320亿元](https://xueqiu.com/hot_event/536984)
+6. [PCB概念延续反弹，华正新材涨停](https://xueqiu.com/hot_event/536959)
+7. [今起执行，融资保证金比例降至80%](https://xueqiu.com/hot_event/536948)
+8. [机器人板块大涨，宇树科技20cm涨停](https://xueqiu.com/hot_event/536411)
+9. [大奇迹日！创业板指大涨超10%](https://xueqiu.com/hot_event/536407)
+10. [国常会：加力发挥“国家队”稳市作用](https://xueqiu.com/hot_event/536399)
