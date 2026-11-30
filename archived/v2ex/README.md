@@ -1,6 +1,6 @@
 # V2EX热榜
 
-> 更新时间：2026-11-30 02:33:13
+> 更新时间：2026-11-30 09:08:37
 
 ## 热门主题
 
@@ -10,7 +10,7 @@
 4. [Claude 付完款就弹 kyc～](https://www.v2ex.com/t/1260687)
 5. [mac 有必要更新系统吗](https://www.v2ex.com/t/1260701)
 6. [想知道现在大学软件工程专业还教编程吗](https://www.v2ex.com/t/1260719)
-7. [现在买年费 google ai pro 值吗？](https://www.v2ex.com/t/1260688)
-8. [我用 agy 和 codex cli , 我如何一个问题让他们两个来回讨论? 现在是 来回 paste 好累](https://www.v2ex.com/t/1260689)
-9. [折腾了半天 Jellyfin 动漫刮削，发现我要看的动漫直接 B 站就能搜到，而且还不用会员直接就能看](https://www.v2ex.com/t/1260691)
+7. [我用 agy 和 codex cli , 我如何一个问题让他们两个来回讨论? 现在是 来回 paste 好累](https://www.v2ex.com/t/1260689)
+8. [折腾了半天 Jellyfin 动漫刮削，发现我要看的动漫直接 B 站就能搜到，而且还不用会员直接就能看](https://www.v2ex.com/t/1260691)
+9. [现在买年费 google ai pro 值吗？](https://www.v2ex.com/t/1260688)
 10. [iPhone 上小火箭里的节点不可用，在 WIN 电脑端却可用，这是为什么](https://www.v2ex.com/t/1260661)

@@ -1,29 +1,29 @@
 # 博客园热榜
 
-> 更新时间：2026-11-30 02:32:28
+> 更新时间：2026-11-30 09:07:53
 
 ## 最新帖子
 
-1. [Aspire 17：先算三笔账，再谈升级](https://www.cnblogs.com/shanyou/p/23820090)
-2. [一行 JSON 就能打崩一个服务：入站 Schema 校验的必要性、代价与 C# 示例](https://www.cnblogs.com/hnzhengfy/p/23793245/JsonSchema)
-3. [基于 .NET 11 深入理解 ThreadPool](https://www.cnblogs.com/eventhorizon/p/23819911)
-4. [【轻量化复刻大模型 / KIMI K3】MoonViT-V2 视觉通路交互式演示](https://www.cnblogs.com/rossiXYZ/p/23746165)
-5. [如何基于 uv 构建 JupyterLab 工作流](https://www.cnblogs.com/xiaoniu142857/p/23819672)
-6. [AI时代我对程序员未来的思考](https://www.cnblogs.com/xuld/p/23819506)
-7. [为什么越来越多人用Sa-Token？](https://www.cnblogs.com/12lisu/p/23818860)
-8. [GPS 模块怎么用：NMEA 语句怎么读、度分怎么换算成度、校验和怎么验，以及 GNSS、IMU 和轮子怎么融合出位置](https://www.cnblogs.com/zw-awa/p/23818734)
-9. [Antigravity 进阶工作流全解：从 Rules、Plan、Grill-me 到双模型接力、Swarm 与动态工作流](https://www.cnblogs.com/iwanc/p/23814667)
-10. [Redis 明明有 10GB 数据，fork 为什么一瞬间就完成了？](https://www.cnblogs.com/leikooo/p/23818156)
-11. [three.js/WebGL实现3D风电场运维 之 风机状态与检修工单](https://www.cnblogs.com/yeyunfei/p/23665238/threejs-webgl-3d-wind-turbine-maintenance)
-12. [26. 随机访问O(1)！ArkTS动态数组ArrayList实战](https://www.cnblogs.com/halfcode/p/23817584)
-13. [提示词工程实践——从给人像贴胡子说起](https://www.cnblogs.com/zhenl/p/23817460)
-14. [我让 AI 读了我的数据库，它编出一个不存在的外键](https://www.cnblogs.com/Y9931666/p/23817383)
-15. [Redis 核心机制 | 冷门但好用的管理命令](https://www.cnblogs.com/hugogoos/p/23811400)
-16. [控制百度地图视野：setCenter、setZoom、panTo、flyTo 和 setViewport](https://www.cnblogs.com/map-3d-vis/p/23816979)
-17. [纯 Go 底层实战：百万级 GeoIP 内存索引与 nftables 无锁热切换设计](https://www.cnblogs.com/anye1991/p/23814526)
-18. [企业级 npm 私服安全治理实践：从依赖瘦身、dist-tags 陷阱到元数据修复规范](https://www.cnblogs.com/emiyazero/p/23814514)
-19. [01-日程和待办挤进 300×380：桌面组件「今日安排」实现笔记](https://www.cnblogs.com/ucfar/p/23814295)
-20. [SPI 是什么：MISO、MOSI、SCK、CS 四条线怎么配合，CPOL/CPHA 四种模式、位序、时序预算与驱动分层](https://www.cnblogs.com/zw-awa/p/23813205)
+1. [SimdPaddleOCR 2.2：删掉 5 万行代码以后，它反而更快了](https://www.cnblogs.com/sdcb/p/23817355/20261128-simdpaddleocr-2-2)
+2. [【高等数学】最小二乘法](https://www.cnblogs.com/he-zhidan/p/23822464)
+3. [18 个开源 Agent 记忆项目 2026 全景对比与选型矩阵](https://www.cnblogs.com/aifrontiers/p/23814120)
+4. [[深度学习] Agent应用开发的基础技术与实现方法](https://www.cnblogs.com/luohenyueji/p/23822297)
+5. [拒绝单点失败：基于有限状态机（FSM）的 10 级降级链路架构设计与实现](https://www.cnblogs.com/anye1991/p/23821920)
+6. [Aspire 17：先算三笔账，再谈升级](https://www.cnblogs.com/shanyou/p/23820090)
+7. [一行 JSON 就能打崩一个服务：入站 Schema 校验的必要性、代价与 C# 示例](https://www.cnblogs.com/hnzhengfy/p/23793245/JsonSchema)
+8. [基于 .NET 11 深入理解 ThreadPool](https://www.cnblogs.com/eventhorizon/p/23819911)
+9. [【轻量化复刻大模型 / KIMI K3】MoonViT-V2 视觉通路交互式演示](https://www.cnblogs.com/rossiXYZ/p/23746165)
+10. [如何基于 uv 构建 JupyterLab 工作流](https://www.cnblogs.com/xiaoniu142857/p/23819672)
+11. [AI时代我对程序员未来的思考](https://www.cnblogs.com/xuld/p/23819506)
+12. [为什么越来越多人用Sa-Token？](https://www.cnblogs.com/12lisu/p/23818860)
+13. [GPS 模块怎么用：NMEA 语句怎么读、度分怎么换算成度、校验和怎么验，以及 GNSS、IMU 和轮子怎么融合出位置](https://www.cnblogs.com/zw-awa/p/23818734)
+14. [Antigravity 进阶工作流全解：从 Rules、Plan、Grill-me 到双模型接力、Swarm 与动态工作流](https://www.cnblogs.com/iwanc/p/23814667)
+15. [Redis 明明有 10GB 数据，fork 为什么一瞬间就完成了？](https://www.cnblogs.com/leikooo/p/23818156)
+16. [three.js/WebGL实现3D风电场运维 之 风机状态与检修工单](https://www.cnblogs.com/yeyunfei/p/23665238/threejs-webgl-3d-wind-turbine-maintenance)
+17. [26. 随机访问O(1)！ArkTS动态数组ArrayList实战](https://www.cnblogs.com/halfcode/p/23817584)
+18. [提示词工程实践——从给人像贴胡子说起](https://www.cnblogs.com/zhenl/p/23817460)
+19. [我让 AI 读了我的数据库，它编出一个不存在的外键](https://www.cnblogs.com/Y9931666/p/23817383)
+20. [Redis 核心机制 | 冷门但好用的管理命令](https://www.cnblogs.com/hugogoos/p/23811400)
 
 ## 精华帖子
 
@@ -55,4 +55,4 @@
 3. [记录SQL Server 遭入侵：从 OPENROWSET 读文件到 xp_cmdshell，再到窃取云凭证](https://www.cnblogs.com/allen0118/p/23810243)
 4. [OAuth2 + OIDC 跨平台登录：一套 .NET 库接入各家账号](https://www.cnblogs.com/jeff-tsai/p/23810048/polhem-oauth2-oidc)
 5. [用 DispatchProxy 实现动态代理和拦截器](https://www.cnblogs.com/taotaoi/p/23692874)
-6. [纯 Go 底层实战：百万级 GeoIP 内存索引与 nftables 无锁热切换设计](https://www.cnblogs.com/anye1991/p/23814526)
+6. [AI时代我对程序员未来的思考](https://www.cnblogs.com/xuld/p/23819506)
