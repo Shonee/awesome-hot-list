@@ -1,6 +1,6 @@
 # GitHub热榜
 
-> 更新时间：2026-12-01 22:31:43
+> 更新时间：2026-12-02 20:53:24
 
 ## 每日趋势
 
@@ -116,7 +116,6 @@
 12. [kubescape](https://github.com/kubescape/kubescape)
 13. [compose](https://github.com/docker/compose)
 14. [trivy](https://github.com/aquasecurity/trivy)
-15. [workbuddy2api-panel](https://github.com/misakano7545/workbuddy2api-panel)
 
 ## HTML
 

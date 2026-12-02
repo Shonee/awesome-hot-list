@@ -1,29 +1,29 @@
 # 博客园热榜
 
-> 更新时间：2026-12-01 22:31:48
+> 更新时间：2026-12-02 20:53:29
 
 ## 最新帖子
 
-1. [LangChain新版入门：模型调用、提示词与 create_agent 智能体](https://www.cnblogs.com/buchizicai/p/23620174)
-2. [Langchain简单快速上手教程（十）—— 核心组件之输出解析器](https://www.cnblogs.com/mengyingblog/p/23843284)
-3. [【轻量化复刻大模型 / π0.5】（1）PI0.5解析](https://www.cnblogs.com/rossiXYZ/p/23831320)
-4. [【HarmonyOS API 26】系统级熄屏导航，打造低功耗户外循迹新体验](https://www.cnblogs.com/HarmonyOSSDK/p/23841542)
-5. [从安卓转鸿蒙 AI 开发：哪些能力能直接搬，哪些要重写](https://www.cnblogs.com/quanss/p/23841330)
-6. [【系统架构师】| 基础题错题知识点汇总](https://www.cnblogs.com/sun-10387834/p/23840097)
-7. [机器帮数学“挑错”：Lean 4 是什么？](https://www.cnblogs.com/somefuture/p/23840018)
-8. [MySQL 8.4.13 LTS 压缩版安装步骤 + 规范配置文件](https://www.cnblogs.com/zibocoder/p/23839697)
-9. [CSharp12与13新特性实用指南](https://www.cnblogs.com/chinaxz/p/23839007)
-10. [Redis中的10种高级用法，直接起飞](https://www.cnblogs.com/12lisu/p/23838900)
-11. [Polhem MD：用自己的 AI 模型读写 Markdown 的桌面编辑器](https://www.cnblogs.com/jeff-tsai/p/23838416/polhem-md)
-12. [PLC、Qt和上位机、LVGL、FPGA、ASIC 与 MQTT：小车之外的那几层](https://www.cnblogs.com/zw-awa/p/23837934)
-13. [Laravel FFmpeg9 发布了！用全新 API 处理视频编码与 HLS、DASH 流媒体](https://www.cnblogs.com/catchadmin/p/23836292)
-14. [彻底搞懂向量以及向量应用](https://www.cnblogs.com/zjdxr-up/p/23836032)
-15. [分类任务报精度：分母、置信区间、样本量，三条缺一条这个数就不能用](https://www.cnblogs.com/choicesages/p/23835706)
-16. [Excel 里的图片怎么批量保存？JavaScript 前端方案](https://www.cnblogs.com/jazz-z/p/23835608)
-17. [Win 11 右键菜单恢复经典样式](https://www.cnblogs.com/EWorld/p/23835317)
-18. [Redis 网络模型 | RESP协议设计哲学](https://www.cnblogs.com/hugogoos/p/23826579)
-19. [别再背概念了：中台不是大数仓，湖仓一体也不是“湖+仓”——从电商下单链路一次讲透数据库、数仓、数据湖、中台、湖仓一体](https://www.cnblogs.com/zrui-xyu/p/23834896)
-20. [百度地图地图类型切换：普通地图、卫星图、混合图](https://www.cnblogs.com/map-3d-vis/p/23834824)
+1. [【轻量化复刻大模型 / π0.5】（2）PI0 vs PI0.5](https://www.cnblogs.com/rossiXYZ/p/23831329)
+2. [LangChain新版-中间件详解：内置 Middleware 与自定义拦截](https://www.cnblogs.com/buchizicai/p/23620336)
+3. [桌面应用打包发布-MSIX与自包含部署](https://www.cnblogs.com/chinaxz/p/23853240)
+4. [4300万请求零崩溃：基于 JuiceFS 的 WordPress 高并发加速实践](https://www.cnblogs.com/JuiceData/p/23852972)
+5. [AI Agent 入门：先搞懂 messages 里的四种角色](https://www.cnblogs.com/liuzhang/p/23852846)
+6. [【AI】如何方便地调试一个游戏AI？优秀的行为树编辑器要素](https://www.cnblogs.com/xuuold/p/23852481)
+7. [程序员什么时候该跳槽？先核对这5个信号](https://www.cnblogs.com/uniqueDong/p/23852443)
+8. [Nuclei SDK示例helloworld编译解析](https://www.cnblogs.com/zhaoweiwei/p/23778630/nucleisdk_helloworld)
+9. [【系统架构师】｜架构评估三大方法 SAAM + ATAM + CBAM 完整知识点汇总](https://www.cnblogs.com/sun-10387834/p/23851983)
+10. [用 Skynet 和 Cocos Creator 开发三国 SLG：从服务端架构到 1000×1000 大地图渲染](https://www.cnblogs.com/572354941hnit/p/23851412)
+11. [绿盟和金仓共建七个月的复盘：适配记录、两个场景、交付与人](https://www.cnblogs.com/dicengwanjialaozhang/p/23851106)
+12. [BM25 是什么 详解](https://www.cnblogs.com/zjdxr-up/p/23851065)
+13. [我给自己写了一个「上班才能用」的聊天室](https://www.cnblogs.com/tynam/p/23850833)
+14. [被读者一针见血点出 2 个短板后，我把纯内存 RAG 改出了 DisMax 同义召回和 9.4ms 增量倒排（提速 175 倍）](https://www.cnblogs.com/xxyw/p/23850465)
+15. [我的编程之路 2025年篇](https://www.cnblogs.com/wenhanxiao/p/23849843)
+16. [Linux台式机也能指纹识别登录验证啦](https://www.cnblogs.com/east4ming/p/23849555)
+17. [USB 与有线接口：插上去之后，这条线上发生了什么](https://www.cnblogs.com/zw-awa/p/23848146)
+18. [鸿蒙推送偶现静默通知（标题显示 Title、落进更多通知）的定位与修复：区分厂商通道与 TIMPush 本地补发](https://www.cnblogs.com/xyyt/p/23847983/harmonyos-timpush-local-reissue-silent-notification)
+19. [RK3572 Linux-RT 实测：隔离一颗核，最大延迟 19μs](https://www.cnblogs.com/Tronlong818/p/23847723)
+20. [MySQL 与 Redis 双写一致性：从 Cache-Aside 到 Binlog 兜底，一次讲透](https://www.cnblogs.com/zrui-xyu/p/23847434)
 
 ## 精华帖子
 
@@ -50,9 +50,9 @@
 
 ## 48 小时阅读排行
 
-1. [SimdPaddleOCR 2.2：删掉 5 万行代码以后，它反而更快了](https://www.cnblogs.com/sdcb/p/23817355/20261128-simdpaddleocr-2-2)
-2. [用现代 C# 13/14 与 .NET 10 重塑 Avalonia Markdown 渲染引擎：从 174 倍加速到 99% 内存分配削减的工程实战](https://www.cnblogs.com/token-ai/p/23825700)
-3. [WPF-通用数采上位机](https://www.cnblogs.com/wuyabaibsd/p/23829139)
-4. [18 个开源 Agent 记忆项目 2026 全景对比与选型矩阵](https://www.cnblogs.com/aifrontiers/p/23814120)
-5. [基于 .NET 11 深入理解 ThreadPool](https://www.cnblogs.com/eventhorizon/p/23819911)
-6. [Win 11 右键菜单恢复经典样式](https://www.cnblogs.com/EWorld/p/23835317)
+1. [Win 11 右键菜单恢复经典样式](https://www.cnblogs.com/EWorld/p/23835317)
+2. [别只会用 Playwright、Appium了？这 8 款开源 AI 自动化工具实测推荐！](https://www.cnblogs.com/jinjiangongzuoshi/p/23834574)
+3. [Redis中的10种高级用法，直接起飞](https://www.cnblogs.com/12lisu/p/23838900)
+4. [Laravel FFmpeg9 发布了！用全新 API 处理视频编码与 HLS、DASH 流媒体](https://www.cnblogs.com/catchadmin/p/23836292)
+5. [我的编程之路 2025年篇](https://www.cnblogs.com/wenhanxiao/p/23849843)
+6. [PLC、Qt和上位机、LVGL、FPGA、ASIC 与 MQTT：小车之外的那几层](https://www.cnblogs.com/zw-awa/p/23837934)
