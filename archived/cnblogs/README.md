@@ -1,29 +1,29 @@
 # 博客园热榜
 
-> 更新时间：2026-12-02 20:53:29
+> 更新时间：2026-12-03 23:38:14
 
 ## 最新帖子
 
-1. [【轻量化复刻大模型 / π0.5】（2）PI0 vs PI0.5](https://www.cnblogs.com/rossiXYZ/p/23831329)
-2. [LangChain新版-中间件详解：内置 Middleware 与自定义拦截](https://www.cnblogs.com/buchizicai/p/23620336)
-3. [桌面应用打包发布-MSIX与自包含部署](https://www.cnblogs.com/chinaxz/p/23853240)
-4. [4300万请求零崩溃：基于 JuiceFS 的 WordPress 高并发加速实践](https://www.cnblogs.com/JuiceData/p/23852972)
-5. [AI Agent 入门：先搞懂 messages 里的四种角色](https://www.cnblogs.com/liuzhang/p/23852846)
-6. [【AI】如何方便地调试一个游戏AI？优秀的行为树编辑器要素](https://www.cnblogs.com/xuuold/p/23852481)
-7. [程序员什么时候该跳槽？先核对这5个信号](https://www.cnblogs.com/uniqueDong/p/23852443)
-8. [Nuclei SDK示例helloworld编译解析](https://www.cnblogs.com/zhaoweiwei/p/23778630/nucleisdk_helloworld)
-9. [【系统架构师】｜架构评估三大方法 SAAM + ATAM + CBAM 完整知识点汇总](https://www.cnblogs.com/sun-10387834/p/23851983)
-10. [用 Skynet 和 Cocos Creator 开发三国 SLG：从服务端架构到 1000×1000 大地图渲染](https://www.cnblogs.com/572354941hnit/p/23851412)
-11. [绿盟和金仓共建七个月的复盘：适配记录、两个场景、交付与人](https://www.cnblogs.com/dicengwanjialaozhang/p/23851106)
-12. [BM25 是什么 详解](https://www.cnblogs.com/zjdxr-up/p/23851065)
-13. [我给自己写了一个「上班才能用」的聊天室](https://www.cnblogs.com/tynam/p/23850833)
-14. [被读者一针见血点出 2 个短板后，我把纯内存 RAG 改出了 DisMax 同义召回和 9.4ms 增量倒排（提速 175 倍）](https://www.cnblogs.com/xxyw/p/23850465)
-15. [我的编程之路 2025年篇](https://www.cnblogs.com/wenhanxiao/p/23849843)
-16. [Linux台式机也能指纹识别登录验证啦](https://www.cnblogs.com/east4ming/p/23849555)
-17. [USB 与有线接口：插上去之后，这条线上发生了什么](https://www.cnblogs.com/zw-awa/p/23848146)
-18. [鸿蒙推送偶现静默通知（标题显示 Title、落进更多通知）的定位与修复：区分厂商通道与 TIMPush 本地补发](https://www.cnblogs.com/xyyt/p/23847983/harmonyos-timpush-local-reissue-silent-notification)
-19. [RK3572 Linux-RT 实测：隔离一颗核，最大延迟 19μs](https://www.cnblogs.com/Tronlong818/p/23847723)
-20. [MySQL 与 Redis 双写一致性：从 Cache-Aside 到 Binlog 兜底，一次讲透](https://www.cnblogs.com/zrui-xyu/p/23847434)
+1. [使用 Delphi 开发 Word COM Add-ins 插件](https://www.cnblogs.com/unjiang/p/23865922)
+2. [LangChain新版-记忆与 RAG：短期、长期、静态上下文全解、MCP](https://www.cnblogs.com/buchizicai/p/23620311)
+3. [64位下ret2dlresolve详解](https://www.cnblogs.com/firefly-star/p/23865042)
+4. [把 Agent 做成可控的软件：编排、图工程、长期记忆与自动化评测](https://www.cnblogs.com/leikooo/p/23864976)
+5. [java 中的运行时后门：Unsafe类](https://www.cnblogs.com/jilodream/p/23864689)
+6. [20261203-APE Chain 2.68 亿代币增发事件：深藏于链层面的回滚缺陷](https://www.cnblogs.com/ACaiGarden/p/23864654)
+7. [编程语言与数据库：一件事从硬件走到数据，各层用什么写](https://www.cnblogs.com/zw-awa/p/23864479)
+8. [从单体到云原生：一个 10 年 .NET 开发的架构演进复盘](https://www.cnblogs.com/liudao1991/p/23864198)
+9. [Ubuntu20编译FFmpeg4（非常简单）](https://www.cnblogs.com/bolingcavalry/p/23854878)
+10. [Remotion Skills：用 React 代码做视频，简直太爽了](https://www.cnblogs.com/uniqueDong/p/23863964)
+11. [为什么C++中在构造函数中使用初始化列表更快？](https://www.cnblogs.com/wpure/p/23862480)
+12. [什么是纯向量检索](https://www.cnblogs.com/zjdxr-up/p/23862232)
+13. [Hadoop 3.5+Hive 4.1集群部署实践](https://www.cnblogs.com/liuziyi1/p/23861953)
+14. [为什么Spring要“抛弃”Feign？](https://www.cnblogs.com/12lisu/p/23861742)
+15. [DBConvertDB：一个自研的 12 种数据库互迁工具，从设计到边界](https://www.cnblogs.com/Zhengxue/p/23859289)
+16. [Redis 网络模型 | 命令执行完整流程，从客户端发送到服务端响应的全链路拆解](https://www.cnblogs.com/hugogoos/p/23836960)
+17. [评论归因的分界线：能靠加严检验解决的，不该进设计类](https://www.cnblogs.com/choicesages/p/23858928)
+18. [从堆内存 91% 告警到高可用搜索：商城订单系统 Elasticsearch 重构之路](https://www.cnblogs.com/vivotech/p/23858373)
+19. [Avalonia 12 代码编辑器性能横评：TKCode.Arc CodeEditor vs AvaloniaEdit 12.0（含深度调优实战）](https://www.cnblogs.com/token-ai/p/23857450)
+20. [百度地图添加标注 Marker 和自定义图标（JSAPI 4.0）](https://www.cnblogs.com/map-3d-vis/p/23857309)
 
 ## 精华帖子
 
@@ -50,9 +50,9 @@
 
 ## 48 小时阅读排行
 
-1. [Win 11 右键菜单恢复经典样式](https://www.cnblogs.com/EWorld/p/23835317)
-2. [别只会用 Playwright、Appium了？这 8 款开源 AI 自动化工具实测推荐！](https://www.cnblogs.com/jinjiangongzuoshi/p/23834574)
-3. [Redis中的10种高级用法，直接起飞](https://www.cnblogs.com/12lisu/p/23838900)
-4. [Laravel FFmpeg9 发布了！用全新 API 处理视频编码与 HLS、DASH 流媒体](https://www.cnblogs.com/catchadmin/p/23836292)
-5. [我的编程之路 2025年篇](https://www.cnblogs.com/wenhanxiao/p/23849843)
-6. [PLC、Qt和上位机、LVGL、FPGA、ASIC 与 MQTT：小车之外的那几层](https://www.cnblogs.com/zw-awa/p/23837934)
+1. [我的编程之路 2025年篇](https://www.cnblogs.com/wenhanxiao/p/23849843)
+2. [C# Anything：用 C# 改写一切](https://www.cnblogs.com/shanyou/p/23856845)
+3. [DBConvertDB：一个自研的 12 种数据库互迁工具，从设计到边界](https://www.cnblogs.com/Zhengxue/p/23859289)
+4. [我给自己写了一个「上班才能用」的聊天室](https://www.cnblogs.com/tynam/p/23850833)
+5. [MySQL 与 Redis 双写一致性：从 Cache-Aside 到 Binlog 兜底，一次讲透](https://www.cnblogs.com/zrui-xyu/p/23847434)
+6. [推荐一款手机自动化神器：phone-harness](https://www.cnblogs.com/jinjiangongzuoshi/p/23846116)

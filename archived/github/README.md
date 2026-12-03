@@ -1,6 +1,6 @@
 # GitHub热榜
 
-> 更新时间：2026-12-02 20:53:24
+> 更新时间：2026-12-03 23:38:10
 
 ## 每日趋势
 
@@ -38,6 +38,7 @@
 13. [obsidian-skills](https://github.com/obsidianmd/obsidian-skills)
 14. [univer](https://github.com/dream-num/univer)
 15. [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)
+16. [artex-global](https://github.com/jiwoochris/artex-global)
 
 ## 每月趋势
 
@@ -53,13 +54,14 @@
 10. [DeepTutor](https://github.com/HKUDS/DeepTutor)
 11. [magpie](https://github.com/yetone/magpie)
 12. [impeccable](https://github.com/pbakaus/impeccable)
-13. [sherlock](https://github.com/sherlock-project/sherlock)
-14. [claude-seo](https://github.com/AgriciDaniel/claude-seo)
-15. [stitch-skills](https://github.com/google-labs-code/stitch-skills)
-16. [hyperframes](https://github.com/heygen-com/hyperframes)
-17. [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)
-18. [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)
-19. [agent-browser](https://github.com/vercel-labs/agent-browser)
+13. [replica-skill](https://github.com/Jakeschincariol/replica-skill)
+14. [sherlock](https://github.com/sherlock-project/sherlock)
+15. [claude-seo](https://github.com/AgriciDaniel/claude-seo)
+16. [stitch-skills](https://github.com/google-labs-code/stitch-skills)
+17. [hyperframes](https://github.com/heygen-com/hyperframes)
+18. [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)
+19. [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)
+20. [agent-browser](https://github.com/vercel-labs/agent-browser)
 
 ## Java
 
@@ -103,19 +105,20 @@
 ## Go
 
 1. [open-code-review](https://github.com/alibaba/open-code-review)
-2. [arcane](https://github.com/getarcaneapp/arcane)
-3. [substrate](https://github.com/agent-substrate/substrate)
-4. [skillshare](https://github.com/runkids/skillshare)
-5. [LoopForge](https://github.com/Tencent/LoopForge)
-6. [OpenSandbox](https://github.com/opensandbox-group/OpenSandbox)
-7. [caveman](https://github.com/JuliusBrussee/caveman)
-8. [kagent](https://github.com/kagent-dev/kagent)
-9. [gogs](https://github.com/gogs/gogs)
-10. [cli](https://github.com/cli/cli)
-11. [BillionMail](https://github.com/Billionmail/BillionMail)
-12. [kubescape](https://github.com/kubescape/kubescape)
-13. [compose](https://github.com/docker/compose)
-14. [trivy](https://github.com/aquasecurity/trivy)
+2. [artex-global](https://github.com/jiwoochris/artex-global)
+3. [arcane](https://github.com/getarcaneapp/arcane)
+4. [substrate](https://github.com/agent-substrate/substrate)
+5. [skillshare](https://github.com/runkids/skillshare)
+6. [LoopForge](https://github.com/Tencent/LoopForge)
+7. [OpenSandbox](https://github.com/opensandbox-group/OpenSandbox)
+8. [caveman](https://github.com/JuliusBrussee/caveman)
+9. [kagent](https://github.com/kagent-dev/kagent)
+10. [gogs](https://github.com/gogs/gogs)
+11. [cli](https://github.com/cli/cli)
+12. [BillionMail](https://github.com/Billionmail/BillionMail)
+13. [kubescape](https://github.com/kubescape/kubescape)
+14. [compose](https://github.com/docker/compose)
+15. [trivy](https://github.com/aquasecurity/trivy)
 
 ## HTML
 
