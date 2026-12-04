@@ -1,29 +1,29 @@
 # 博客园热榜
 
-> 更新时间：2026-12-03 23:38:14
+> 更新时间：2026-12-04 16:52:33
 
 ## 最新帖子
 
-1. [使用 Delphi 开发 Word COM Add-ins 插件](https://www.cnblogs.com/unjiang/p/23865922)
-2. [LangChain新版-记忆与 RAG：短期、长期、静态上下文全解、MCP](https://www.cnblogs.com/buchizicai/p/23620311)
-3. [64位下ret2dlresolve详解](https://www.cnblogs.com/firefly-star/p/23865042)
-4. [把 Agent 做成可控的软件：编排、图工程、长期记忆与自动化评测](https://www.cnblogs.com/leikooo/p/23864976)
-5. [java 中的运行时后门：Unsafe类](https://www.cnblogs.com/jilodream/p/23864689)
-6. [20261203-APE Chain 2.68 亿代币增发事件：深藏于链层面的回滚缺陷](https://www.cnblogs.com/ACaiGarden/p/23864654)
-7. [编程语言与数据库：一件事从硬件走到数据，各层用什么写](https://www.cnblogs.com/zw-awa/p/23864479)
-8. [从单体到云原生：一个 10 年 .NET 开发的架构演进复盘](https://www.cnblogs.com/liudao1991/p/23864198)
-9. [Ubuntu20编译FFmpeg4（非常简单）](https://www.cnblogs.com/bolingcavalry/p/23854878)
-10. [Remotion Skills：用 React 代码做视频，简直太爽了](https://www.cnblogs.com/uniqueDong/p/23863964)
-11. [为什么C++中在构造函数中使用初始化列表更快？](https://www.cnblogs.com/wpure/p/23862480)
-12. [什么是纯向量检索](https://www.cnblogs.com/zjdxr-up/p/23862232)
-13. [Hadoop 3.5+Hive 4.1集群部署实践](https://www.cnblogs.com/liuziyi1/p/23861953)
-14. [为什么Spring要“抛弃”Feign？](https://www.cnblogs.com/12lisu/p/23861742)
-15. [DBConvertDB：一个自研的 12 种数据库互迁工具，从设计到边界](https://www.cnblogs.com/Zhengxue/p/23859289)
-16. [Redis 网络模型 | 命令执行完整流程，从客户端发送到服务端响应的全链路拆解](https://www.cnblogs.com/hugogoos/p/23836960)
-17. [评论归因的分界线：能靠加严检验解决的，不该进设计类](https://www.cnblogs.com/choicesages/p/23858928)
-18. [从堆内存 91% 告警到高可用搜索：商城订单系统 Elasticsearch 重构之路](https://www.cnblogs.com/vivotech/p/23858373)
-19. [Avalonia 12 代码编辑器性能横评：TKCode.Arc CodeEditor vs AvaloniaEdit 12.0（含深度调优实战）](https://www.cnblogs.com/token-ai/p/23857450)
-20. [百度地图添加标注 Marker 和自定义图标（JSAPI 4.0）](https://www.cnblogs.com/map-3d-vis/p/23857309)
+1. [Langchain简单快速上手教程（十一）—— 核心组件之文档加载器与RAG](https://www.cnblogs.com/mengyingblog/p/23874258)
+2. [懒得写文档，干脆给PixUI框架的演示项目安了个AI Agent](https://www.cnblogs.com/BaiCai/p/23874186)
+3. [AI 编程工具对比与开发经验分享](https://www.cnblogs.com/jiekzou/p/23873899)
+4. [由上次WPF熄屏引发的探索](https://www.cnblogs.com/dellbeat/p/23640979)
+5. [一线大厂的Git规范](https://www.cnblogs.com/12lisu/p/23873442)
+6. [关上电脑，Bot 还在继续跑任务？一次交代，多次执行：Personal Agent 的持续运行机制](https://www.cnblogs.com/Qiniu-developer/p/23873201)
+7. [Golang流媒体实战之一：体验开源项目lal](https://www.cnblogs.com/bolingcavalry/p/23866030)
+8. [常见通信怎么选：UART、I2C、SPI、CAN 与 USB 到底怎么选](https://www.cnblogs.com/zw-awa/p/23872134)
+9. [CSharpConvert：把 .NET 老项目翻成 Spring Boot，我怎么把"不花 token"的比例做到 76%~100%](https://www.cnblogs.com/Zhengxue/p/23872139)
+10. [二十多个轮子，最不立标准的那个今天发货：Vane.Pack 1.0.0 正式发布](https://www.cnblogs.com/netcasewqs/p/23872017)
+11. [深度误差补偿](https://www.cnblogs.com/QccupiedByAurora/p/23870896)
+12. [35岁：一名.NET开发者的转型路](https://www.cnblogs.com/dandan123/p/23871692)
+13. [【C++20特性】std::format](https://www.cnblogs.com/he-zhidan/p/23871170)
+14. [为什么多智能体时代需要 ADE？用 .NET 11 + Avalonia 12 + NativeAOT 打造开源智能体开发环境 Octopus](https://www.cnblogs.com/token-ai/p/23870434/why-octopus-is-an-ade)
+15. [vue3中computed的传参](https://www.cnblogs.com/IwishIcould/p/23831637)
+16. [别再背"512+64"了：RAG 分块策略深度剖析，从原理到 Java 生产实现](https://www.cnblogs.com/zrui-xyu/p/23868949)
+17. [深入理解指针](https://www.cnblogs.com/codigger/p/23868916)
+18. [CI 流水线单测优化实践](https://www.cnblogs.com/exioran/p/23868588)
+19. [百度地图信息窗口 InfoWindow 与自定义样式（JSAPI 4.0）](https://www.cnblogs.com/map-3d-vis/p/23868584)
+20. [300×380 的值班日志：今日安排组件里，一天要做多少次判断](https://www.cnblogs.com/ucfar/p/23868504)
 
 ## 精华帖子
 
@@ -50,9 +50,9 @@
 
 ## 48 小时阅读排行
 
-1. [我的编程之路 2025年篇](https://www.cnblogs.com/wenhanxiao/p/23849843)
-2. [C# Anything：用 C# 改写一切](https://www.cnblogs.com/shanyou/p/23856845)
-3. [DBConvertDB：一个自研的 12 种数据库互迁工具，从设计到边界](https://www.cnblogs.com/Zhengxue/p/23859289)
-4. [我给自己写了一个「上班才能用」的聊天室](https://www.cnblogs.com/tynam/p/23850833)
-5. [MySQL 与 Redis 双写一致性：从 Cache-Aside 到 Binlog 兜底，一次讲透](https://www.cnblogs.com/zrui-xyu/p/23847434)
-6. [推荐一款手机自动化神器：phone-harness](https://www.cnblogs.com/jinjiangongzuoshi/p/23846116)
+1. [C# Anything：用 C# 改写一切](https://www.cnblogs.com/shanyou/p/23856845)
+2. [DBConvertDB：一个自研的 12 种数据库互迁工具，从设计到边界](https://www.cnblogs.com/Zhengxue/p/23859289)
+3. [从堆内存 91% 告警到高可用搜索：商城订单系统 Elasticsearch 重构之路](https://www.cnblogs.com/vivotech/p/23858373)
+4. [Avalonia 12 代码编辑器性能横评：TKCode.Arc CodeEditor vs AvaloniaEdit 12.0（含深度调优实战）](https://www.cnblogs.com/token-ai/p/23857450)
+5. [Laravel Go 高性能全栈框架发布](https://www.cnblogs.com/catchadmin/p/23856877)
+6. [桌面应用打包发布-MSIX与自包含部署](https://www.cnblogs.com/chinaxz/p/23853240)

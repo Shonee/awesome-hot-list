@@ -1,16 +1,16 @@
 # 雪球热榜
 
-> 更新时间：2026-12-03 23:38:56
+> 更新时间：2026-12-04 16:53:01
 
 ## 热门话题
 
-1. [八巨头警告：超级智能动摇密码学，关键设施须迁PQC](https://xueqiu.com/hot_event/538199)
-2. [国产算力与端侧齐飞，华勤技术如何演绎多线共振](https://xueqiu.com/hot_event/538015)
-3. [电子特气概念拉升，中船特气涨停](https://xueqiu.com/hot_event/538014)
-4. [2027雪球财富日历](https://xueqiu.com/hot_event/538090)
-5. [PCB概念延续强势，宝鼎科技涨停](https://xueqiu.com/hot_event/537999)
-6. [化工板块持续走高，迪尔化工涨停](https://xueqiu.com/hot_event/538000)
-7. [智能驾驶概念走高，联创电子涨停](https://xueqiu.com/hot_event/537994)
-8. [网络安全概念活跃，山石网科大涨](https://xueqiu.com/hot_event/537991)
-9. [CPO概念震荡走高，光迅科技4连板](https://xueqiu.com/hot_event/537657)
-10. [算力租赁概念拉升，数据港涨停](https://xueqiu.com/hot_event/537648)
+1. [白酒股集体反弹，贵州茅台收复1500元](https://xueqiu.com/hot_event/538398)
+2. [家电股异动，小熊电器涨停](https://xueqiu.com/hot_event/538502)
+3. [存储芯片板块反弹，国芯科技大涨](https://xueqiu.com/hot_event/538378)
+4. [人形机器人概念活跃，长华集团涨停](https://xueqiu.com/hot_event/538384)
+5. [MiniMaxM4模型发布，股价飙涨超30%](https://xueqiu.com/hot_event/538394)
+6. [CPO概念反弹，太辰光大涨](https://xueqiu.com/hot_event/538380)
+7. [电子特气板块走弱，华特气体大跌](https://xueqiu.com/hot_event/538381)
+8. [2027雪球财富日历](https://xueqiu.com/hot_event/538090)
+9. [Anthropic股价大涨创上市新高](https://xueqiu.com/hot_event/538299)
+10. [八巨头警告：超级智能动摇密码学，关键设施须迁PQC](https://xueqiu.com/hot_event/538199)
