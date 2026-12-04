@@ -1,29 +1,29 @@
 # 博客园热榜
 
-> 更新时间：2026-12-04 16:52:33
+> 更新时间：2026-12-05 01:44:30
 
 ## 最新帖子
 
-1. [Langchain简单快速上手教程（十一）—— 核心组件之文档加载器与RAG](https://www.cnblogs.com/mengyingblog/p/23874258)
-2. [懒得写文档，干脆给PixUI框架的演示项目安了个AI Agent](https://www.cnblogs.com/BaiCai/p/23874186)
-3. [AI 编程工具对比与开发经验分享](https://www.cnblogs.com/jiekzou/p/23873899)
-4. [由上次WPF熄屏引发的探索](https://www.cnblogs.com/dellbeat/p/23640979)
-5. [一线大厂的Git规范](https://www.cnblogs.com/12lisu/p/23873442)
-6. [关上电脑，Bot 还在继续跑任务？一次交代，多次执行：Personal Agent 的持续运行机制](https://www.cnblogs.com/Qiniu-developer/p/23873201)
-7. [Golang流媒体实战之一：体验开源项目lal](https://www.cnblogs.com/bolingcavalry/p/23866030)
-8. [常见通信怎么选：UART、I2C、SPI、CAN 与 USB 到底怎么选](https://www.cnblogs.com/zw-awa/p/23872134)
-9. [CSharpConvert：把 .NET 老项目翻成 Spring Boot，我怎么把"不花 token"的比例做到 76%~100%](https://www.cnblogs.com/Zhengxue/p/23872139)
-10. [二十多个轮子，最不立标准的那个今天发货：Vane.Pack 1.0.0 正式发布](https://www.cnblogs.com/netcasewqs/p/23872017)
-11. [深度误差补偿](https://www.cnblogs.com/QccupiedByAurora/p/23870896)
-12. [35岁：一名.NET开发者的转型路](https://www.cnblogs.com/dandan123/p/23871692)
-13. [【C++20特性】std::format](https://www.cnblogs.com/he-zhidan/p/23871170)
-14. [为什么多智能体时代需要 ADE？用 .NET 11 + Avalonia 12 + NativeAOT 打造开源智能体开发环境 Octopus](https://www.cnblogs.com/token-ai/p/23870434/why-octopus-is-an-ade)
-15. [vue3中computed的传参](https://www.cnblogs.com/IwishIcould/p/23831637)
-16. [别再背"512+64"了：RAG 分块策略深度剖析，从原理到 Java 生产实现](https://www.cnblogs.com/zrui-xyu/p/23868949)
-17. [深入理解指针](https://www.cnblogs.com/codigger/p/23868916)
-18. [CI 流水线单测优化实践](https://www.cnblogs.com/exioran/p/23868588)
-19. [百度地图信息窗口 InfoWindow 与自定义样式（JSAPI 4.0）](https://www.cnblogs.com/map-3d-vis/p/23868584)
-20. [300×380 的值班日志：今日安排组件里，一天要做多少次判断](https://www.cnblogs.com/ucfar/p/23868504)
+1. [【Azure Service Fabric】如何在不删除应用的情况下"停止"某个服务，并在需要时快速恢复](https://www.cnblogs.com/lulight/p/23875507)
+2. [Langchain简单快速上手教程（十一）—— 核心组件之文档加载器与RAG](https://www.cnblogs.com/mengyingblog/p/23874258)
+3. [懒得写文档，干脆给PixUI框架的演示项目安了个AI Agent](https://www.cnblogs.com/BaiCai/p/23874186)
+4. [AI 编程工具对比与开发经验分享](https://www.cnblogs.com/jiekzou/p/23873899)
+5. [由上次WPF熄屏引发的探索](https://www.cnblogs.com/dellbeat/p/23640979)
+6. [一线大厂的Git规范](https://www.cnblogs.com/12lisu/p/23873442)
+7. [关上电脑，Bot 还在继续跑任务？一次交代，多次执行：Personal Agent 的持续运行机制](https://www.cnblogs.com/Qiniu-developer/p/23873201)
+8. [Golang流媒体实战之一：体验开源项目lal](https://www.cnblogs.com/bolingcavalry/p/23866030)
+9. [常见通信怎么选：UART、I2C、SPI、CAN 与 USB 到底怎么选](https://www.cnblogs.com/zw-awa/p/23872134)
+10. [CSharpConvert：把 .NET 老项目翻成 Spring Boot，我怎么把"不花 token"的比例做到 76%~100%](https://www.cnblogs.com/Zhengxue/p/23872139)
+11. [二十多个轮子，最不立标准的那个今天发货：Vane.Pack 1.0.0 正式发布](https://www.cnblogs.com/netcasewqs/p/23872017)
+12. [深度误差补偿](https://www.cnblogs.com/QccupiedByAurora/p/23870896)
+13. [35岁：一名.NET开发者的转型路](https://www.cnblogs.com/dandan123/p/23871692)
+14. [【C++20特性】std::format](https://www.cnblogs.com/he-zhidan/p/23871170)
+15. [为什么多智能体时代需要 ADE？用 .NET 11 + Avalonia 12 + NativeAOT 打造开源智能体开发环境 Octopus](https://www.cnblogs.com/token-ai/p/23870434/why-octopus-is-an-ade)
+16. [vue3中computed的传参](https://www.cnblogs.com/IwishIcould/p/23831637)
+17. [别再背"512+64"了：RAG 分块策略深度剖析，从原理到 Java 生产实现](https://www.cnblogs.com/zrui-xyu/p/23868949)
+18. [深入理解指针](https://www.cnblogs.com/codigger/p/23868916)
+19. [CI 流水线单测优化实践](https://www.cnblogs.com/exioran/p/23868588)
+20. [百度地图信息窗口 InfoWindow 与自定义样式（JSAPI 4.0）](https://www.cnblogs.com/map-3d-vis/p/23868584)
 
 ## 精华帖子
 
@@ -53,6 +53,6 @@
 1. [C# Anything：用 C# 改写一切](https://www.cnblogs.com/shanyou/p/23856845)
 2. [DBConvertDB：一个自研的 12 种数据库互迁工具，从设计到边界](https://www.cnblogs.com/Zhengxue/p/23859289)
 3. [从堆内存 91% 告警到高可用搜索：商城订单系统 Elasticsearch 重构之路](https://www.cnblogs.com/vivotech/p/23858373)
-4. [Avalonia 12 代码编辑器性能横评：TKCode.Arc CodeEditor vs AvaloniaEdit 12.0（含深度调优实战）](https://www.cnblogs.com/token-ai/p/23857450)
-5. [Laravel Go 高性能全栈框架发布](https://www.cnblogs.com/catchadmin/p/23856877)
-6. [桌面应用打包发布-MSIX与自包含部署](https://www.cnblogs.com/chinaxz/p/23853240)
+4. [35岁：一名.NET开发者的转型路](https://www.cnblogs.com/dandan123/p/23871692)
+5. [Avalonia 12 代码编辑器性能横评：TKCode.Arc CodeEditor vs AvaloniaEdit 12.0（含深度调优实战）](https://www.cnblogs.com/token-ai/p/23857450)
+6. [为什么多智能体时代需要 ADE？用 .NET 11 + Avalonia 12 + NativeAOT 打造开源智能体开发环境 Octopus](https://www.cnblogs.com/token-ai/p/23870434/why-octopus-is-an-ade)

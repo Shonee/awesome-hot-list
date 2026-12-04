@@ -1,11 +1,11 @@
 # 第一财经热榜
 
-> 更新时间：2026-12-04 16:52:58
+> 更新时间：2026-12-05 01:44:51
 
 ## 首页头条
 
-1. [历时3小时火药味十足：黄仁勋出席美国参议院听证会](https://www.yicai.com/news/103467969.html)
-2. [全球海运贸易今年或“零增长”，罕见四条主要航道同时受阻](https://www.yicai.com/news/103467002.html)
-3. [人民币中间价站上四年多高点，与美元呈现“双强”格局](https://www.yicai.com/news/103466842.html)
-4. [全国技工院校在校生近5年均超400万，“十五五”培养200万高技能人才](https://www.yicai.com/news/103466988.html)
-5. [义乌之外，金华的AB面：硬制造不追风口，短剧工厂扛住AI](https://www.yicai.com/news/103466992.html)
+1. [内幕交易最新处罚标准公布！成交额超2000万将被从重处罚](https://www.yicai.com/news/103468717.html)
+2. [多地密集出台生育支持政策](https://www.yicai.com/news/103468817.html)
+3. [纳斯达克交易所开启“加时赛”，对A股、港股影响几何？](https://www.yicai.com/news/103468826.html)
+4. [比尔·盖茨预言“工作岗位会因AI消失”，微软高管密集聊AI安全](https://www.yicai.com/news/103468860.html)
+5. [欧盟拟推“欧洲制造”电动汽车补贴规则，恐殃及丰田、现代汽车](https://www.yicai.com/news/103468649.html)
