@@ -1,6 +1,6 @@
 # GitHub热榜
 
-> 更新时间：2026-12-05 08:40:14
+> 更新时间：2026-12-05 16:48:43
 
 ## 每日趋势
 
@@ -20,39 +20,37 @@
 
 1. [formal-math](https://github.com/anthropics/formal-math)
 2. [heretic](https://github.com/p-e-w/heretic)
-3. [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)
-4. [autoclip](https://github.com/zhouxiaoka/autoclip)
-5. [last30days-skill](https://github.com/mvanhorn/last30days-skill)
-6. [awesome-design-md](https://github.com/VoltAgent/awesome-design-md)
-7. [diagram-design](https://github.com/cathrynlavery/diagram-design)
-8. [CLI-Anything](https://github.com/HKUDS/CLI-Anything)
-9. [superpowers](https://github.com/obra/superpowers)
-10. [stitch-skills](https://github.com/google-labs-code/stitch-skills)
-11. [orca](https://github.com/stablyai/orca)
-12. [AFFiNE](https://github.com/toeverything/AFFiNE)
-13. [qm](https://github.com/yc-software/qm)
-14. [plugins](https://github.com/cursor/plugins)
+3. [autoclip](https://github.com/zhouxiaoka/autoclip)
+4. [last30days-skill](https://github.com/mvanhorn/last30days-skill)
+5. [awesome-design-md](https://github.com/VoltAgent/awesome-design-md)
+6. [diagram-design](https://github.com/cathrynlavery/diagram-design)
+7. [CLI-Anything](https://github.com/HKUDS/CLI-Anything)
+8. [superpowers](https://github.com/obra/superpowers)
+9. [stitch-skills](https://github.com/google-labs-code/stitch-skills)
+10. [orca](https://github.com/stablyai/orca)
+11. [AFFiNE](https://github.com/toeverything/AFFiNE)
+12. [qm](https://github.com/yc-software/qm)
+13. [plugins](https://github.com/cursor/plugins)
 
 ## 每月趋势
 
-1. [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)
-2. [plannotator](https://github.com/backnotprop/plannotator)
-3. [stitch-skills](https://github.com/google-labs-code/stitch-skills)
-4. [skills](https://github.com/anthropics/skills)
-5. [OpenMausBot](https://github.com/milind-soni/OpenMausBot)
-6. [last30days-skill](https://github.com/mvanhorn/last30days-skill)
-7. [CLI-Anything](https://github.com/HKUDS/CLI-Anything)
-8. [t3code](https://github.com/pingdotgg/t3code)
-9. [sherlock](https://github.com/sherlock-project/sherlock)
-10. [heretic](https://github.com/p-e-w/heretic)
-11. [auto-ontology](https://github.com/NVIDIA/auto-ontology)
-12. [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)
-13. [claude-trading-skills](https://github.com/tradermonty/claude-trading-skills)
-14. [agent-browser](https://github.com/vercel-labs/agent-browser)
-15. [elephant-goldfish-model](https://github.com/google/elephant-goldfish-model)
-16. [superpowers](https://github.com/obra/superpowers)
-17. [daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis)
-18. [ladybird](https://github.com/LadybirdBrowser/ladybird)
+1. [plannotator](https://github.com/backnotprop/plannotator)
+2. [stitch-skills](https://github.com/google-labs-code/stitch-skills)
+3. [skills](https://github.com/anthropics/skills)
+4. [OpenMausBot](https://github.com/milind-soni/OpenMausBot)
+5. [last30days-skill](https://github.com/mvanhorn/last30days-skill)
+6. [CLI-Anything](https://github.com/HKUDS/CLI-Anything)
+7. [t3code](https://github.com/pingdotgg/t3code)
+8. [sherlock](https://github.com/sherlock-project/sherlock)
+9. [heretic](https://github.com/p-e-w/heretic)
+10. [auto-ontology](https://github.com/NVIDIA/auto-ontology)
+11. [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)
+12. [claude-trading-skills](https://github.com/tradermonty/claude-trading-skills)
+13. [agent-browser](https://github.com/vercel-labs/agent-browser)
+14. [elephant-goldfish-model](https://github.com/google/elephant-goldfish-model)
+15. [superpowers](https://github.com/obra/superpowers)
+16. [daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis)
+17. [ladybird](https://github.com/LadybirdBrowser/ladybird)
 
 ## Java
 
@@ -80,22 +78,21 @@
 ## Python
 
 1. [heretic](https://github.com/p-e-w/heretic)
-2. [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)
-3. [autoclip](https://github.com/zhouxiaoka/autoclip)
-4. [last30days-skill](https://github.com/mvanhorn/last30days-skill)
-5. [CLI-Anything](https://github.com/HKUDS/CLI-Anything)
-6. [CloakBrowser](https://github.com/CloakHQ/CloakBrowser)
-7. [threejs-game-skills](https://github.com/majidmanzarpour/threejs-game-skills)
-8. [httpx](https://github.com/encode/httpx)
-9. [Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3)
-10. [claude-plugins-official](https://github.com/anthropics/claude-plugins-official)
-11. [gemini-skills](https://github.com/google-gemini/gemini-skills)
-12. [minimind](https://github.com/jingyaogong/minimind)
-13. [downtify](https://github.com/henriquesebastiao/downtify)
-14. [i-have-adhd](https://github.com/ayghri/i-have-adhd)
-15. [posthog](https://github.com/PostHog/posthog)
-16. [manim](https://github.com/ManimCommunity/manim)
-17. [OmniVoice](https://github.com/k2-fsa/OmniVoice)
+2. [autoclip](https://github.com/zhouxiaoka/autoclip)
+3. [last30days-skill](https://github.com/mvanhorn/last30days-skill)
+4. [CLI-Anything](https://github.com/HKUDS/CLI-Anything)
+5. [CloakBrowser](https://github.com/CloakHQ/CloakBrowser)
+6. [threejs-game-skills](https://github.com/majidmanzarpour/threejs-game-skills)
+7. [httpx](https://github.com/encode/httpx)
+8. [Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3)
+9. [claude-plugins-official](https://github.com/anthropics/claude-plugins-official)
+10. [gemini-skills](https://github.com/google-gemini/gemini-skills)
+11. [minimind](https://github.com/jingyaogong/minimind)
+12. [downtify](https://github.com/henriquesebastiao/downtify)
+13. [i-have-adhd](https://github.com/ayghri/i-have-adhd)
+14. [posthog](https://github.com/PostHog/posthog)
+15. [manim](https://github.com/ManimCommunity/manim)
+16. [OmniVoice](https://github.com/k2-fsa/OmniVoice)
 
 ## Go
 

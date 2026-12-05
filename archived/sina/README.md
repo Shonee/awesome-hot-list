@@ -1,29 +1,29 @@
 # 新浪热榜
 
-> 更新时间：2026-12-05 08:40:43
+> 更新时间：2026-12-05 16:49:17
 
 ## 新闻热榜
 
-1. [“中国人一夜搞定”，马斯克：酷！](https://news.sina.com.cn/c/2026-12-05/doc-inkayyxk8532195.shtml)
+1. [《红楼梦》被低俗改编，画面不堪入目](https://news.sina.com.cn/s/2026-12-04/doc-inkayuri5134454.shtml)
 2. [又一口超级大锅，扣向黄仁勋！](https://news.sina.com.cn/w/2026-12-05/doc-inkayyxf5017168.shtml)
-3. [《红楼梦》被低俗改编，画面不堪入目](https://news.sina.com.cn/s/2026-12-04/doc-inkayuri5134454.shtml)
-4. [美国探月器还没上天，轮子先被偷了](https://news.sina.com.cn/w/2026-12-04/doc-inkayurn8634801.shtml)
-5. [美国发布73页肯尼迪遇刺案重磅报告：CIA在案发前已监控了枪手4年，刺杀发生后故意隐瞒情报、误导调查方向、操纵公众认识](https://news.sina.com.cn/w/2026-12-04/doc-inkayurq5408979.shtml)
-6. [黄仁勋听证会，一场丑态百出的“文盲大会”](https://finance.sina.com.cn/wm/2026-12-04/doc-inkayize9786090.shtml)
-7. [中方宣布：图斯克将访华](https://news.sina.com.cn/2026-12-04/doc-inkaycth9836312.shtml)
-8. [日本前外相谈中日关系恶化：起因在日本，这是事实](https://news.sina.com.cn/c/2026-12-04/doc-inkayurq5397341.shtml)
-9. [A股突发跳水，原因只有5个字](https://finance.sina.com.cn/stock/marketresearch/2026-12-04/doc-inkayctr2546890.shtml)
-10. [安徽省委原书记卢荣景同志逝世](https://news.sina.com.cn/c/2026-12-04/doc-inkayizr2005903.shtml)
-11. [吴克群自制纪录片被质疑“消费死亡”，本人回应：讲死亡，本身是在讲如何活](https://news.sina.com.cn/s/2026-12-04/doc-inkayyxn5309445.shtml)
-12. [颜宁回应质疑](https://mil.news.sina.com.cn/2026-12-04/doc-inkayurn8644814.shtml)
-13. [哈塞特谈黄仁勋：英伟达的决定最终由其董事会作出](https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkayyxq2058046.shtml)
-14. [印尼总统称希望利用中国技术等在印尼建设一个“新的深圳”，外交部回应](https://news.sina.com.cn/2026-12-04/doc-inkaycth9809373.shtml)
-15. [美国政府在黄仁勋辞职后撤销了其安全许可](https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazffc4942989.shtml)
-16. [英伟达创两周最大跌幅 季度报告难产及OpenAI增长放缓引担忧](https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkayyxk8563189.shtml)
-17. [急刹车！美国11月非农意外下滑 美联储明年重启降息？](https://news.sina.com.cn/o/2026-12-05/doc-inkayyxn5311235.shtml)
-18. [英伟达：黄仁勋不出席台积电美国工厂动工仪式 其他高层将出席](https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkayyxq2082537.shtml)
-19. [印尼总统称曾向中方提议两国在南海主张重叠的地区进行联合开发 外交部回应](https://finance.sina.com.cn/china/2026-12-04/doc-inkayctr2557772.shtml)
-20. [美国股市早盘扩大跌幅 英伟达下跌9%](https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkayyxf5016597.shtml)
+3. [“中国人一夜搞定”，马斯克：酷！](https://news.sina.com.cn/c/2026-12-05/doc-inkayyxk8532195.shtml)
+4. [新055大驱，首次亮相！](https://news.sina.com.cn/o/2026-12-05/doc-inkazrux4893411.shtml)
+5. [有些人，真是什么都敢说啊](https://news.sina.com.cn/w/2026-12-05/doc-inkazrve5091394.shtml)
+6. [宁德福鼎隧道车辆着火事故已致26人死亡](https://news.sina.com.cn/zx/2026-12-05/doc-inkazwcm1791876.shtml)
+7. [《红楼梦》被低俗改编，画面不堪入目！](https://finance.sina.com.cn/wm/2026-12-04/doc-inkayurq5395309.shtml)
+8. [沈海高速一隧道发生事故致22死](https://news.sina.com.cn/c/2026-12-05/doc-inkazwcm1738323.shtml)
+9. [这个反华鹰派，被判刑了！特朗普发声](https://news.sina.com.cn/w/2026-12-05/doc-inkcaaky4976702.shtml)
+10. [世界最快高铁列车完成设计定型](https://news.sina.com.cn/c/2026-12-05/doc-inkazwav4807987.shtml)
+11. [特朗普证实美军F16坠毁](https://news.sina.com.cn/w/2026-12-05/doc-inkazrva8327524.shtml)
+12. [纽约42岁华人男子在地铁遭3少年围殴，已不治身亡：其中国家中有一名幼子，17岁主嫌犯将被控谋杀，检察官称犯罪“悲惨、卑劣且骇人听闻”](https://news.sina.com.cn/o/2026-12-05/doc-inkazwcm1732789.shtml)
+13. [比尔·盖茨：未来哪一周没这事儿，我会惊讶](https://news.sina.com.cn/w/2026-12-05/doc-inkazrux4810085.shtml)
+14. [美国发布73页肯尼迪遇刺案重磅报告：CIA在案发前已监控了枪手4年，刺杀发生后故意隐瞒情报、误导调查方向、操纵公众认识](https://news.sina.com.cn/w/2026-12-04/doc-inkayurq5408979.shtml)
+15. [美国探月器还没上天，轮子先被偷了](https://news.sina.com.cn/w/2026-12-04/doc-inkayurn8634801.shtml)
+16. [俄罗斯怒了，英法却忙着甩锅](https://news.sina.com.cn/w/2026-12-05/doc-inkazrvm5176304.shtml)
+17. [[新浪彩票]足彩第26178期任九：曼城建议舍弃](https://sports.sina.com.cn/l/2026-12-05/doc-inkazrvm5180771.shtml)
+18. [14场赛果打出6场平局！足彩头奖开3注231万元](https://sports.sina.com.cn/l/2026-12-05/doc-inkazrux4841030.shtml)
+19. [隧道内起火该怎么办？](https://news.sina.com.cn/c/2026-12-05/doc-inkcaaky4968915.shtml)
+20. [沈海高速福鼎隧道事故：初步调查死亡人员主要为起火车辆后的大巴车上人员](https://news.sina.com.cn/c/2026-12-05/doc-inkcaamk8405141.shtml)
 
 ## 财经热榜
 
