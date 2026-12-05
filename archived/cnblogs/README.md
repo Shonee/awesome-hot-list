@@ -1,29 +1,29 @@
 # 博客园热榜
 
-> 更新时间：2026-12-05 01:44:30
+> 更新时间：2026-12-05 08:40:18
 
 ## 最新帖子
 
-1. [【Azure Service Fabric】如何在不删除应用的情况下"停止"某个服务，并在需要时快速恢复](https://www.cnblogs.com/lulight/p/23875507)
-2. [Langchain简单快速上手教程（十一）—— 核心组件之文档加载器与RAG](https://www.cnblogs.com/mengyingblog/p/23874258)
-3. [懒得写文档，干脆给PixUI框架的演示项目安了个AI Agent](https://www.cnblogs.com/BaiCai/p/23874186)
-4. [AI 编程工具对比与开发经验分享](https://www.cnblogs.com/jiekzou/p/23873899)
-5. [由上次WPF熄屏引发的探索](https://www.cnblogs.com/dellbeat/p/23640979)
-6. [一线大厂的Git规范](https://www.cnblogs.com/12lisu/p/23873442)
-7. [关上电脑，Bot 还在继续跑任务？一次交代，多次执行：Personal Agent 的持续运行机制](https://www.cnblogs.com/Qiniu-developer/p/23873201)
-8. [Golang流媒体实战之一：体验开源项目lal](https://www.cnblogs.com/bolingcavalry/p/23866030)
-9. [常见通信怎么选：UART、I2C、SPI、CAN 与 USB 到底怎么选](https://www.cnblogs.com/zw-awa/p/23872134)
-10. [CSharpConvert：把 .NET 老项目翻成 Spring Boot，我怎么把"不花 token"的比例做到 76%~100%](https://www.cnblogs.com/Zhengxue/p/23872139)
-11. [二十多个轮子，最不立标准的那个今天发货：Vane.Pack 1.0.0 正式发布](https://www.cnblogs.com/netcasewqs/p/23872017)
-12. [深度误差补偿](https://www.cnblogs.com/QccupiedByAurora/p/23870896)
-13. [35岁：一名.NET开发者的转型路](https://www.cnblogs.com/dandan123/p/23871692)
-14. [【C++20特性】std::format](https://www.cnblogs.com/he-zhidan/p/23871170)
-15. [为什么多智能体时代需要 ADE？用 .NET 11 + Avalonia 12 + NativeAOT 打造开源智能体开发环境 Octopus](https://www.cnblogs.com/token-ai/p/23870434/why-octopus-is-an-ade)
-16. [vue3中computed的传参](https://www.cnblogs.com/IwishIcould/p/23831637)
-17. [别再背"512+64"了：RAG 分块策略深度剖析，从原理到 Java 生产实现](https://www.cnblogs.com/zrui-xyu/p/23868949)
-18. [深入理解指针](https://www.cnblogs.com/codigger/p/23868916)
-19. [CI 流水线单测优化实践](https://www.cnblogs.com/exioran/p/23868588)
-20. [百度地图信息窗口 InfoWindow 与自定义样式（JSAPI 4.0）](https://www.cnblogs.com/map-3d-vis/p/23868584)
+1. [【轻量化复刻大模型 / π0.5】（3）本项目总体架构](https://www.cnblogs.com/rossiXYZ/p/23831348)
+2. [【Azure Service Fabric】如何在不删除应用的情况下"停止"某个服务，并在需要时快速恢复](https://www.cnblogs.com/lulight/p/23875507)
+3. [Langchain简单快速上手教程（十一）—— 核心组件之文档加载器与RAG](https://www.cnblogs.com/mengyingblog/p/23874258)
+4. [懒得写文档，干脆给PixUI框架的演示项目安了个AI Agent](https://www.cnblogs.com/BaiCai/p/23874186)
+5. [AI 编程工具对比与开发经验分享](https://www.cnblogs.com/jiekzou/p/23873899)
+6. [由上次WPF熄屏引发的探索](https://www.cnblogs.com/dellbeat/p/23640979)
+7. [一线大厂的Git规范](https://www.cnblogs.com/12lisu/p/23873442)
+8. [关上电脑，Bot 还在继续跑任务？一次交代，多次执行：Personal Agent 的持续运行机制](https://www.cnblogs.com/Qiniu-developer/p/23873201)
+9. [Golang流媒体实战之一：体验开源项目lal](https://www.cnblogs.com/bolingcavalry/p/23866030)
+10. [常见通信怎么选：UART、I2C、SPI、CAN 与 USB 到底怎么选](https://www.cnblogs.com/zw-awa/p/23872134)
+11. [CSharpConvert：把 .NET 老项目翻成 Spring Boot，我怎么把"不花 token"的比例做到 76%~100%](https://www.cnblogs.com/Zhengxue/p/23872139)
+12. [二十多个轮子，最不立标准的那个今天发货：Vane.Pack 1.0.0 正式发布](https://www.cnblogs.com/netcasewqs/p/23872017)
+13. [深度误差补偿](https://www.cnblogs.com/QccupiedByAurora/p/23870896)
+14. [35岁：一名.NET开发者的转型路](https://www.cnblogs.com/dandan123/p/23871692)
+15. [【C++20特性】std::format](https://www.cnblogs.com/he-zhidan/p/23871170)
+16. [为什么多智能体时代需要 ADE？用 .NET 11 + Avalonia 12 + NativeAOT 打造开源智能体开发环境 Octopus](https://www.cnblogs.com/token-ai/p/23870434/why-octopus-is-an-ade)
+17. [vue3中computed的传参](https://www.cnblogs.com/IwishIcould/p/23831637)
+18. [别再背"512+64"了：RAG 分块策略深度剖析，从原理到 Java 生产实现](https://www.cnblogs.com/zrui-xyu/p/23868949)
+19. [深入理解指针](https://www.cnblogs.com/codigger/p/23868916)
+20. [CI 流水线单测优化实践](https://www.cnblogs.com/exioran/p/23868588)
 
 ## 精华帖子
 

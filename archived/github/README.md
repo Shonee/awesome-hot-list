@@ -1,6 +1,6 @@
 # GitHub热榜
 
-> 更新时间：2026-12-05 01:44:26
+> 更新时间：2026-12-05 08:40:14
 
 ## 每日趋势
 
@@ -10,10 +10,11 @@
 4. [openworker](https://github.com/andrewyng/openworker)
 5. [ciencia-da-computacao](https://github.com/Universidade-Livre/ciencia-da-computacao)
 6. [Droidspaces-OSS](https://github.com/ravindu644/Droidspaces-OSS)
-7. [infisical](https://github.com/Infisical/infisical)
-8. [plugins](https://github.com/cursor/plugins)
-9. [chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)
-10. [TradingAgents](https://github.com/TauricResearch/TradingAgents)
+7. [Decepticon](https://github.com/BitterSecurity/Decepticon)
+8. [infisical](https://github.com/Infisical/infisical)
+9. [plugins](https://github.com/cursor/plugins)
+10. [chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)
+11. [TradingAgents](https://github.com/TauricResearch/TradingAgents)
 
 ## 每周趋势
 
