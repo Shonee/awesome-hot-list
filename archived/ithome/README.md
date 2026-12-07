@@ -1,18 +1,18 @@
 # IT之家热榜
 
-> 更新时间：2026-12-07 12:01:10
+> 更新时间：2026-12-07 23:59:02
 
 ## 日榜
 
-1. [16+512G 7999 → 3899 元：华为 Pura 80 Pro+ 新低，配一英寸高动态主摄](https://www.ithome.com/1/037/712.htm)
-2. [红果短剧撤下“重生”“穿越”等入口](https://www.ithome.com/1/037/668.htm)
-3. [5499 → 3799 元：苹果 iPad mini 8 国补再降，可叠教育优惠 + 以旧换新](https://www.ithome.com/1/037/683.htm)
-4. [古尔曼：苹果 2027 年初将优先更新平价产品线，iPhone 18、MacBook Air、MacBook Neo 等在列](https://www.ithome.com/1/037/792.htm)
-5. [16+512G 8499 → 5399 元补货：华为 Mate80 Pro Max 风驰版配 9030 Pro 芯片](https://www.ithome.com/1/037/680.htm)
-6. [吉利星越 L PLUS 智混 SUV 上市：Flyme Auto2 智能座舱，先享价 14.77 万元起](https://www.ithome.com/1/037/762.htm)
-7. [今日大雪：雪纷飞，仲冬始](https://www.ithome.com/1/037/794.htm)
-8. [曝微信 iOS 版在直板 iPhone 也能实现液态玻璃，即将开启灰度](https://www.ithome.com/1/037/808.htm)
-9. [你的金币还有时间兑换：“微信支付有优惠”小程序关闭时间延期至 2027 年 2 月 28 日](https://www.ithome.com/1/037/780.htm)
-10. [消息称 SK 海力士明年不再生产 24GB LPDDR5X 移动端内存，手机厂商将 12~16GB 作为主流配置](https://www.ithome.com/1/037/716.htm)
-11. [法拉第未来收到纳斯达克退市决定，拟请求举行听证会](https://www.ithome.com/1/037/656.htm)
-12. [黄仁勋或许只是开始：消息称美国多家科技公司成立“作战室”，模拟应对质询](https://www.ithome.com/1/037/786.htm)
+1. [古尔曼：苹果 2027 年初将优先更新平价产品线，iPhone 18、MacBook Air、MacBook Neo 等在列](https://www.ithome.com/1/037/792.htm)
+2. [曝微信 iOS 版在直板 iPhone 也能实现液态玻璃，即将开启灰度](https://www.ithome.com/1/037/808.htm)
+3. [今日大雪：雪纷飞，仲冬始](https://www.ithome.com/1/037/794.htm)
+4. [小米 18 手机新色「碎冰紫」官图发布，卢伟冰称其为绝美标准版旗舰](https://www.ithome.com/1/037/870.htm)
+5. [小米卢伟冰：内存涨价远未结束，手机价格还会继续上涨](https://www.ithome.com/1/037/999.htm)
+6. [小米 18 手机定档 12 月 10 日发布：搭载高通第六代骁龙 8 至尊版处理器，双 2 亿徕卡影像](https://www.ithome.com/1/037/825.htm)
+7. [进一步打通苹果生态：华为鸿蒙 7 系统“130”版本再曝新特性，文件管理新增 iCloud 访问入口](https://www.ithome.com/1/037/881.htm)
+8. [高德地图：全球首个针对可折叠设计 iPhone 的分屏导航上线，鸿蒙和安卓后续就来](https://www.ithome.com/1/037/920.htm)
+9. [卢伟冰谈小米 18 新机：不是一台 Pro 级的标准版，而是一台“标准版 Pro”](https://www.ithome.com/1/037/846.htm)
+10. [新片《西游记之真假美猴王》回本无望、爱奇艺合作番剧被砍，米粒影业发布《一封遗书》](https://www.ithome.com/1/037/836.htm)
+11. [今年下半年唯二达成百万激活国产旗舰，曝华为 Mate 90 系列手机最新销量约 105.31 万台](https://www.ithome.com/1/038/092.htm)
+12. [虎牙因提供含有危害社会公德内容的网络表演，被没收违法所得 587.5 元、并处罚款 2 万元](https://www.ithome.com/1/038/191.htm)
