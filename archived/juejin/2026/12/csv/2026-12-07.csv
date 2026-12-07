@@ -49,3 +49,53 @@ index,title,desc,hot,url,image,source,type,ranking_id,surface,published_at,datet
 48,Agent 说发布成功，文章却 404：我补了 4 张回读收据,,72,https://juejin.cn/post/7715389914183729171,,掘金,热门文章,hot,hotlist,,2026-12-07 06:38:48
 49,从设计系统到 42 个编辑命令：让工具、设计师与设计流程共同构建 QuireKit 的原生 AI PPT,,72,https://juejin.cn/post/7715342244815618075,,掘金,热门文章,hot,hotlist,,2026-12-07 06:38:48
 50,上下文工程实战：为大模型 Agent 设计一套不掉链子的上下文系统,,72,https://juejin.cn/post/7715284568967233586,,掘金,热门文章,hot,hotlist,,2026-12-07 06:38:48
+1,一线大厂的Git规范,,657,https://juejin.cn/post/7715284568966037554,,掘金,热门文章,hot,hotlist,,2026-12-07 12:00:44
+2,写给前后端工程师的 AI Agent 学习全景图：从碎片概念到 0-1 上线交付,,531,https://juejin.cn/post/7715083820814778402,,掘金,热门文章,hot,hotlist,,2026-12-07 12:00:44
+3,淘宝搜不到的东西，能不能去全世界找？一个程序员的创业尝试,,432,https://juejin.cn/post/7715390924095963151,,掘金,热门文章,hot,hotlist,,2026-12-07 12:00:44
+4,夯爆了，影视界的 Codex 来了！,,387,https://juejin.cn/post/7715272637536174131,,掘金,热门文章,hot,hotlist,,2026-12-07 12:00:44
+5,抖音官方 CLI 上线：一句话搜同行爆款、扒文案，实测全记录,,297,https://juejin.cn/post/7715389914153533483,,掘金,热门文章,hot,hotlist,,2026-12-07 12:00:44
+6,再见 Claude，国模 SOTA 模型来了,,297,https://juejin.cn/post/7715275686123438089,,掘金,热门文章,hot,hotlist,,2026-12-07 12:00:44
+7,我是如何在一张2000元的卡上把 Qwen4-35B-A3B 从 8tok/s 调到 80tok/s 的？,,270,https://juejin.cn/post/7715284568967462962,,掘金,热门文章,hot,hotlist,,2026-12-07 12:00:44
+8,用 SolidJS 复刻 DeepSeek Chat —— 顺便把 ew-solid-ui 拷打了一遍,,234,https://juejin.cn/post/7715263486980440105,,掘金,热门文章,hot,hotlist,,2026-12-07 12:00:44
+9,"八巨头联署催促抗量子迁移，比特币为什么一度跌至约 52,000 美元？",,225,https://juejin.cn/post/7715106997562064931,,掘金,热门文章,hot,hotlist,,2026-12-07 12:00:44
+10,怎么让 AI 写十万行代码不腐化：我的 AGENTS.md、Pre-Push 门禁与活体 Wiki,,198,https://juejin.cn/post/7715588442160742440,,掘金,热门文章,hot,hotlist,,2026-12-07 12:00:44
+11,用 Google Antigravity 踩遍登录和环境坑后，我开源了个 30 秒只读体检脚本 + Agent Skill,,189,https://juejin.cn/post/7715275686121914377,,掘金,热门文章,hot,hotlist,,2026-12-07 12:00:44
+12,Agent Harness 架构演进与核心设计原则：基于 Pi、OpenCode、Hermes、OpenClaw 的对比研究,,171,https://juejin.cn/post/7715269542658015266,,掘金,热门文章,hot,hotlist,,2026-12-07 12:00:44
+13,1000人抢100头牛：Spring Boot悲观锁与事务防超卖实战,,171,https://juejin.cn/post/7715046466612527154,,掘金,热门文章,hot,hotlist,,2026-12-07 12:00:44
+14,「阴升阳降」不符合物理常识？我用一台热虹吸做了个可拆解的 3D 模型,,162,https://juejin.cn/post/7715488465362059318,,掘金,热门文章,hot,hotlist,,2026-12-07 12:00:44
+15,删掉 1800 行编排代码后，我用 Agent-Native + 薄 AOP 重写了内容工作台,,153,https://juejin.cn/post/7715391159489265664,,掘金,热门文章,hot,hotlist,,2026-12-07 12:00:44
+16,Electron 桌宠穿透：从 40ms 轮询到多矩形 + 心跳,,153,https://juejin.cn/post/7715418967343185974,,掘金,热门文章,hot,hotlist,,2026-12-07 12:00:44
+17,给电脑端喝水提醒工具做离线缓存：Service Worker 分层策略实战（附完整代码）,,144,https://juejin.cn/post/7715035187856638015,,掘金,热门文章,hot,hotlist,,2026-12-07 12:00:44
+18,Android 面试系列之-lifecycleScope 和 CoroutineScope(Dispatchers.Main),,144,https://juejin.cn/post/7715699153422598186,,掘金,热门文章,hot,hotlist,,2026-12-07 12:00:44
+19,Google 扫码验证卡住了？注册 Gmail 和登录谷歌账号跳二维码验证发短信的解决方法,,144,https://juejin.cn/post/7715094216569143339,,掘金,热门文章,hot,hotlist,,2026-12-07 12:00:44
+20,别再用“延迟双删”赌一致性：Canal + RocketMQ + Redis 的工业级缓存失效链路，以及 MySQL 分库分表前必须算清的那笔账,,135,https://juejin.cn/post/7715222587439169579,,掘金,热门文章,hot,hotlist,,2026-12-07 12:00:44
+21,一个被身份证认证逼出来的开源项目：AI 辅助开发实战,,135,https://juejin.cn/post/7715821520794615818,,掘金,热门文章,hot,hotlist,,2026-12-07 12:00:44
+22,看起来快 4 倍，实测只快 4%：Strata 与 llama.cpp 的 200K 长上下文对决！,,126,https://juejin.cn/post/7715588442151288847,,掘金,热门文章,hot,hotlist,,2026-12-07 12:00:44
+23,当了领导才知道，有些时候，骂人的话真的忍不住,,126,https://juejin.cn/post/7715283323451310107,,掘金,热门文章,hot,hotlist,,2026-12-07 12:00:44
+24,Vue3中watch的deep默认值：reactive与ref为什么相反,,126,https://juejin.cn/post/7715277685958017033,,掘金,热门文章,hot,hotlist,,2026-12-07 12:00:44
+25,Android 17 内存预算成为必修课,,126,https://juejin.cn/post/7715284568967282738,,掘金,热门文章,hot,hotlist,,2026-12-07 12:00:44
+26,Flutter Debug 为什么这么吃内存？这个破问题终于有人看了,,126,https://juejin.cn/post/7716044056498323471,,掘金,热门文章,hot,hotlist,,2026-12-07 12:00:44
+27,我在浏览器里试了试 PhotoCraft｜Rust + WASM 修图，是玩具还是生产力？,,117,https://juejin.cn/post/7715418967343022134,,掘金,热门文章,hot,hotlist,,2026-12-07 12:00:44
+28,上下文工程实战：把 LLM Agent 从「能跑」做到「可靠」,,117,https://juejin.cn/post/7715334115398516762,,掘金,热门文章,hot,hotlist,,2026-12-07 12:00:44
+29,用蜜标遏制 AI 智能体,,108,https://juejin.cn/post/7715390924106448896,,掘金,热门文章,hot,hotlist,,2026-12-07 12:00:44
+30,支付清结算（三）：T+1 在等什么,,108,https://juejin.cn/post/7715326207734677514,,掘金,热门文章,hot,hotlist,,2026-12-07 12:00:44
+31,豆包工作和WorkBuddy性价比评测,,99,https://juejin.cn/post/7715506688229621823,,掘金,热门文章,hot,hotlist,,2026-12-07 12:00:44
+32,我把颜色选择器拆成了 15 个插件，最后长成了 22 个包,,99,https://juejin.cn/post/7715733370110705715,,掘金,热门文章,hot,hotlist,,2026-12-07 12:00:44
+33,我让 4 位 AI 面试官打分，同一个我差了 40 分,,99,https://juejin.cn/post/7715269542658736162,,掘金,热门文章,hot,hotlist,,2026-12-07 12:00:44
+34,WorkBuddy 医学科研全流程实战指南：从临床数据清洗、选题检索到审稿投稿的 AI Agent 工作流,,90,https://juejin.cn/post/7715492239975383075,,掘金,热门文章,hot,hotlist,,2026-12-07 12:00:44
+35,WorkBuddy 零基础实战指南：搭建你的本地 AI 智能体工作台,,90,https://juejin.cn/post/7715492239975350307,,掘金,热门文章,hot,hotlist,,2026-12-07 12:00:44
+36,深入理解 Spring @RefreshScope：从入门用法到源码原理，再到举一反三实战扩展,,90,https://juejin.cn/post/7715275686123061257,,掘金,热门文章,hot,hotlist,,2026-12-07 12:00:44
+37,本地8B模型翻译外文书的可复用流水线,,90,https://juejin.cn/post/7715034013350953000,,掘金,热门文章,hot,hotlist,,2026-12-07 12:00:44
+38,场景设计题目：点赞系统,,90,https://juejin.cn/post/7715046618073301018,,掘金,热门文章,hot,hotlist,,2026-12-07 12:00:44
+39,生产性摩擦：当智能体写代码时仍要保持学习,,81,https://juejin.cn/post/7715746128234414114,,掘金,热门文章,hot,hotlist,,2026-12-07 12:00:44
+40,长安汽车把海外年销钉在100万辆，2030年要翻到200万——出海从故事变成基建,,81,https://juejin.cn/post/7715391200488488960,,掘金,热门文章,hot,hotlist,,2026-12-07 12:00:44
+41,GoldenEye 靶机通关记录,,81,https://juejin.cn/post/7715390951086571555,,掘金,热门文章,hot,hotlist,,2026-12-07 12:00:44
+42,Agent 说发布成功，文章却 404：我补了 4 张回读收据,,81,https://juejin.cn/post/7715389914183729171,,掘金,热门文章,hot,hotlist,,2026-12-07 12:00:44
+43,从设计系统到 42 个编辑命令：让工具、设计师与设计流程共同构建 QuireKit 的原生 AI PPT,,81,https://juejin.cn/post/7715342244815618075,,掘金,热门文章,hot,hotlist,,2026-12-07 12:00:44
+44,上下文工程实战：为大模型 Agent 设计一套不掉链子的上下文系统,,81,https://juejin.cn/post/7715284568967233586,,掘金,热门文章,hot,hotlist,,2026-12-07 12:00:44
+45,给运行态JVM进行端到端测试,,81,https://juejin.cn/post/7715052554732732454,,掘金,热门文章,hot,hotlist,,2026-12-07 12:00:44
+46,到底啥是千年虫2.0？为什么量子计算能够突破公钥私钥体系？什么是后量子密码？,,81,https://juejin.cn/post/7715678521902137353,,掘金,热门文章,hot,hotlist,,2026-12-07 12:00:44
+47,SPI、AutoService、KSP、ASM：编译时与运行时各做哪一步,,81,https://juejin.cn/post/7714980606443143210,,掘金,热门文章,hot,hotlist,,2026-12-07 12:00:44
+48,不登录、不上传、不订阅：我开源了一个跑在自己电脑上的 AI 办公工作台,,81,https://juejin.cn/post/7715701351158398985,,掘金,热门文章,hot,hotlist,,2026-12-07 12:00:44
+49,当 Claude Code 不再只是编程工具：我的开源求职工作台实践,,81,https://juejin.cn/post/7715263486980702249,,掘金,热门文章,hot,hotlist,,2026-12-07 12:00:44
+50,WorkBuddy 固然很香，但豆姐她免费呀,,81,https://juejin.cn/post/7715678521902186505,,掘金,热门文章,hot,hotlist,,2026-12-07 12:00:44
