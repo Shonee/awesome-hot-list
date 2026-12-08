@@ -1,6 +1,6 @@
 # 新浪热榜
 
-> 更新时间：2026-12-08 12:55:26
+> 更新时间：2026-12-09 00:15:58
 
 ## 新闻热榜
 
@@ -27,23 +27,23 @@
 
 ## 财经热榜
 
-1. [11月末我国外汇储备规模为33841亿美元 黄金储备连续25个月增加](https://finance.sina.com.cn/jjxw/2026-12-08/doc-inkciwkh3174389.shtml)
-2. [财经早报丨首提稳市机制！政治局会议释放新信号，张国清兼任上海市委书记丨2026年12月8日](https://finance.sina.com.cn/stock/y/2026-12-08/doc-inkckphr6667907.shtml)
-3. [信号明确！政治局会议部署稳市机制](https://finance.sina.com.cn/roll/2026-12-08/doc-inkckasa6333973.shtml)
+1. [信号明确！政治局会议部署稳市机制](https://finance.sina.com.cn/roll/2026-12-08/doc-inkckasa6333973.shtml)
+2. [11月末我国外汇储备规模为33841亿美元 黄金储备连续25个月增加](https://finance.sina.com.cn/jjxw/2026-12-08/doc-inkciwkh3174389.shtml)
+3. [海关总署：今年前11个月对美国进出口4万亿元 增长8.6%](https://finance.sina.com.cn/stock/bxjj/2026-12-08/doc-inkcktpw2944007.shtml)
 4. [人民日报：百年变局中，“稳”是一种“硬通货”](https://finance.sina.com.cn/jjxw/2026-12-08/doc-inkckhxv3133307.shtml)
-5. [比特币大跌只是配角 华尔街正掀起新一波赌博式投机热潮](https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkckpft3056515.shtml)
-6. [操盘必读：影响股市利好或利空消息_2026年12月8日_财经新闻](https://finance.sina.com.cn/stock/cpbd/2026-12-08/doc-inkckpft3083036.shtml)
-7. [段永平：Claude已经写了99%的代码了，码农的工作大概是没了](https://finance.sina.com.cn/roll/2026-12-08/doc-inkckpfy2994745.shtml)
-8. [美股科技股深夜重挫，美光市值蒸发超4100亿元，机构：全球股市或迎年末反弹行情](https://finance.sina.com.cn/wm/2026-12-08/doc-inkcisak3273022.shtml)
-9. [肉签来了！又一龙头今日上市](https://finance.sina.com.cn/stock/newstock/zxdt/2026-12-08/doc-inkckphr6677960.shtml)
-10. [12月8日收盘：美股三大股指收低 道指跌300点 纳指跌1% 英伟达和特斯拉遭抛售](https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkckhyt6719753.shtml)
-11. [600673，拟回购不超过12亿元并注销！利好来袭，高阶辅助驾驶有望加速落地，多家公司透露布局进展](https://finance.sina.com.cn/roll/2026-12-08/doc-inkckphr6678244.shtml)
-12. [股海导航_2026年12月8日_沪深股市公告与交易提示](https://finance.sina.com.cn/stock/s/2026-12-08/doc-inkckphr6699396.shtml)
-13. [12月8日外盘头条：特朗普威胁政府停摆将撤军 英伟达股东起诉董事会 万斯为黄仁勋辩护 SpaceX数据中心遭调查](https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkckhxy6215366.shtml)
+5. [男子戴着它睡了一夜，导致永久失明！是不少人的“刚需品”！](https://finance.sina.com.cn/wm/2026-12-08/doc-inkckxvu2878072.shtml)
+6. [财经早报丨首提稳市机制！政治局会议释放新信号，张国清兼任上海市委书记丨2026年12月8日](https://finance.sina.com.cn/stock/y/2026-12-08/doc-inkckphr6667907.shtml)
+7. [比特币大跌只是配角 华尔街正掀起新一波赌博式投机热潮](https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkckpft3056515.shtml)
+8. [操盘必读：影响股市利好或利空消息_2026年12月8日_财经新闻](https://finance.sina.com.cn/stock/cpbd/2026-12-08/doc-inkckpft3083036.shtml)
+9. [美股科技股深夜重挫，美光市值蒸发超4100亿元，机构：全球股市或迎年末反弹行情](https://finance.sina.com.cn/wm/2026-12-08/doc-inkcisak3273022.shtml)
+10. [600673，拟回购不超过12亿元并注销！利好来袭，高阶辅助驾驶有望加速落地，多家公司透露布局进展](https://finance.sina.com.cn/roll/2026-12-08/doc-inkckphr6678244.shtml)
+11. [段永平：Claude已经写了99%的代码了，码农的工作大概是没了](https://finance.sina.com.cn/roll/2026-12-08/doc-inkckpfy2994745.shtml)
+12. [肉签来了！又一龙头今日上市](https://finance.sina.com.cn/stock/newstock/zxdt/2026-12-08/doc-inkckphr6677960.shtml)
+13. [稳政策强改革 提振资本市场发展信心](https://finance.sina.com.cn/jjxw/2026-12-08/doc-inkckhxv3154128.shtml)
 14. [两部门发布社保基金境内投资管理新规](https://finance.sina.com.cn/jjxw/2026-12-08/doc-inkckhyt6750950.shtml)
-15. [四大证券报头版头条内容精华摘要_2026年12月8日_财经新闻](https://finance.sina.com.cn/stock/y/2026-12-08/doc-inkckpft3061169.shtml)
+15. [罗志恒：政治局会议释放的七大信号](https://finance.sina.com.cn/zl/china/2026-12-08/zl-inkckphr6763036.shtml)
 16. [泽连斯基：无法判断特朗普是不是“朋友”](https://finance.sina.com.cn/roll/2026-12-08/doc-inkckpfw6137503.shtml)
-17. [稳政策强改革 提振资本市场发展信心](https://finance.sina.com.cn/jjxw/2026-12-08/doc-inkckhxv3154128.shtml)
-18. [国产PCB设备订单放量 部分排单至2027年底](https://finance.sina.com.cn/roll/2026-12-08/doc-inkciwkh3177683.shtml)
-19. [12月中央政治局会议八处表述变化，如何指引明年经济？](https://finance.sina.com.cn/roll/2026-12-08/doc-inkcisac3377944.shtml)
-20. [12月8日隔夜要闻：美股收低 油价下跌 特斯拉英伟达重挫 欧洲央行确定新行长 美银预计联储将连续加息三次](https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkckhyt6761391.shtml)
+17. [A股，直线拉升！尾盘，又动手了！](https://finance.sina.com.cn/stock/marketresearch/2026-12-08/doc-inkcmecs2905640.shtml)
+18. [收评：三大股指均涨超1% 上涨个股超5200只](https://finance.sina.com.cn/tob/2026-12-08/doc-inkcmecs2860394.shtml)
+19. [12月8日收盘：美股三大股指收低 道指跌300点 纳指跌1% 英伟达和特斯拉遭抛售](https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkckhyt6719753.shtml)
+20. [12月中央政治局会议八处表述变化，如何指引明年经济？](https://finance.sina.com.cn/roll/2026-12-08/doc-inkcisac3377944.shtml)

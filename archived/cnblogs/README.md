@@ -1,29 +1,29 @@
 # 博客园热榜
 
-> 更新时间：2026-12-08 12:55:06
+> 更新时间：2026-12-09 00:15:34
 
 ## 最新帖子
 
-1. [数值与类型转换类异常【C# Exception 详解系列（四）】](https://www.cnblogs.com/hnzhengfy/p/23374364/Exception_d4)
-2. [AI 写代码时代，普通程序员到底靠什么吃饭？](https://www.cnblogs.com/Tom-shushu/p/23904395)
-3. [XG-040G-MF 刷机和性能测试](https://www.cnblogs.com/milton/p/23855751)
-4. [RK3572 Linux 应用开发③：RS-485、TCP/UDP 与看门狗](https://www.cnblogs.com/Tronlong818/p/23903471)
-5. [卷疯了！这个AI测试开源项目让20台手机并行测App！](https://www.cnblogs.com/jinjiangongzuoshi/p/23902895)
-6. [百度地图覆盖物事件、拖拽与层级（JSAPI 4.0）](https://www.cnblogs.com/map-3d-vis/p/23902757)
-7. [一天 3 万次合并，回滚率反而降了 40%：拆解 Anthropic 的 AI 时代代码评审体系](https://www.cnblogs.com/zrui-xyu/p/23902570)
-8. [CSAPP 学习笔记（下）](https://www.cnblogs.com/WBluuue/p/-/CSAPP_02)
-9. [132:质量不是测试部门兜底，如何让数字人的错误在上线前就暴露？](https://www.cnblogs.com/snidget/p/23901011)
-10. [从一个 1100 行的 C# demo 说起：小模型也能干活的三个前提](https://www.cnblogs.com/morec/p/23899948)
-11. [一行 C 走完的路：编译、链接，和它在内存里落到的位置](https://www.cnblogs.com/zw-awa/p/23899824)
-12. [30. 先进后出LIFO！ArkTS栈Stack实战详解](https://www.cnblogs.com/halfcode/p/23899816)
-13. [Redis 网络模型 | FreeRedis 架构解剖：连接池、集群哨兵、Pipeline 对照 SE.Redis](https://www.cnblogs.com/hugogoos/p/23850588)
-14. [【轻量化复现大模型 / π0.5】（5）PI0.5 训练全链路解析：数据、轨迹、标签](https://www.cnblogs.com/rossiXYZ/p/23831371)
-15. [一套 k8s 覆盖多云的参考实现](https://www.cnblogs.com/east4ming/p/23899121)
-16. [10年地图开发牛马，初体验百度地图 JSAPI 4.0](https://www.cnblogs.com/beyondma/p/23899030)
-17. [agent-card.json落地复盘：身份码溯源、权限分层与签名过渡的三个工程决策](https://www.cnblogs.com/wanyouAI/p/23897951)
-18. [LLaMA-Factory微调Qwen3Guard对照实现方案](https://www.cnblogs.com/mercury-meets-mars/p/23897910)
-19. [【API接入实战指南】ExtensionAbility 受限模块防误用指南](https://www.cnblogs.com/HarmonyOSSDK/p/23897848)
-20. [数据库调优](https://www.cnblogs.com/codigger/p/23897712)
+1. [【轻量化复现大模型 / π0.5】（6）训练 & 推理](https://www.cnblogs.com/rossiXYZ/p/23831377)
+2. [如何使用three.js/WebGL实现3D机场航站楼 之 楼层拆分与室内导览](https://www.cnblogs.com/yeyunfei/p/23665205/threejs-webgl-3d-terminal-floor-navigation)
+3. [换台电脑、换个 AI，活还能接着干：腾讯网盘想当 AI 时代的资料底座](https://www.cnblogs.com/shanyou/p/23909821)
+4. [【Azure Service Bus】Java SDK 使用 PeekLock 模式时，如何避免高并发导致的 SNAT 端口耗尽？](https://www.cnblogs.com/lulight/p/23909790)
+5. [外部 Flash：把参数放到一块 SPI 存储器里](https://www.cnblogs.com/zw-awa/p/23909464)
+6. [一个DSH插件把自己从「能出片」进化到「敢交付」](https://www.cnblogs.com/znlgis/p/23909358)
+7. [gin框架实现用户注册的功能点](https://www.cnblogs.com/ishoulgodo/p/23899395)
+8. [胸部 CT 肋骨骨折检测的工程实现](https://www.cnblogs.com/luofeel/p/23908648)
+9. [ATemplate让你的模板自带数据处理能力](https://www.cnblogs.com/rockey627/p/23908532)
+10. [tcp_rmem、tcp_wmem 和 tcp_mem，调优时到底该改哪个？](https://www.cnblogs.com/leikooo/p/23907660)
+11. [C# 如何给 Excel 单元格设置边框](https://www.cnblogs.com/jazz-z/p/23907002)
+12. [独立熔断三态状态机落地复盘：从"整体可用"到"逐能力可用"](https://www.cnblogs.com/wanyouAI/p/23905860)
+13. [在线扩容复盘：分片翻倍，数据搬迁与切流的三次回滚](https://www.cnblogs.com/dicengwanjialaozhang/p/23906781)
+14. [java并发利器--原子类Atomic*](https://www.cnblogs.com/jilodream/p/23906381)
+15. [删掉几十个工具和上千字提示词，Agent 反而更准更省？拆解微软 Freehand 的轻量化 Harness 设计](https://www.cnblogs.com/Qiniu-developer/p/23906157)
+16. [Golang流媒体实战之五：lal推流服务源码阅读](https://www.cnblogs.com/bolingcavalry/p/23904073)
+17. [数值与类型转换类异常【C# Exception 详解系列（四）】](https://www.cnblogs.com/hnzhengfy/p/23374364/Exception_d4)
+18. [AI 写代码时代，普通程序员到底靠什么吃饭？](https://www.cnblogs.com/Tom-shushu/p/23904395)
+19. [XG-040G-MF 刷机和性能测试](https://www.cnblogs.com/milton/p/23855751)
+20. [RK3572 Linux 应用开发③：RS-485、TCP/UDP 与看门狗](https://www.cnblogs.com/Tronlong818/p/23903471)
 
 ## 精华帖子
 
@@ -50,9 +50,9 @@
 
 ## 48 小时阅读排行
 
-1. [锁还没被撬开，八家科技巨头为什么急着换锁？](https://www.cnblogs.com/shanyou/p/23887647)
+1. [AI 写代码时代，普通程序员到底靠什么吃饭？](https://www.cnblogs.com/Tom-shushu/p/23904395)
 2. [从 Claude Code 到 DeepSeek Harness，一文看懂六大 Agent Loop 核心架构](https://www.cnblogs.com/aifrontiers/p/23865117)
-3. [手写最快，AutoMapper 最好用 —— 二十多个轮子，一个一个发（这一篇：用了十五年磨出来的映射库）](https://www.cnblogs.com/netcasewqs/p/23886490)
-4. [一千年前铜人注水验针，今天我让 AI 把它点亮了](https://www.cnblogs.com/gogoSandy/p/23891070)
-5. [【WorkBuddy】操控浏览器](https://www.cnblogs.com/blknemo/p/23886963)
-6. [上周热点回顾（11.30-12.6）](https://www.cnblogs.com/cmt/p/23891827)
+3. [一千年前铜人注水验针，今天我让 AI 把它点亮了](https://www.cnblogs.com/gogoSandy/p/23891070)
+4. [上周热点回顾（11.30-12.6）](https://www.cnblogs.com/cmt/p/23891827)
+5. [写页面的人变少了，但前端并没有变简单：写在 2026 年末](https://www.cnblogs.com/abinzhao/p/23895919)
+6. [一天 3 万次合并，回滚率反而降了 40%：拆解 Anthropic 的 AI 时代代码评审体系](https://www.cnblogs.com/zrui-xyu/p/23902570)
