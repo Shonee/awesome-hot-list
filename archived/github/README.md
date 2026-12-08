@@ -1,6 +1,6 @@
 # GitHub热榜
 
-> 更新时间：2026-12-07 23:58:28
+> 更新时间：2026-12-08 12:55:02
 
 ## 每日趋势
 
@@ -134,4 +134,5 @@
 
 1. [archify](https://github.com/tt-a1i/archify)
 2. [marketingskills](https://github.com/coreyhaines31/marketingskills)
-3. [antigravity-context-viewer](https://github.com/elviscjn-cjn/antigravity-context-viewer)
+3. [antigravity-proxy](https://github.com/yuaotian/antigravity-proxy)
+4. [antigravity-context-viewer](https://github.com/elviscjn-cjn/antigravity-context-viewer)

@@ -1,6 +1,6 @@
 # 新浪热榜
 
-> 更新时间：2026-12-07 23:58:57
+> 更新时间：2026-12-08 12:55:26
 
 ## 新闻热榜
 
@@ -27,23 +27,23 @@
 
 ## 财经热榜
 
-1. [中央政治局会议：完善资本市场稳市机制，促进资本市场平稳健康发展](https://finance.sina.com.cn/china/2026-12-07/doc-inkchuws6646949.shtml)
-2. [女子主动辞职后发现怀孕要求复职被拒](https://finance.sina.com.cn/jjxw/2026-12-07/doc-inkchkhw6751440.shtml)
-3. [一觉醒来，黄金涨破3800美元，国际油价下挫，比特币反弹大涨超8%](https://finance.sina.com.cn/roll/2026-12-07/doc-inkchczt7125679.shtml)
-4. [美国证券交易所开启“23/5”交易模式：每周5天、每天23小时交易](https://finance.sina.com.cn/jjxw/2026-12-07/doc-inkchkht3511798.shtml)
-5. [今天10点起，部分美股迎来新交易时段](https://finance.sina.com.cn/roll/2026-12-07/doc-inkchczt7133801.shtml)
-6. [美股迈入每周五天、每天23小时交易时代 亚洲投资者迎来新机会](https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkchcza3512758.shtml)
-7. [操盘必读：影响股市利好或利空消息_2026年12月7日_财经新闻](https://finance.sina.com.cn/stock/cpbd/2026-12-07/doc-inkchcyv3517497.shtml)
-8. [英伟达危机远未结束！黄仁勋本周再接受机密质询，董事会也被要求担责](https://finance.sina.com.cn/stock/bxjj/2026-12-07/doc-inkchkhw6675806.shtml)
-9. [上证报头版：稳市政策效果持续显现 多路资金加力入市](https://finance.sina.com.cn/roll/2026-12-07/doc-inkcfxsx3592838.shtml)
-10. [中共中央决定：张国清同志兼任上海市委委员、常委、书记](https://finance.sina.com.cn/china/2026-12-07/doc-inkcifni3399086.shtml)
-11. [美股正式开启“23/5”交易模式 距全天候股票市场更近一步](https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkchkhw6749751.shtml)
-12. [美股重磅！今日10点，纳斯达克等开启23小时交易，影响几何？](https://finance.sina.com.cn/wm/2026-12-07/doc-inkchcza3512411.shtml)
-13. [字节头号女高管，退居幕后了](https://finance.sina.com.cn/stock/2026-12-07/doc-inkchqrp7050670.shtml)
-14. [12月7日周末要闻：特朗普要求美联储大幅降息 美股开始23/5交易 沙特首都地标性建筑遭袭 以色列已成功组阁](https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkcfxta6833204.shtml)
-15. [证监会拟立新规 严惩内幕交易违法行为](https://finance.sina.com.cn/jjxw/2026-12-07/doc-inkcfpcz7350261.shtml)
-16. [政策底已明确，情绪与资金如何回应？关注两场重要会议](https://finance.sina.com.cn/roll/2026-12-07/doc-inkchkhy3454967.shtml)
-17. [固态电池标准将“开工”！产业化提速，绩优高增长潜力股曝光](https://finance.sina.com.cn/roll/2026-12-07/doc-inkchcyy6739556.shtml)
-18. [“房地产市场已死”！特朗普炮轰美联储，高呼需要“大幅降息”](https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-07/doc-inkchcyy6723871.shtml)
-19. [今天上午9时58分，江西萍乡一烟花爆竹厂突发爆炸，目前伤亡情况不明](https://finance.sina.com.cn/roll/2026-12-07/doc-inkchqqr3504160.shtml)
-20. [财经早报丨美股将开启23小时交易与A股将重合3.5小时，美司法部长：没证据显示黄仁勋涉犯罪丨2026年12月7日](https://finance.sina.com.cn/stock/y/2026-12-07/doc-inkchcza3514667.shtml)
+1. [11月末我国外汇储备规模为33841亿美元 黄金储备连续25个月增加](https://finance.sina.com.cn/jjxw/2026-12-08/doc-inkciwkh3174389.shtml)
+2. [财经早报丨首提稳市机制！政治局会议释放新信号，张国清兼任上海市委书记丨2026年12月8日](https://finance.sina.com.cn/stock/y/2026-12-08/doc-inkckphr6667907.shtml)
+3. [信号明确！政治局会议部署稳市机制](https://finance.sina.com.cn/roll/2026-12-08/doc-inkckasa6333973.shtml)
+4. [人民日报：百年变局中，“稳”是一种“硬通货”](https://finance.sina.com.cn/jjxw/2026-12-08/doc-inkckhxv3133307.shtml)
+5. [比特币大跌只是配角 华尔街正掀起新一波赌博式投机热潮](https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkckpft3056515.shtml)
+6. [操盘必读：影响股市利好或利空消息_2026年12月8日_财经新闻](https://finance.sina.com.cn/stock/cpbd/2026-12-08/doc-inkckpft3083036.shtml)
+7. [段永平：Claude已经写了99%的代码了，码农的工作大概是没了](https://finance.sina.com.cn/roll/2026-12-08/doc-inkckpfy2994745.shtml)
+8. [美股科技股深夜重挫，美光市值蒸发超4100亿元，机构：全球股市或迎年末反弹行情](https://finance.sina.com.cn/wm/2026-12-08/doc-inkcisak3273022.shtml)
+9. [肉签来了！又一龙头今日上市](https://finance.sina.com.cn/stock/newstock/zxdt/2026-12-08/doc-inkckphr6677960.shtml)
+10. [12月8日收盘：美股三大股指收低 道指跌300点 纳指跌1% 英伟达和特斯拉遭抛售](https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkckhyt6719753.shtml)
+11. [600673，拟回购不超过12亿元并注销！利好来袭，高阶辅助驾驶有望加速落地，多家公司透露布局进展](https://finance.sina.com.cn/roll/2026-12-08/doc-inkckphr6678244.shtml)
+12. [股海导航_2026年12月8日_沪深股市公告与交易提示](https://finance.sina.com.cn/stock/s/2026-12-08/doc-inkckphr6699396.shtml)
+13. [12月8日外盘头条：特朗普威胁政府停摆将撤军 英伟达股东起诉董事会 万斯为黄仁勋辩护 SpaceX数据中心遭调查](https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkckhxy6215366.shtml)
+14. [两部门发布社保基金境内投资管理新规](https://finance.sina.com.cn/jjxw/2026-12-08/doc-inkckhyt6750950.shtml)
+15. [四大证券报头版头条内容精华摘要_2026年12月8日_财经新闻](https://finance.sina.com.cn/stock/y/2026-12-08/doc-inkckpft3061169.shtml)
+16. [泽连斯基：无法判断特朗普是不是“朋友”](https://finance.sina.com.cn/roll/2026-12-08/doc-inkckpfw6137503.shtml)
+17. [稳政策强改革 提振资本市场发展信心](https://finance.sina.com.cn/jjxw/2026-12-08/doc-inkckhxv3154128.shtml)
+18. [国产PCB设备订单放量 部分排单至2027年底](https://finance.sina.com.cn/roll/2026-12-08/doc-inkciwkh3177683.shtml)
+19. [12月中央政治局会议八处表述变化，如何指引明年经济？](https://finance.sina.com.cn/roll/2026-12-08/doc-inkcisac3377944.shtml)
+20. [12月8日隔夜要闻：美股收低 油价下跌 特斯拉英伟达重挫 欧洲央行确定新行长 美银预计联储将连续加息三次](https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkckhyt6761391.shtml)
