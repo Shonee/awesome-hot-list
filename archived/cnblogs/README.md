@@ -1,29 +1,29 @@
 # 博客园热榜
 
-> 更新时间：2026-12-09 10:00:54
+> 更新时间：2026-12-09 22:40:15
 
 ## 最新帖子
 
-1. [把东西放到指定的位置：链接脚本、__attribute__、inline 与内联汇编](https://www.cnblogs.com/zw-awa/p/23913483)
-2. [135-缓存命中率99%，数据库为什么还会崩？](https://www.cnblogs.com/snidget/p/23913367)
-3. [MySQL 深分页实战：订单表翻到第 100 万条，别让数据库先白干 100 万次](https://www.cnblogs.com/zrui-xyu/p/23913252)
-4. [百度地图地点检索 LocalSearch：关键字搜索 POI 并在地图上标注（JSAPI 4.0）](https://www.cnblogs.com/map-3d-vis/p/23913239)
-5. [太狠了！谷歌又开源一款测试框架：googletest 帮你自动测代码!](https://www.cnblogs.com/jinjiangongzuoshi/p/23912727)
-6. [语音降噪模型GTCRN学习笔记(三)](https://www.cnblogs.com/talkaudiodev/p/23882505)
-7. [31. 键值对存取O(1)！ArkTS的HashMap实战详解](https://www.cnblogs.com/halfcode/p/23912593)
-8. [SpringBoot层面的安全问题，踩过的坑和实战配置](https://www.cnblogs.com/zhangs1986/p/23469175)
-9. [Win10 安装 OpenSSH 实用指南](https://www.cnblogs.com/jyzhao/p/23912437)
-10. [Golang流媒体实战之六：lal拉流服务源码阅读](https://www.cnblogs.com/bolingcavalry/p/23911165)
-11. [【轻量化复现大模型 / π0.5】（6）训练 & 推理](https://www.cnblogs.com/rossiXYZ/p/23831377)
-12. [如何使用three.js/WebGL实现3D机场航站楼 之 楼层拆分与室内导览](https://www.cnblogs.com/yeyunfei/p/23665205/threejs-webgl-3d-terminal-floor-navigation)
-13. [换台电脑、换个 AI，活还能接着干：腾讯网盘想当 AI 时代的资料底座](https://www.cnblogs.com/shanyou/p/23909821)
-14. [【Azure Service Bus】Java SDK 使用 PeekLock 模式时，如何避免高并发导致的 SNAT 端口耗尽？](https://www.cnblogs.com/lulight/p/23909790)
-15. [外部 Flash：把参数放到一块 SPI 存储器里](https://www.cnblogs.com/zw-awa/p/23909464)
-16. [一个DSH插件把自己从「能出片」进化到「敢交付」](https://www.cnblogs.com/znlgis/p/23909358)
-17. [gin框架实现用户注册的功能点](https://www.cnblogs.com/ishoulgodo/p/23899395)
-18. [胸部 CT 肋骨骨折检测的工程实现](https://www.cnblogs.com/luofeel/p/23908648)
-19. [ATemplate让你的模板自带数据处理能力](https://www.cnblogs.com/rockey627/p/23908532)
-20. [tcp_rmem、tcp_wmem 和 tcp_mem，调优时到底该改哪个？](https://www.cnblogs.com/leikooo/p/23907660)
+1. [32. 自动去重！ArkTS的HashSet实战详解](https://www.cnblogs.com/halfcode/p/23922732)
+2. [【轻量化复现大模型 / π0.5】（7）Transformer的作用](https://www.cnblogs.com/rossiXYZ/p/23922430)
+3. [14B 模型仅需 1.5 秒：fal 模型权重加载优化之道](https://www.cnblogs.com/JuiceData/p/23921042)
+4. [双声道 WAV 只有左边有声？用 FFmpeg 排查](https://www.cnblogs.com/RecordingengineerTAO/p/23920934)
+5. [推理小知识｜从 GLM-5.4 的 28 层双循环，到 22.8MB 的零 LoRA 外挂，看看 Loop Transformer 如何增加有效深度](https://www.cnblogs.com/Qiniu-developer/p/23919565)
+6. [Casebook 1.0.0：让 AI 从编写用例走向实际执行](https://www.cnblogs.com/fnng/p/23919156)
+7. [Nginx反向代理部署实战_AlmaLinux9编译安装_前后端分离项目从0到上线_附高频报错排](https://www.cnblogs.com/xsge/p/23918549)
+8. [.NET 10 插件热插拔踩坑实录：如何用 AssemblyLoadContext 做到不停机替换、不锁 DLL 且不内存泄漏](https://www.cnblogs.com/fits/p/23917457)
+9. [Three.js 项目实战：做了 6 张可以走进去的 3D 圣诞贺卡（附源码）](https://www.cnblogs.com/mengrennwpu/p/23917318)
+10. [UCalendar 截图工具的完整实现](https://www.cnblogs.com/ucfar/p/23916734)
+11. [K8S 之 RBAC 授权](https://www.cnblogs.com/yaqiangliu/p/23916412)
+12. [用 Remotion 做第一条技术视频：从操作到导出，附实拍截图](https://www.cnblogs.com/uniqueDong/p/23915792)
+13. [做了 20 次组间比较，总有一次「显著」：多重比较怎么处理](https://www.cnblogs.com/choicesages/p/23915693)
+14. [JDK8、JDK11、JDK17、JDK21和JDK25，到底该选哪个版本？](https://www.cnblogs.com/12lisu/p/23915032)
+15. [关于神经网络演进的一些想法](https://www.cnblogs.com/codigger/p/23914763)
+16. [MQTT 协议原理 | 连不上又查不出原因：先看 CONNECT 前 10 个字节](https://www.cnblogs.com/hugogoos/p/23882211)
+17. [Oracle数据库文件损坏类故障：分析框架与处置手册](https://www.cnblogs.com/liuziyi1/p/23914221)
+18. [把东西放到指定的位置：链接脚本、__attribute__、inline 与内联汇编](https://www.cnblogs.com/zw-awa/p/23913483)
+19. [135-缓存命中率99%，数据库为什么还会崩？](https://www.cnblogs.com/snidget/p/23913367)
+20. [MySQL 深分页实战：订单表翻到第 100 万条，别让数据库先白干 100 万次](https://www.cnblogs.com/zrui-xyu/p/23913252)
 
 ## 精华帖子
 
@@ -51,8 +51,8 @@
 ## 48 小时阅读排行
 
 1. [AI 写代码时代，普通程序员到底靠什么吃饭？](https://www.cnblogs.com/Tom-shushu/p/23904395)
-2. [写页面的人变少了，但前端并没有变简单：写在 2026 年末](https://www.cnblogs.com/abinzhao/p/23895919)
-3. [一天 3 万次合并，回滚率反而降了 40%：拆解 Anthropic 的 AI 时代代码评审体系](https://www.cnblogs.com/zrui-xyu/p/23902570)
-4. [从一个 1100 行的 C# demo 说起：小模型也能干活的三个前提](https://www.cnblogs.com/morec/p/23899948)
-5. [用 Tauri 和 Rust 写了个图像标注工具，把过程和取舍记下来](https://www.cnblogs.com/gupingan/p/23889002)
-6. [2026美亚杯资格赛wp纯手搓版（1-71全解）](https://www.cnblogs.com/Yhsec/p/23697498)
+2. [一天 3 万次合并，回滚率反而降了 40%：拆解 Anthropic 的 AI 时代代码评审体系](https://www.cnblogs.com/zrui-xyu/p/23902570)
+3. [从一个 1100 行的 C# demo 说起：小模型也能干活的三个前提](https://www.cnblogs.com/morec/p/23899948)
+4. [.NET 10 插件热插拔踩坑实录：如何用 AssemblyLoadContext 做到不停机替换、不锁 DLL 且不内存泄漏](https://www.cnblogs.com/fits/p/23917457)
+5. [卷疯了！这个AI测试开源项目让20台手机并行测App！](https://www.cnblogs.com/jinjiangongzuoshi/p/23902895)
+6. [JDK8、JDK11、JDK17、JDK21和JDK25，到底该选哪个版本？](https://www.cnblogs.com/12lisu/p/23915032)

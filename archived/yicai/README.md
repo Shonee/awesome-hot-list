@@ -1,11 +1,10 @@
 # 第一财经热榜
 
-> 更新时间：2026-12-09 10:01:28
+> 更新时间：2026-12-09 22:42:19
 
 ## 首页头条
 
-1. [资本市场稳市重点明晰，增量政策值得期待](https://www.yicai.com/news/103473768.html)
-2. [多地政策引导住房品质提升，“好房子”建设新一轮周期开启](https://www.yicai.com/news/103473232.html)
-3. [羊年生肖酒扎堆上新：热度下降、渠道观望，“换皮”玩法难以为继](https://www.yicai.com/news/103472915.html)
-4. [鲸鱼宝爆雷背后：隐秘的底层资产是什么？](https://www.yicai.com/news/103471817.html)
-5. [撤标签、改剧名、闯海外，AI短剧产业进入调整期](https://www.yicai.com/news/103473104.html)
+1. [11月核心CPI保持稳定，促消费仍有政策空间](https://www.yicai.com/news/103475394.html)
+2. [陆续到账！四大行将发现金红包](https://www.yicai.com/news/103475133.html)
+3. [多地公积金能交物业费了，你的“养房钱”有了新出处](https://www.yicai.com/news/103475104.html)
+4. [短剧爆发，游戏行业有危机感了](https://www.yicai.com/news/103475150.html)
