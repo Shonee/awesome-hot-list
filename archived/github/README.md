@@ -1,6 +1,6 @@
 # GitHub热榜
 
-> 更新时间：2026-12-09 00:15:30
+> 更新时间：2026-12-09 10:00:50
 
 ## 每日趋势
 
@@ -105,21 +105,22 @@
 ## Go
 
 1. [gopeed](https://github.com/GopeedLab/gopeed)
-2. [awesome-go](https://github.com/avelino/awesome-go)
-3. [age](https://github.com/FiloSottile/age)
-4. [tailcat](https://github.com/tailscale/tailcat)
-5. [agent-beacon](https://github.com/Asymptote-Labs/agent-beacon)
-6. [istio](https://github.com/istio/istio)
-7. [traefik](https://github.com/traefik/traefik)
-8. [gortex](https://github.com/zzet/gortex)
-9. [TypeScript](https://github.com/microsoft/TypeScript)
-10. [Pentest-Swarm-AI](https://github.com/Armur-Ai/Pentest-Swarm-AI)
-11. [mcp-toolbox](https://github.com/googleapis/mcp-toolbox)
-12. [k3s](https://github.com/k3s-io/k3s)
-13. [glow](https://github.com/charmbracelet/glow)
-14. [cockroach](https://github.com/cockroachdb/cockroach)
-15. [netdata](https://github.com/netdata/netdata)
-16. [tinygo](https://github.com/tinygo-org/tinygo)
+2. [ARTEX](https://github.com/BaaRai/ARTEX)
+3. [awesome-go](https://github.com/avelino/awesome-go)
+4. [age](https://github.com/FiloSottile/age)
+5. [tailcat](https://github.com/tailscale/tailcat)
+6. [agent-beacon](https://github.com/Asymptote-Labs/agent-beacon)
+7. [istio](https://github.com/istio/istio)
+8. [traefik](https://github.com/traefik/traefik)
+9. [gortex](https://github.com/zzet/gortex)
+10. [TypeScript](https://github.com/microsoft/TypeScript)
+11. [Pentest-Swarm-AI](https://github.com/Armur-Ai/Pentest-Swarm-AI)
+12. [mcp-toolbox](https://github.com/googleapis/mcp-toolbox)
+13. [k3s](https://github.com/k3s-io/k3s)
+14. [glow](https://github.com/charmbracelet/glow)
+15. [cockroach](https://github.com/cockroachdb/cockroach)
+16. [netdata](https://github.com/netdata/netdata)
+17. [tinygo](https://github.com/tinygo-org/tinygo)
 
 ## HTML
 
