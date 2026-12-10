@@ -1,22 +1,21 @@
 # GitHub热榜
 
-> 更新时间：2026-12-09 22:40:10
+> 更新时间：2026-12-10 13:30:03
 
 ## 每日趋势
 
-1. [chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)
-2. [magnitude](https://github.com/magnitudedev/magnitude)
-3. [Decepticon](https://github.com/BitterSecurity/Decepticon)
-4. [unsloth](https://github.com/unslothai/unsloth)
-5. [hindsight](https://github.com/hindsightai/hindsight)
-6. [ruflo](https://github.com/ruvnet/ruflo)
-7. [context-mode](https://github.com/mksglu/context-mode)
-8. [locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)
-9. [LangBot](https://github.com/langbot-app/LangBot)
-10. [sellbird](https://github.com/ethanplusai/sellbird)
-11. [rancher](https://github.com/rancher/rancher)
-12. [ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook)
-13. [elasticsearch](https://github.com/elastic/elasticsearch)
+1. [magnitude](https://github.com/magnitudedev/magnitude)
+2. [Decepticon](https://github.com/BitterSecurity/Decepticon)
+3. [unsloth](https://github.com/unslothai/unsloth)
+4. [hindsight](https://github.com/hindsightai/hindsight)
+5. [ruflo](https://github.com/ruvnet/ruflo)
+6. [context-mode](https://github.com/mksglu/context-mode)
+7. [locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)
+8. [LangBot](https://github.com/langbot-app/LangBot)
+9. [sellbird](https://github.com/ethanplusai/sellbird)
+10. [rancher](https://github.com/rancher/rancher)
+11. [ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook)
+12. [elasticsearch](https://github.com/elastic/elasticsearch)
 
 ## 每周趋势
 
@@ -91,12 +90,13 @@
 7. [unsloth](https://github.com/unslothai/unsloth)
 8. [i-have-adhd](https://github.com/ayghri/i-have-adhd)
 9. [Decepticon](https://github.com/BitterSecurity/Decepticon)
-10. [manim](https://github.com/ManimCommunity/manim)
-11. [ty](https://github.com/astral-sh/ty)
-12. [icm-architect](https://github.com/RinDig/icm-architect)
-13. [sellbird](https://github.com/ethanplusai/sellbird)
-14. [LangBot](https://github.com/langbot-app/LangBot)
-15. [halo](https://github.com/whitecircle/halo)
+10. [Gravitas](https://github.com/udaysharmadev/Gravitas)
+11. [manim](https://github.com/ManimCommunity/manim)
+12. [ty](https://github.com/astral-sh/ty)
+13. [icm-architect](https://github.com/RinDig/icm-architect)
+14. [sellbird](https://github.com/ethanplusai/sellbird)
+15. [LangBot](https://github.com/langbot-app/LangBot)
+16. [halo](https://github.com/whitecircle/halo)
 
 ## Go
 
@@ -147,8 +147,9 @@
 2. [marketingskills](https://github.com/coreyhaines31/marketingskills)
 3. [OpenCLI](https://github.com/jackwener/OpenCLI)
 4. [ECC](https://github.com/affaan-m/ECC)
-5. [context-mode](https://github.com/mksglu/context-mode)
-6. [prettier](https://github.com/prettier/prettier)
-7. [Chart.js](https://github.com/chartjs/Chart.js)
-8. [eslint](https://github.com/eslint/eslint)
-9. [remote-jobs](https://github.com/remoteintech/remote-jobs)
+5. [phaser](https://github.com/phaserjs/phaser)
+6. [context-mode](https://github.com/mksglu/context-mode)
+7. [prettier](https://github.com/prettier/prettier)
+8. [Chart.js](https://github.com/chartjs/Chart.js)
+9. [eslint](https://github.com/eslint/eslint)
+10. [remote-jobs](https://github.com/remoteintech/remote-jobs)
