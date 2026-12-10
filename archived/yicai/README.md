@@ -1,11 +1,10 @@
 # 第一财经热榜
 
-> 更新时间：2026-12-10 13:30:37
+> 更新时间：2026-12-11 05:15:51
 
 ## 首页头条
 
-1. [特朗普抗议无效！美联储鹰派加息，明年或再上调50个基点](https://www.yicai.com/news/103475670.html)
-2. [投资者索赔，英伟达面临8起新诉讼](https://www.yicai.com/news/103476122.html)
-3. [多地公积金能交物业费了，你的“养房钱”有了新出处](https://www.yicai.com/news/103475104.html)
-4. [11月核心CPI保持稳定，促消费仍有政策空间](https://www.yicai.com/news/103475394.html)
-5. [陆续到账！四大行将发现金红包](https://www.yicai.com/news/103475133.html)
+1. [美联储年内二次加息落定，金价“V型”震荡后怎么走？](https://www.yicai.com/news/103477010.html)
+2. [今年纯电车销量超过燃油车了](https://www.yicai.com/news/103476833.html)
+3. [元旦旅游提前升温，雪假进入2.0时代](https://www.yicai.com/news/103477279.html)
+4. [高中学龄人口2029年达峰，普高学位未来5年持续扩容](https://www.yicai.com/news/103477234.html)
