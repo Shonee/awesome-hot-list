@@ -1,16 +1,14 @@
 # V2EX热榜
 
-> 更新时间：2026-12-11 05:16:08
+> 更新时间：2026-12-11 19:02:59
 
 ## 热门主题
 
-1. [你们公司有这样的人吗](https://www.v2ex.com/t/1263560)
-2. [115 网盘， 18 年 VIP/800 元/无空间，值不值得上车，有没有跑路风险？](https://www.v2ex.com/t/1263499)
-3. [为啥我在 V2EX 逛了这么久, 没有人向我主动推荐 WD-40 ?](https://www.v2ex.com/t/1263521)
-4. [真是离了大谱了，我司要求 Redis 挂了的情况下应用必须正常运行](https://www.v2ex.com/t/1263638)
-5. [北京高性价比、干净早餐（练薄肌）](https://www.v2ex.com/t/1263487)
-6. [小怪癖收集，我先来](https://www.v2ex.com/t/1263546)
-7. [兄弟，你屁股还好吗](https://www.v2ex.com/t/1263542)
-8. [我开始讨厌 AI](https://www.v2ex.com/t/1263486)
-9. [最近卸载了 codex 里 superpowers](https://www.v2ex.com/t/1263517)
-10. [免费开源的 V2EX 客户端上架了](https://www.v2ex.com/t/1263510)
+1. [求助，老公被裁后在家炒股一年](https://www.v2ex.com/t/1263917)
+2. [上了 10 年班才发现 windows 可以快速复制绝对路径](https://www.v2ex.com/t/1263801)
+3. [刚在 x 上看到一个话题 你用的第一个代码编辑器是什么？](https://www.v2ex.com/t/1263831)
+4. [求助, 发现家里人在赌博该怎么办](https://www.v2ex.com/t/1263817)
+5. [请教一下海归入职地方国企的问题](https://www.v2ex.com/t/1263834)
+6. [Orca 很好，但它太重了，我做了轻量开源的原生 App「Cove」，无 WebView 套壳，支持原生 iOS 和 Android](https://www.v2ex.com/t/1263766)
+7. [不降薪找不到工作了吗？](https://www.v2ex.com/t/1263776)
+8. [现在就是处于人生的至暗时刻](https://www.v2ex.com/t/1263800)

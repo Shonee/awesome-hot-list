@@ -1,16 +1,16 @@
 # 雪球热榜
 
-> 更新时间：2026-12-11 05:15:54
+> 更新时间：2026-12-11 19:02:38
 
 ## 热门话题
 
-1. [国产替代全线爆发，科创芯片板块大涨](https://xueqiu.com/hot_event/540181)
-2. [半导体设备板块走高，臻宝科技涨停](https://xueqiu.com/hot_event/540120)
-3. [白酒板块持续活跃，舍得酒业涨停](https://xueqiu.com/hot_event/540096)
-4. [旅游酒店概念延续强势，峨眉山A二连板](https://xueqiu.com/hot_event/540089)
-5. [月月有评估！12月分红来了](https://xueqiu.com/hot_event/540085)
-6. [美联储加息25bp，明年或再加三次](https://xueqiu.com/hot_event/540065)
-7. [美光科技大涨，存储芯片需求持续升温](https://xueqiu.com/hot_event/540025)
-8. [宁德时代收盘价跌破200元](https://xueqiu.com/hot_event/539881)
-9. [短剧概念活跃，横店影视涨停](https://xueqiu.com/hot_event/539780)
-10. [算力芯片概念回升，摩尔线程大涨](https://xueqiu.com/hot_event/539774)
+1. [贵州茅台中期每股派现25.6元](https://xueqiu.com/hot_event/540674)
+2. [布伦特原油跌幅扩大至5%](https://xueqiu.com/hot_event/540608)
+3. [方三文对话璞桥资产创始人曹名长：从概率出发——买高性价比的公司](https://xueqiu.com/hot_event/539575)
+4. [大消费板块拉升，青岛食品涨停](https://xueqiu.com/hot_event/540484)
+5. [DS拟2500亿美元估值IPO，概念股多股涨停](https://xueqiu.com/hot_event/540476)
+6. [零售板块低开高走，中百集团涨停](https://xueqiu.com/hot_event/540455)
+7. [农业股走势活跃，金健米业涨停](https://xueqiu.com/hot_event/540456)
+8. [旅游酒店股持续活跃，桂林旅游2连板](https://xueqiu.com/hot_event/540453)
+9. [月月有评估！12月分红来了](https://xueqiu.com/hot_event/540085)
+10. [美联储加息25bp，明年或再加三次](https://xueqiu.com/hot_event/540065)

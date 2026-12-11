@@ -1,29 +1,29 @@
 # 博客园热榜
 
-> 更新时间：2026-12-11 05:15:26
+> 更新时间：2026-12-11 19:02:08
 
 ## 最新帖子
 
-1. [MyCppContainer 设计笔记](https://www.cnblogs.com/WBluuue/p/-/MyCppContainer)
-2. [从零构建 MAUI 通用 H5 壳 - 总序](https://www.cnblogs.com/densen2014/p/23921950)
-3. [Agent测试策略](https://www.cnblogs.com/test-shirley/p/23935538)
-4. [【轻量化复现大模型 / π0.5】（8）FAST token的作用](https://www.cnblogs.com/rossiXYZ/p/23831389)
-5. [拒绝全网广播与“神仙打架”：A2A 多智能体网络的拓扑克制与契约设计](https://www.cnblogs.com/learnhow/p/23934768)
-6. [警报器](https://www.cnblogs.com/stripe-python/p/23934690)
-7. [Ubuntu桌面文件管理器莫名崩？真凶是显卡驱动](https://www.cnblogs.com/east4ming/p/23934544)
-8. [一个模型，四档思考：OpenCode × DeepSeek 配置实践](https://www.cnblogs.com/znlgis/p/23934404)
-9. [数采综合——我在「心迹回声」里的首页与短片工作](https://www.cnblogs.com/Vivian406744/p/23934191)
-10. [MQTT 协议原理 | 看懂 CONNACK 返回码，5 分钟定位 80% 连接失败](https://www.cnblogs.com/hugogoos/p/23882838)
-11. [【高阶语法篇 01-函数与底层协议】为什么大厂代码里到处是 @property？揭秘底层读写控制](https://www.cnblogs.com/yinjia/p/23932745)
-12. [.NET 插件框架怎么做：从模块身份、生命周期到服务与连线，逐条对照 OSGi Core 4.3](https://www.cnblogs.com/netcasewqs/p/23930856)
-13. [为什么越来越多人用Kong？](https://www.cnblogs.com/12lisu/p/23932381)
-14. [设计模式之门面模式（三分钟学会一个设计模式）](https://www.cnblogs.com/jilodream/p/23932123)
-15. [NVIC：中断是怎么排队的](https://www.cnblogs.com/zw-awa/p/23931772)
-16. [AirPDF 0.3.2 到 0.9.4：从只能读到沉浸式阅读和轻编辑](https://www.cnblogs.com/ryzen/p/23930822)
-17. [Agent 小知识｜多 Agent 为什么会集体翻车？](https://www.cnblogs.com/Qiniu-developer/p/23931842)
-18. [第1篇 需求与规划：从一张订单到一张规格表](https://www.cnblogs.com/amone/p/23931562)
-19. [一周成型，一月成样：我做了一个住在电脑里的智能体](https://www.cnblogs.com/fs7744/p/23930018)
-20. [Golang流媒体实战之四：lalserver的启动源码阅读](https://www.cnblogs.com/bolingcavalry/p/23923136)
+1. [从零打造纯 C# 跨平台 UI 引擎的 IDE 工具生态：AwAUI v0.2.4 如何用一套引擎同时拿下 VS Code、Visual Studio 与 Rider](https://www.cnblogs.com/token-ai/p/23945859)
+2. [工业级意图路由：分层漏斗混合架构的落地拆解](https://www.cnblogs.com/test-shirley/p/23945381)
+3. [Redis 进阶学习（一）—— RDB 和 AOF 两种持久化机制](https://www.cnblogs.com/mengyingblog/p/23944337)
+4. [5分钟理解 LLM 训练的几个基本概念](https://www.cnblogs.com/forzhaokang/p/23944103)
+5. [HAProxy 转发至 K8s NodePort 业务不可用](https://www.cnblogs.com/yaqiangliu/p/23943932)
+6. [第2篇 总体方案：画出产线的骨架](https://www.cnblogs.com/amone/p/23943119)
+7. [33. 自动排序！ArkTS的TreeMap有序键值对实战](https://www.cnblogs.com/halfcode/p/23942529)
+8. [逆向工程与嵌入式安全：看懂自己的东西，也让别人不那么好看懂](https://www.cnblogs.com/zw-awa/p/23932248)
+9. [Git 压根不是一堆命令，它是个数据库](https://www.cnblogs.com/codigger/p/23942166)
+10. [WPF 界面丑？试试这个开源控件库，半天换张脸](https://www.cnblogs.com/shenchuanchao/p/23940703/wpf-ugly-ui-open-source-control-library-makeover)
+11. [Ubuntu 22.04 连接蓝牙耳机失败排查与解决指南](https://www.cnblogs.com/zylyehuo/p/23941765)
+12. [国家公祭日网站怎么自动变灰又恢复？Java 静态页与前后端分离做法](https://www.cnblogs.com/ponyjava/p/23941668/website-auto-grayscale-memorial-day)
+13. [MQTT 协议原理 | 同一条 PUBLISH，一端正常一端乱码：错在编码，不在协议](https://www.cnblogs.com/hugogoos/p/23883222)
+14. [从"免费变形"到可解释的位姿->基于形状匹配引擎的"最大变形量"两个月攻坚记](https://www.cnblogs.com/Imageshop/p/23939546)
+15. [Golang流媒体实战之五：lal推流服务源码阅读](https://www.cnblogs.com/bolingcavalry/p/23935751)
+16. [【高阶语法篇05-函数与底层协议】高阶函数与偏函数：`functools.partial` 与 `lru_cache` 性能实战](https://www.cnblogs.com/yinjia/p/23935025)
+17. [【译】使用我们最新的设置更新自定义 Visual Studio！](https://www.cnblogs.com/MeteorSeed/p/23933937)
+18. [别再把生产配置打进 jar 了！Spring Boot 最流行的默认姿势，可能是在给生产环境埋雷](https://www.cnblogs.com/leotsai/p/23939039/spring-boot-prod-config-issues)
+19. [别再死记八股了！Spring 7.0.8 源码阅读指南：环境搭建 + 模块全景 + 六大精读路线](https://www.cnblogs.com/zrui-xyu/p/23938928)
+20. [不停机更新全链路：插件程序集怎么换、旧版本何时下线、接线何时刷新](https://www.cnblogs.com/netcasewqs/p/23930903)
 
 ## 精华帖子
 
@@ -51,8 +51,8 @@
 ## 48 小时阅读排行
 
 1. [Go、Rust 还是 C#？AI 时代的语言版本之子](https://www.cnblogs.com/shanyou/p/23926541)
-2. [.NET 10 插件热插拔踩坑实录：如何用 AssemblyLoadContext 做到不停机替换、不锁 DLL 且不内存泄漏](https://www.cnblogs.com/fits/p/23917457)
-3. [JDK8、JDK11、JDK17、JDK21和JDK25，到底该选哪个版本？](https://www.cnblogs.com/12lisu/p/23915032)
-4. [做企业后台，为什么我放弃“前后端分离”？一个 .NET 10 进程同时托管 Blazor / Vue / React + F5 一键启动实战](https://www.cnblogs.com/fits/p/23927665)
-5. [Three.js 项目实战：做了 6 张可以走进去的 3D 圣诞贺卡（附源码）](https://www.cnblogs.com/mengrennwpu/p/23917318)
-6. [太狠了！谷歌又开源一款测试框架：googletest 帮你自动测代码!](https://www.cnblogs.com/jinjiangongzuoshi/p/23912727)
+2. [做企业后台，为什么我放弃“前后端分离”？一个 .NET 10 进程同时托管 Blazor / Vue / React + F5 一键启动实战](https://www.cnblogs.com/fits/p/23927665)
+3. [SimdPaddleOCR 3.0：从 OCR 到文档理解，还是纯 C#](https://www.cnblogs.com/sdcb/p/23935855/20261210-simdpaddleocr-3)
+4. [一周成型，一月成样：我做了一个住在电脑里的智能体](https://www.cnblogs.com/fs7744/p/23930018)
+5. [从零构建 MAUI 通用 H5 壳 - 总序](https://www.cnblogs.com/densen2014/p/23921950)
+6. [为什么越来越多人用Kong？](https://www.cnblogs.com/12lisu/p/23932381)
