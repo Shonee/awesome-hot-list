@@ -1,18 +1,18 @@
 # IT之家热榜
 
-> 更新时间：2026-12-11 19:02:32
+> 更新时间：2026-12-12 12:26:20
 
 ## 日榜
 
-1. [小米 2026 年度收官之作：Xiaomi 18 发布，搭载骁龙 8E6 芯片 + 徕卡“双 2 亿”影像，5499 元起](https://www.ithome.com/1/040/111.htm)
-2. [中央定调明年继续“国补”](https://www.ithome.com/1/040/127.htm)
-3. [到手价 599 元：小米 Xiaomi 智能音箱 2 Pro 开售，全新球形外观、支持小米妙播 / 苹果隔空播放](https://www.ithome.com/1/040/128.htm)
-4. [“玛界”来了！Stellantis 集团官宣玛莎拉蒂与鸿蒙智行、江淮汽车和引望达成合作](https://www.ithome.com/1/040/146.htm)
-5. [华为发布 Pura X Max 阔折叠手机全球版，EMUI 16 系统](https://www.ithome.com/1/040/143.htm)
-6. [在安卓手机 App 里运行苹果 iOS 27 系统：不用刷机、最高 120 帧，开源项目 iDroid 狂揽近 4k Star](https://www.ithome.com/1/040/185.htm)
-7. [小米全智能旗舰手表 Xiaomi Watch 6 发布：钛金属表体、常规续航 7 天，定价 2499 元起](https://www.ithome.com/1/040/118.htm)
-8. [小米 18 标准版手机首销当晚数据曝光，同比上代同期增长 100%](https://www.ithome.com/1/040/180.htm)
-9. [卢伟冰：小米 18 手机开售 4 小时，销量超过上代同期 28 小时](https://www.ithome.com/1/040/231.htm)
-10. [TGA 2026 年度游戏完整获奖名单公布：《GTA 6》大满贯，《影之刃零》摘得最佳动作游戏](https://www.ithome.com/1/040/372.htm)
-11. [海内外同芯：曝华为 Pura X Max 阔折叠手机全球版搭载麒麟 9030 Pro 芯片](https://www.ithome.com/1/040/197.htm)
-12. [国产大作《影之刃零》获 TGA 2026 最佳动作游戏](https://www.ithome.com/1/040/259.htm)
+1. [iPhone Air 至今未实现：小米 REDMI K90 刷入 iOS 26 系统，最新支持 120 帧玩《王者荣耀》](https://www.ithome.com/1/040/756.htm)
+2. [TGA 2026 年度游戏完整获奖名单公布：《GTA 6》大满贯，《影之刃零》摘得最佳动作游戏](https://www.ithome.com/1/040/372.htm)
+3. [曝苹果 iPhone 18 Pro 系列国行累计激活超 1000 万台，用时 81 天](https://www.ithome.com/1/040/522.htm)
+4. [Anthropic CEO 阿莫迪百度经历曝光：简历险被筛，与吴恩达产生分歧最终离职](https://www.ithome.com/1/040/414.htm)
+5. [众望所归：《GTA 6》获 TGA 2026 年度游戏](https://www.ithome.com/1/040/368.htm)
+6. [华为 Mate X8 / 90 Air 手机首销 3 天激活销量曝光：前者约 10 万台、后者约 3.3 万台](https://www.ithome.com/1/040/520.htm)
+7. [开智驾后双手离开方向盘一边吃东西一边拍视频，广西桂林市一驾驶人被依法处罚](https://www.ithome.com/1/040/435.htm)
+8. [汇丰香港 App 鸿蒙版上架华为应用市场](https://www.ithome.com/1/040/768.htm)
+9. [关海涛回应“荣耀国内手机 W49 单周份额 13.8%”：依旧安卓第一，持续向优秀学习](https://www.ithome.com/1/040/535.htm)
+10. [苹果四曲面版 iPhone 20 Pro 系列手机正面渲染图曝光，直观显示“近乎无边框”视觉效果](https://www.ithome.com/1/040/796.htm)
+11. [比亚迪第三代秦 PLUS EV 将于 12 月 16 日上市，续航或将调整](https://www.ithome.com/1/040/533.htm)
+12. [闲鱼社区规范 AI 商品及服务：禁止境外大模型账号、Token 与 API 中转交易](https://www.ithome.com/1/040/761.htm)
