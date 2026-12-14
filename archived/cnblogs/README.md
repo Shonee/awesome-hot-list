@@ -1,29 +1,29 @@
 # 博客园热榜
 
-> 更新时间：2026-12-14 08:00:54
+> 更新时间：2026-12-14 22:43:11
 
 ## 最新帖子
 
-1. [35. 内存更小！ArkTS的LightWeightMap轻量键值对实战](https://www.cnblogs.com/halfcode/p/23963252)
-2. [AwAUI 一周连发 13 版：纯 C# 跨端 UI 的性能深潜、三大 IDE 插件、AI Agent 闭环调试与 62 包生态进展](https://www.cnblogs.com/token-ai/p/23962514)
-3. [从零构建 MAUI 通用 H5 壳 (四)  让壳应对断网与加载错误](https://www.cnblogs.com/densen2014/p/23921986)
-4. [C# 在 TIOBE 上接近腰斩，但这不等于 .NET 退场](https://www.cnblogs.com/shanyou/p/23960044)
-5. [改了 ConfigMap 和 Secret 为什么线上没生效？](https://www.cnblogs.com/yaqiangliu/p/23959851)
-6. [Redis进阶学习（三）—— 主从复制](https://www.cnblogs.com/mengyingblog/p/23959737)
-7. [用 EXTI 读编码器：A、B 两相，四个边沿都进一次中断](https://www.cnblogs.com/zw-awa/p/23959590)
-8. [自研agent Harness的实战方法论(CTF方向)](https://www.cnblogs.com/nihao-xing/p/23953784)
-9. [博客园主题分享：Lumina](https://www.cnblogs.com/LunaNorth/p/23959577)
-10. [C++ Concurrency In Action 学习笔记（上）](https://www.cnblogs.com/WBluuue/p/-/Cpp_Concurrency_In_Action_01)
-11. [Canvas 简历编辑器#8-富文本排版结构与样式绘制方案](https://www.cnblogs.com/WindrunnerMax/p/23959162)
-12. [一条 tar 命令，打包整个 skills 目录](https://www.cnblogs.com/jyzhao/p/23959075)
-13. [[AI/Tool/WebSearch] SearXNG：可自托管的隐私元搜索引擎，也是 AI Agent 的免费搜索后端](https://www.cnblogs.com/know-data/p/23958742)
-14. [从模糊到精确：由 DetLLM 谈起，聊聊 Halo 架构、RNS 硬件原型（EIU）与“精度缩放律”](https://www.cnblogs.com/zhixingr/p/23958732)
-15. [AI Agent 记忆系统是怎么工作的：分类、存储、四种架构与评测](https://www.cnblogs.com/leikooo/p/23958284)
-16. [MQTT 协议原理 | 一条消息被处理两次，多半不是 QoS 的错](https://www.cnblogs.com/hugogoos/p/23888042)
-17. [Linux SSH 连接提速与安全加固](https://www.cnblogs.com/manuscript/p/23958126)
-18. [百度地图公交路线规划 TransitRoute 与公交线路查询 BusLineSearch（JSAPI 4.0）](https://www.cnblogs.com/map-3d-vis/p/23957240)
-19. [EXTI：引脚上的变化怎么变成一次中断](https://www.cnblogs.com/zw-awa/p/23954527)
-20. [拒绝“一跑任务就卡死聊天”：Chat Lane / Task Lane 双轨并发、词典序资源锁与审批门控实战（Kith 实战 03）](https://www.cnblogs.com/smilexmr/p/23954514)
+1. [ARTS 1213：滑动窗口求最长无重复子串、小漏洞串成链窃走 AI 密钥与给 Agent 加规则为何越加越失效](https://www.cnblogs.com/leikooo/p/23972201)
+2. [【轻量化复刻大模型 / π0.5】（10）交互式演示](https://www.cnblogs.com/rossiXYZ/p/23831426)
+3. [把技术支持经验做成 Plugin：让多个 Skill 协作排查问题](https://www.cnblogs.com/uniqueDong/p/23970937)
+4. [ASP.NET Core 异常处理基本姿势](https://www.cnblogs.com/lmy5215006/p/23942165)
+5. [如何使用three.js/WebGL实现3D机场行李分拣 之 输送路径与分拣状态追踪](https://www.cnblogs.com/yeyunfei/p/23665217/threejs-webgl-3d-baggage-sorter-tracking)
+6. [【API接入实战指南】musl高风险函数规避指南](https://www.cnblogs.com/HarmonyOSSDK/p/23969218)
+7. [周一上线 | AI 悬了？Magic 拒绝百亿美元估值融资；达里奥喜提年度人物，GPT-6.3 Astra「隔日反击」；英伟达准备当算力房东](https://www.cnblogs.com/Qiniu-developer/p/23968686)
+8. [MQTT 协议原理 | 1.5 倍、2 倍还是 2.5 倍？KeepAlive 超时判定到底谁说了算](https://www.cnblogs.com/hugogoos/p/23892590)
+9. [时钟树：从 8 MHz 晶振到每个外设手上的频率](https://www.cnblogs.com/zw-awa/p/23959738)
+10. [第3篇 硬件选型：把参数变成设备型号](https://www.cnblogs.com/amone/p/23967978)
+11. [prometheus实战之一：用ansible部署](https://www.cnblogs.com/bolingcavalry/p/23966686)
+12. [英伟达算力卡与大模型推理的科普笔记](https://www.cnblogs.com/JulianHuang/p/23966988)
+13. [用 GPT-6.3 Astra 写代码，我做了几部太空科普短片](https://www.cnblogs.com/mengrennwpu/p/23966875)
+14. [不靠黑盒向量库！用 Markdown + 独立 Git + SQLite WAL/FTS5 打造“可编辑、可回滚、可遗忘”的 Agent 长期记忆（Kith 实战 04）](https://www.cnblogs.com/smilexmr/p/23966449)
+15. [线性空间复杂度的树上倍增](https://www.cnblogs.com/shanliing/p/23965771)
+16. [Web消息实时推送的8种方案](https://www.cnblogs.com/12lisu/p/23965686)
+17. [别吹「.NET 全胜 GPUI」: 把数据放进真实业务里再跑一遍](https://www.cnblogs.com/whuanle/p/23965678)
+18. [为什么我没有把在线客服工作台做成纯 Web 应用？——从 WPF 到 .NET MAUI Blazor Hybrid 的架构实践](https://www.cnblogs.com/sheng_chao/p/23965680)
+19. [小程序 AI 运动识别实战：基于运动插件+SignalR的实时运动PK架构设计与实现](https://www.cnblogs.com/alphaair/p/23965277)
+20. [规则版本化：同一批数据两套标签怎么并存](https://www.cnblogs.com/choicesages/p/23965091)
 
 ## 精华帖子
 
@@ -50,9 +50,9 @@
 
 ## 48 小时阅读排行
 
-1. [AI 写代码时代，我为什么还要写个工作流引擎](https://www.cnblogs.com/sleveen/p/23954282)
-2. [打破桌面 UI 的「唯 Rust/GPUI 论」：.NET 11 NativeAOT 版 AwAUI 实测体积更小、10 大场景全胜 GPUI 0.3 / NSH 0.9 / MyGo 1.0](https://www.cnblogs.com/token-ai/p/23952456)
-3. [【WorkBuddy】操作浏览器实战——美化博客园（积分快过期了，赶紧用）](https://www.cnblogs.com/blknemo/p/23891648)
-4. [用了 5 年日志，才发现 Serilog 我只用了 10%](https://www.cnblogs.com/shenchuanchao/p/23943788/5-years-logging-serilog-only-10-percent)
-5. [古法编程：.NET下高效隐函数绘制的几何画板 和作者的无病呻吟](https://www.cnblogs.com/StuLittleLi/p/23954418)
-6. [AI Agent运行时那些看不见的步骤](https://www.cnblogs.com/quanss/p/23952576)
+1. [C# 在 TIOBE 上接近腰斩，但这不等于 .NET 退场](https://www.cnblogs.com/shanyou/p/23960044)
+2. [别吹「.NET 全胜 GPUI」: 把数据放进真实业务里再跑一遍](https://www.cnblogs.com/whuanle/p/23965678)
+3. [AwAUI 一周连发 13 版：纯 C# 跨端 UI 的性能深潜、三大 IDE 插件、AI Agent 闭环调试与 62 包生态进展](https://www.cnblogs.com/token-ai/p/23962514)
+4. [用 GPT-6.3 Astra 写代码，我做了几部太空科普短片](https://www.cnblogs.com/mengrennwpu/p/23966875)
+5. [Web消息实时推送的8种方案](https://www.cnblogs.com/12lisu/p/23965686)
+6. [古法编程：.NET下高效隐函数绘制的几何画板 和作者的无病呻吟](https://www.cnblogs.com/StuLittleLi/p/23954418)
