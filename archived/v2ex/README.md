@@ -1,15 +1,16 @@
 # V2EX热榜
 
-> 更新时间：2026-12-14 22:44:01
+> 更新时间：2026-12-15 19:53:12
 
 ## 热门主题
 
-1. [提车了](https://www.v2ex.com/t/1264402)
-2. [这个月杠杆赚了 32.1W 刀，怎么运回国难住我了，特来请教](https://www.v2ex.com/t/1264519)
-3. [纳指回撤 17% 后，定投和一次性买入怎么选？｜老倔驴分享](https://www.v2ex.com/t/1264394)
-4. [20261214 深圳买车买哪个油车还是电车？](https://www.v2ex.com/t/1264437)
-5. [[送码][macOS] iShot 又要续订阅了，自己做了个截图录屏工具 PokoShot：一个 App 替代 iShot + Snipaste + Screen Studio](https://www.v2ex.com/t/1264572)
-6. [美国针对 HuggingFace 和 Github 的 KYC 提案，可能是灭顶之灾？](https://www.v2ex.com/t/1264395)
-7. [给老年人买手机，有推荐的吗？预算是 2500，品牌没限制（苹果不用推荐）Android 就可以](https://www.v2ex.com/t/1264398)
-8. [鸡毛蒜皮](https://www.v2ex.com/t/1264585)
-9. [今年出现了很多 IDE、编辑器类开源项目，大家体验下来哪个更适合看代码](https://www.v2ex.com/t/1264472)
+1. [又见食品安全问题](https://www.v2ex.com/t/1264744)
+2. [家主要购买烘干机，钱不多但是很让人生气啊](https://www.v2ex.com/t/1264726)
+3. [银河定投纳指和买红利低波 ETF 的神，抽鼠标迈从 A7 V3 Pro](https://www.v2ex.com/t/1264727)
+4. [AI 时代，人人都觉得自己行了感想](https://www.v2ex.com/t/1264729)
+5. [上架 deepseek-v4.1-flash-1214，送 ¥10 测试，全天闲时价](https://www.v2ex.com/t/1264800)
+6. [我在杭州吃过的 32 家最好吃的店](https://www.v2ex.com/t/1264752)
+7. [AI 时代已经没有人关注软件质量了吗？](https://www.v2ex.com/t/1264768)
+8. [临近年末突然被约谈了，被卡在试用期最后一个月，求助，要找律师么？](https://www.v2ex.com/t/1264779)
+9. [老铁们，早上骑自行车被开门杀了](https://www.v2ex.com/t/1264741)
+10. [感觉人生没什么新鲜的事物](https://www.v2ex.com/t/1264795)

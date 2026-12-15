@@ -1,16 +1,16 @@
 # 雪球热榜
 
-> 更新时间：2026-12-14 22:43:42
+> 更新时间：2026-12-15 19:52:53
 
 ## 热门话题
 
-1. [汽车整车股走强，长城汽车涨停](https://xueqiu.com/hot_event/541012)
-2. [旅游酒店概念活跃，峨眉山A四连板](https://xueqiu.com/hot_event/541026)
-3. [兆易创新实控人拟增持不低于10亿元](https://xueqiu.com/hot_event/541175)
-4. [煤炭股午后活跃，安泰集团涨停](https://xueqiu.com/hot_event/541082)
-5. [白酒股反复虎跃，金徽酒涨停](https://xueqiu.com/hot_event/541014)
-6. [电网设备概念活跃，四方股份涨停](https://xueqiu.com/hot_event/541015)
-7. [游戏板块拉升，冰川网络等多股涨停](https://xueqiu.com/hot_event/541010)
-8. [算力租赁概念走强，杭钢股份涨停](https://xueqiu.com/hot_event/541009)
-9. [GPT-6.3发布：高难度数学完成率升至78.5%](https://xueqiu.com/hot_event/540948)
-10. [华为营收首破万亿，昇腾剑指五年十倍增长](https://xueqiu.com/hot_event/540830)
+1. [茅台股价刷新年内新高，较低点涨幅超25%](https://xueqiu.com/hot_event/541327)
+2. [燃气板块逆势拉升，贵州燃气涨停](https://xueqiu.com/hot_event/541326)
+3. [煤炭板块走强，大有能源封涨停板](https://xueqiu.com/hot_event/541325)
+4. [人形机器人概念活跃，首开股份2连板](https://xueqiu.com/hot_event/541320)
+5. [零售板块走高，南宁百货涨停](https://xueqiu.com/hot_event/541319)
+6. [英伟达昇腾联合训练DeepSeek性能不俗](https://xueqiu.com/hot_event/541268)
+7. [兆易创新实控人拟增持不低于10亿元](https://xueqiu.com/hot_event/541175)
+8. [旅游酒店概念活跃，峨眉山A四连板](https://xueqiu.com/hot_event/541026)
+9. [电网设备概念活跃，四方股份涨停](https://xueqiu.com/hot_event/541015)
+10. [汽车整车股走强，长城汽车涨停](https://xueqiu.com/hot_event/541012)

@@ -1,29 +1,29 @@
 # 博客园热榜
 
-> 更新时间：2026-12-14 22:43:11
+> 更新时间：2026-12-15 19:51:52
 
 ## 最新帖子
 
-1. [ARTS 1213：滑动窗口求最长无重复子串、小漏洞串成链窃走 AI 密钥与给 Agent 加规则为何越加越失效](https://www.cnblogs.com/leikooo/p/23972201)
-2. [【轻量化复刻大模型 / π0.5】（10）交互式演示](https://www.cnblogs.com/rossiXYZ/p/23831426)
-3. [把技术支持经验做成 Plugin：让多个 Skill 协作排查问题](https://www.cnblogs.com/uniqueDong/p/23970937)
-4. [ASP.NET Core 异常处理基本姿势](https://www.cnblogs.com/lmy5215006/p/23942165)
-5. [如何使用three.js/WebGL实现3D机场行李分拣 之 输送路径与分拣状态追踪](https://www.cnblogs.com/yeyunfei/p/23665217/threejs-webgl-3d-baggage-sorter-tracking)
-6. [【API接入实战指南】musl高风险函数规避指南](https://www.cnblogs.com/HarmonyOSSDK/p/23969218)
-7. [周一上线 | AI 悬了？Magic 拒绝百亿美元估值融资；达里奥喜提年度人物，GPT-6.3 Astra「隔日反击」；英伟达准备当算力房东](https://www.cnblogs.com/Qiniu-developer/p/23968686)
-8. [MQTT 协议原理 | 1.5 倍、2 倍还是 2.5 倍？KeepAlive 超时判定到底谁说了算](https://www.cnblogs.com/hugogoos/p/23892590)
-9. [时钟树：从 8 MHz 晶振到每个外设手上的频率](https://www.cnblogs.com/zw-awa/p/23959738)
-10. [第3篇 硬件选型：把参数变成设备型号](https://www.cnblogs.com/amone/p/23967978)
-11. [prometheus实战之一：用ansible部署](https://www.cnblogs.com/bolingcavalry/p/23966686)
-12. [英伟达算力卡与大模型推理的科普笔记](https://www.cnblogs.com/JulianHuang/p/23966988)
-13. [用 GPT-6.3 Astra 写代码，我做了几部太空科普短片](https://www.cnblogs.com/mengrennwpu/p/23966875)
-14. [不靠黑盒向量库！用 Markdown + 独立 Git + SQLite WAL/FTS5 打造“可编辑、可回滚、可遗忘”的 Agent 长期记忆（Kith 实战 04）](https://www.cnblogs.com/smilexmr/p/23966449)
-15. [线性空间复杂度的树上倍增](https://www.cnblogs.com/shanliing/p/23965771)
-16. [Web消息实时推送的8种方案](https://www.cnblogs.com/12lisu/p/23965686)
-17. [别吹「.NET 全胜 GPUI」: 把数据放进真实业务里再跑一遍](https://www.cnblogs.com/whuanle/p/23965678)
-18. [为什么我没有把在线客服工作台做成纯 Web 应用？——从 WPF 到 .NET MAUI Blazor Hybrid 的架构实践](https://www.cnblogs.com/sheng_chao/p/23965680)
-19. [小程序 AI 运动识别实战：基于运动插件+SignalR的实时运动PK架构设计与实现](https://www.cnblogs.com/alphaair/p/23965277)
-20. [规则版本化：同一批数据两套标签怎么并存](https://www.cnblogs.com/choicesages/p/23965091)
+1. [复位到 main 之间：向量表、启动文件，和一个不叫 main 的入口](https://www.cnblogs.com/zw-awa/p/23982520)
+2. [FP4 分水岭：国产 AI 芯片的真假之争，与背后的产业链真相](https://www.cnblogs.com/shanyou/p/23982011)
+3. [在 .NET 10 里写一个带主从表、权限和自动建表的业务插件，到底有多省事？](https://www.cnblogs.com/fits/p/23981999)
+4. [从零构建 MAUI 通用 H5 壳 (六)  从设备信息完成第一次调用](https://www.cnblogs.com/densen2014/p/23922005)
+5. [DeepSeek V4.1-Flash-1214：Terminal-Bench 从 39 到 61，API 价格没动](https://www.cnblogs.com/badhope/p/23981524/deepseek-v4-1-flash-1214-terminal-bench-61)
+6. [我让 Codex 给武汉街头的车挂上了价签](https://www.cnblogs.com/mengrennwpu/p/23981424)
+7. [基于 AI 辅助开发的 Vue 3 后台框架：从启动到第一个业务页](https://www.cnblogs.com/shenmin/p/23981250)
+8. [Apache Doris 百万级 Hive 分区元数据优化实践｜网易云音乐](https://www.cnblogs.com/SelectDB/p/23981052)
+9. [Ubuntu 22.04 单机安装 KubeSphere 4.3.0：数据盘规划与故障排查](https://www.cnblogs.com/boyliupan/p/23980673)
+10. [你以为的 GND，真的都是 0V 吗？](https://www.cnblogs.com/shine511/p/23979844)
+11. [AI 智能体开发从零到企业实战（第 01 篇）：AI 零基础认知与完整知识框架](https://www.cnblogs.com/sun-10387834/p/23964049)
+12. [ApiShow 开源了！适用于 Spring Boot 和 NestJS 的 Swagger UI 替代方案](https://www.cnblogs.com/haoxianrui/p/23979594)
+13. [从 163 个到 965 个！单台服务器 Agent 承载量提升近 6 倍，拆解 Ambar 的沙箱内存管理机制](https://www.cnblogs.com/Qiniu-developer/p/23979446)
+14. [别再吹 Rust/GPUI 写 IDE 了！Win11 实测 .NET 11 NativeAOT 实战 AwA Code：内存省 10 倍、追平 ripgrep、8 大场景全胜](https://www.cnblogs.com/token-ai/p/23978818)
+15. [prometheus实战之二：使用常见指标](https://www.cnblogs.com/bolingcavalry/p/23978106)
+16. [克制的主动性与受控自我进化：安静优先 4 重门控、L1/L2/L3 分级进化与 77 行 Watchdog 自动回滚（Kith 实战 06）](https://www.cnblogs.com/smilexmr/p/23978202)
+17. [使用 JavaScript 压缩 PDF：图像、字体、内容流三项优化](https://www.cnblogs.com/jazz-z/p/23977695)
+18. [数分项目复盘1 SQL+Excel 披萨销售看板](https://www.cnblogs.com/stringcc/p/23977279)
+19. [MQTT 协议原理 | 优雅停机了，遗嘱还是发出去了](https://www.cnblogs.com/hugogoos/p/23896599)
+20. [用户连点两次「确认支付」，后端为什么只扣一次钱？](https://www.cnblogs.com/codigger/p/23976569)
 
 ## 精华帖子
 
@@ -50,9 +50,9 @@
 
 ## 48 小时阅读排行
 
-1. [C# 在 TIOBE 上接近腰斩，但这不等于 .NET 退场](https://www.cnblogs.com/shanyou/p/23960044)
-2. [别吹「.NET 全胜 GPUI」: 把数据放进真实业务里再跑一遍](https://www.cnblogs.com/whuanle/p/23965678)
-3. [AwAUI 一周连发 13 版：纯 C# 跨端 UI 的性能深潜、三大 IDE 插件、AI Agent 闭环调试与 62 包生态进展](https://www.cnblogs.com/token-ai/p/23962514)
-4. [用 GPT-6.3 Astra 写代码，我做了几部太空科普短片](https://www.cnblogs.com/mengrennwpu/p/23966875)
-5. [Web消息实时推送的8种方案](https://www.cnblogs.com/12lisu/p/23965686)
-6. [古法编程：.NET下高效隐函数绘制的几何画板 和作者的无病呻吟](https://www.cnblogs.com/StuLittleLi/p/23954418)
+1. [别吹「.NET 全胜 GPUI」: 把数据放进真实业务里再跑一遍](https://www.cnblogs.com/whuanle/p/23965678)
+2. [C# 在 TIOBE 上接近腰斩，但这不等于 .NET 退场](https://www.cnblogs.com/shanyou/p/23960044)
+3. [用 GPT-6.3 Astra 写代码，我做了几部太空科普短片](https://www.cnblogs.com/mengrennwpu/p/23966875)
+4. [AwAUI 一周连发 13 版：纯 C# 跨端 UI 的性能深潜、三大 IDE 插件、AI Agent 闭环调试与 62 包生态进展](https://www.cnblogs.com/token-ai/p/23962514)
+5. [用户连点两次「确认支付」，后端为什么只扣一次钱？](https://www.cnblogs.com/codigger/p/23976569)
+6. [Web消息实时推送的8种方案](https://www.cnblogs.com/12lisu/p/23965686)
