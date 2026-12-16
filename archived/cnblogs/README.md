@@ -1,6 +1,6 @@
 # 博客园热榜
 
-> 更新时间：2026-12-17 00:46:01
+> 更新时间：2026-12-17 07:20:39
 
 ## 最新帖子
 
@@ -50,8 +50,8 @@
 
 ## 48 小时阅读排行
 
-1. [用户连点两次「确认支付」，后端为什么只扣一次钱？](https://www.cnblogs.com/codigger/p/23976569)
-2. [8GB 显存 + 32GB 内存跑 Qwen4-35B-A3B：Strata Compact 与 GGUF 两条路线实测](https://www.cnblogs.com/atom-of-galaxy/p/23982957)
+1. [8GB 显存 + 32GB 内存跑 Qwen4-35B-A3B：Strata Compact 与 GGUF 两条路线实测](https://www.cnblogs.com/atom-of-galaxy/p/23982957)
+2. [用户连点两次「确认支付」，后端为什么只扣一次钱？](https://www.cnblogs.com/codigger/p/23976569)
 3. [别再吹 Rust/GPUI 写 IDE 了！Win11 实测 .NET 11 NativeAOT 实战 AwA Code：内存省 10 倍、追平 ripgrep、8 大场景全胜](https://www.cnblogs.com/token-ai/p/23978818)
 4. [AwAUI 入门实战：从安装 CLI 到用 Claude Code 做一个桌面分账工具](https://www.cnblogs.com/token-ai/p/23984376)
 5. [有责无权，跨部门协调这种事本来就是最累的部分](https://www.cnblogs.com/zhangs1986/p/23539647)
