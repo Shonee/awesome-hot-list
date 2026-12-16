@@ -1,10 +1,11 @@
 # 第一财经热榜
 
-> 更新时间：2026-12-16 13:37:25
+> 更新时间：2026-12-17 00:46:25
 
 ## 首页头条
 
-1. [全球央行黄金操作分化，谁还买，谁在卖？](https://www.yicai.com/news/103483835.html)
-2. [能看笔杆猜字、还能复原圆明园，GPT-6.3杀死了比赛吗？](https://www.yicai.com/news/103484142.html)
-3. [明年起卖小汽车时，精品装饰等也收消费税](https://www.yicai.com/news/103492828.html)
-4. [房地产“旧账”密集清算，资金违规问题接连浮出水面](https://www.yicai.com/news/103483456.html)
+1. [两冬一夏测试，劝退速成车](https://www.yicai.com/news/103493482.html)
+2. [2026年千元股浮沉录：从5只同框到茅台独守，AI热度退潮](https://www.yicai.com/news/103493844.html)
+3. [从年初追涨到年底浮亏：“黄金牛”止步，投资者清点隐藏账本](https://www.yicai.com/news/103493922.html)
+4. [能看笔杆猜字、还能复原圆明园，GPT-6.3杀死了比赛吗？](https://www.yicai.com/news/103484142.html)
+5. [明年起卖小汽车时，精品装饰等也收消费税](https://www.yicai.com/news/103492828.html)
