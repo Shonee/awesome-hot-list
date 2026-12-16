@@ -1,6 +1,6 @@
 # 新浪热榜
 
-> 更新时间：2026-12-15 19:52:24
+> 更新时间：2026-12-16 13:37:17
 
 ## 新闻热榜
 
@@ -27,23 +27,23 @@
 
 ## 财经热榜
 
-1. [中际旭创凌晨声明：已报警](https://finance.sina.com.cn/stock/s/2026-12-15/doc-inkeeevy7580237.shtml)
-2. [三甲医生回应多吃水煮蛋：水煮蛋是鸡蛋诸多做法中营养保留最全面的烹饪方式，但“吃对”比“多吃”更重要](https://finance.sina.com.cn/jjxw/2026-12-15/doc-inkeermu7488404.shtml)
-3. [中际旭创暗盘大跌7%？真相来了！刘圣夫妻双双辟谣，股民：造谣无下限](https://finance.sina.com.cn/roll/2026-12-15/doc-inkeeevy7557464.shtml)
-4. [特朗普送给各国领导人的“东道主礼物”曝光：千万别落下，不然可能被记者拿走](https://finance.sina.com.cn/roll/2026-12-15/doc-inkeemcv2118702.shtml)
-5. [高市早苗突然向美国国旗鞠躬，把美军士兵整不会了](https://finance.sina.com.cn/roll/2026-12-15/doc-inkeemcw7481160.shtml)
-6. [特朗普：习主席深受大家尊敬 尤其是我](https://finance.sina.com.cn/jjxw/2026-12-15/doc-inkeeevy7564957.shtml)
-7. [稳市要“积极有为”！中央财办明确多部门协同稳市，证监会表态加力发挥“国家队”稳市作用](https://finance.sina.com.cn/roll/2026-12-15/doc-inkeeevt2697097.shtml)
-8. [特朗普在G20峰会上抱怨美联储 希望达成与伊朗的协议](https://finance.sina.com.cn/roll/2026-12-15/doc-inkeeevx2171166.shtml)
-9. [操盘必读：影响股市利好或利空消息_2026年12月15日_财经新闻](https://finance.sina.com.cn/stock/cpbd/2026-12-15/doc-inkeeevx2153323.shtml)
-10. [儿子400元帽子被亲妈给牛犊戴上了 网友：它戴上比你好看](https://finance.sina.com.cn/jjxw/2026-12-15/doc-inkeemcw7464340.shtml)
-11. [苹果：Apple智能现已面向中国用户推出](https://finance.sina.com.cn/jjxw/2026-12-15/doc-inkeeevy7557623.shtml)
-12. [触及交易类强制退市“红线” 两家公司股票将终止上市](https://finance.sina.com.cn/stock/relnews/cn/2026-12-15/doc-inkecuhc2233616.shtml)
-13. [巴菲特遗嘱公布，给伯克希尔哈撒韦总部员工每人10万美元](https://finance.sina.com.cn/stock/usstock/c/2026-12-15/doc-inkeeevy7569109.shtml)
-14. [片仔癀回应新药或对渐冻症有疗效，此前被炒到1600元一粒，5年市值蒸发超2000亿元](https://finance.sina.com.cn/roll/2026-12-15/doc-inkeermt2118016.shtml)
-15. [全线异动！英伟达突传大消息！](https://finance.sina.com.cn/stock/bxjj/2026-12-15/doc-inkeezzp2059640.shtml)
-16. [刚刚，直线跳水！13.89万人爆仓，资金大出逃！比特币怎么了？](https://finance.sina.com.cn/stock/zqgd/2026-12-15/doc-inkeezzm4418531.shtml)
-17. [湖北多地停课，武汉积雪已达12厘米，黄鹤楼紧急闭园，有医院一晚接诊40多例急诊患者，多为外卖小哥](https://finance.sina.com.cn/roll/2026-12-15/doc-inkeevtr2100155.shtml)
-18. [败诉！大众汽车在印度面临巨额补税，投资和业务布局面临严峻挑战](https://finance.sina.com.cn/jjxw/2026-12-15/doc-inkeeevy7537886.shtml)
-19. [黄仁勋据悉获邀参加特朗普与G20领导人的晚宴 但他不会出席](https://finance.sina.com.cn/stock/usstock/c/2026-12-15/doc-inkecypz2155793.shtml)
-20. [印度，果然手段够狠](https://finance.sina.com.cn/wm/2026-12-15/doc-inkeemcv2087016.shtml)
+1. [英伟达股价自高位腰斩 黄仁勋风波抹去近3万亿美元市值](https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkehive1296217.shtml)
+2. [特朗普：英伟达给经济造成了损害](https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkehqax9257661.shtml)
+3. [操盘必读：影响股市利好或利空消息_2026年12月16日_财经新闻](https://finance.sina.com.cn/stock/cpbd/2026-12-16/doc-inkehqax9276225.shtml)
+4. [武汉：非必要不外出](https://finance.sina.com.cn/roll/2026-12-16/doc-inkehukv9206437.shtml)
+5. [大国外交进行时丨习近平同美国总统特朗普举行会晤](https://finance.sina.com.cn/stock/roll/2026-12-16/doc-inkehqaw7045143.shtml)
+6. [12月16日美股收盘：道指暴跌近800点 纳指跌近1% 均年内转跌 英伟达跌超3%](https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkehive1277973.shtml)
+7. [财经早报丨资金大出逃加密货币 全球半导体设备销售额有望创新高丨2026年12月16日](https://finance.sina.com.cn/stock/y/2026-12-16/doc-inkehqav1884640.shtml)
+8. [拒绝特朗普，泽连斯基：愿为停战辞职！特朗普：让他辞，他丧失大片领土不是好总统，乌克兰永不可能加入北约](https://finance.sina.com.cn/roll/2026-12-16/doc-inkehuky1304026.shtml)
+9. [宇树科技上市后首次披露：最高35亿元理财 1.96亿置换前期自筹投入](https://finance.sina.com.cn/roll/2026-12-16/doc-inkehive1282990.shtml)
+10. [泽连斯基：若能结束冲突愿立即下台！乌克兰愿按现有战线冻结冲突](https://finance.sina.com.cn/roll/2026-12-16/doc-inkehukt1798441.shtml)
+11. [A股稳市，稳的到底是啥？](https://finance.sina.com.cn/roll/2026-12-16/doc-inkehqaw7023657.shtml)
+12. [十二生肖走过一轮，贾跃亭终于放弃造车了](https://finance.sina.com.cn/roll/2026-12-16/doc-inkehqax9262016.shtml)
+13. [股海导航_2026年12月16日_沪深股市公告与交易提示](https://finance.sina.com.cn/stock/s/2026-12-16/doc-inkehqaw7036090.shtml)
+14. [知名运动员自曝投资巨亏，约331万元奥运夺冠奖金“一瞬间就没了”](https://finance.sina.com.cn/roll/2026-12-16/doc-inkefxfc2016739.shtml)
+15. [光伏行业发展逻辑迎来“三变”](https://finance.sina.com.cn/jjxw/2026-12-16/doc-inkehqaw7013087.shtml)
+16. [OpenAI奥特曼呼吁美国出台联邦层面AI监管](https://finance.sina.com.cn/7x24/2026-12-16/doc-inkehcph1330702.shtml)
+17. [俄罗斯外长拉夫罗夫证实美国拒绝接收装载俄罗斯柴油的油轮](https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkehcpa7195207.shtml)
+18. [芯片独角兽完成IPO辅导！华为、小米、vivo已进场](https://finance.sina.com.cn/stock/bxjj/2026-12-16/doc-inkefxfk1408858.shtml)
+19. [688311，拟重大资产重组！寒潮推升煤耗，高股息潜力股来了，多股获融资客加仓](https://finance.sina.com.cn/stock/zqgd/2026-12-16/doc-inkehqav1850442.shtml)
+20. [英伟达股价，较10月高点已腰斩](https://finance.sina.com.cn/stock/bxjj/2026-12-16/doc-inkehukt1788451.shtml)
