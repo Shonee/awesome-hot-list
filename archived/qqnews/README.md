@@ -1,6 +1,6 @@
 # 腾讯新闻热榜
 
-> 更新时间：2026-12-18 00:49:14
+> 更新时间：2026-12-18 04:58:28
 
 ## 热点榜
 
@@ -17,10 +17,10 @@
 11. [网传“甘肃定西发生5.8级地震”不实（2026·12·17）](https://www.piyao.org.cn/20261217/834fa69bd95c49bbbe1a1b8577e0157e/c.html)
 12. [霍启刚接棒霍震霆](https://view.inews.qq.com/a/20261217A0EY1T00)
 13. [荣梓杉被刑事拘留](https://view.inews.qq.com/a/20261217A0DTQP00)
-14. [劲牌明年周休2.5天并全员涨薪 踩中AI时代职场焦虑](https://view.inews.qq.com/a/20261217A0F24200)
-15. [“凌晨1点还看到女孩骑车”，印度女演员来华后感叹中印城市生活差距](https://view.inews.qq.com/a/20261217A00PK100)
-16. [《柳叶刀》：对于危重流感患者，吃奥司他韦不仅无效，还可能有害](https://view.inews.qq.com/a/20261217A0DXCO00)
-17. [苹果收紧Apple账户限制：中国大陆需绑定+86手机号、新增90天换区等待期](https://view.inews.qq.com/a/20261217A0F3UK00)
-18. [英国首相改口了](https://view.inews.qq.com/a/20261217A07TX400)
-19. [云南一女医生和病人谈恋爱被骗250余万！“男友”6年诈骗11人760余万，法院判了](https://view.inews.qq.com/a/20261217A0C3UJ00)
-20. [一眼看穿，手机密码超级危险了？](https://view.inews.qq.com/a/20261217A0E3NR00)
+14. [苹果收紧Apple账户限制：中国大陆需绑定+86手机号、新增90天换区等待期](https://view.inews.qq.com/a/20261217A0F3UK00)
+15. [英国首相改口了](https://view.inews.qq.com/a/20261217A07TX400)
+16. [云南一女医生和病人谈恋爱被骗250余万！“男友”6年诈骗11人760余万，法院判了](https://view.inews.qq.com/a/20261217A0C3UJ00)
+17. [“凌晨1点还看到女孩骑车”，印度女演员来华后感叹中印城市生活差距](https://view.inews.qq.com/a/20261217A00PK100)
+18. [“多美的景被糟蹋成这样”，河南嵩山景区雪地上堆大量垃圾，景区回应](https://view.inews.qq.com/a/20261217A08HKP00)
+19. [以色列承认“误击”](https://view.inews.qq.com/a/20261217A06B0500)
+20. [胖东来洗发水调查，深夜公布](https://view.inews.qq.com/a/20261217A04QVO00)

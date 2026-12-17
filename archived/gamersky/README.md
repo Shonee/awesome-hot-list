@@ -1,11 +1,11 @@
 # 游民星空热榜
 
-> 更新时间：2026-12-18 00:49:22
+> 更新时间：2026-12-18 04:58:34
 
 ## 热点资讯排行
 
-1. [《双人成行2》女儿演员是她！27岁大美女](https://www.gamersky.com/news/202612/2267490.shtml)
-2. [《街霸6》蒂法服装细节变化引关注](https://www.gamersky.com/news/202612/2269331.shtml)
+1. [《街霸6》蒂法服装细节变化引关注](https://www.gamersky.com/news/202612/2269331.shtml)
+2. [《双人成行2》女儿演员是她！27岁大美女](https://www.gamersky.com/news/202612/2267490.shtml)
 3. [索尼全新掌机PSP3规格爆料：24GB内存 4K输出！](https://www.gamersky.com/news/202612/2267177.shtml)
 4. [GPT真神了！AI做出《蜘蛛侠》新游 在线玩家破5万](https://www.gamersky.com/news/202612/2267060.shtml)
 5. [蔡浩宇的新游凉了！《群星低语》宣布停服退款](https://www.gamersky.com/news/202612/2268818.shtml)

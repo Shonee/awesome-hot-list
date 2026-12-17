@@ -1,6 +1,6 @@
 # 博客园热榜
 
-> 更新时间：2026-12-18 00:48:58
+> 更新时间：2026-12-18 04:58:13
 
 ## 最新帖子
 
@@ -50,9 +50,9 @@
 
 ## 48 小时阅读排行
 
-1. [AwAUI 入门实战：从安装 CLI 到用 Claude Code 做一个桌面分账工具](https://www.cnblogs.com/token-ai/p/23984376)
-2. [有责无权，跨部门协调这种事本来就是最累的部分](https://www.cnblogs.com/zhangs1986/p/23539647)
-3. [AI 智能体开发从零到企业实战（第 02 篇）：人工智能、机器学习、深度学习、神经网络与大语言模型——一次搞懂 AI 技术的底层关系](https://www.cnblogs.com/sun-10387834/p/23976948)
-4. [强！GitHub 7.2万 star 开源神器，一行命令让所有软件都能被AI接管！](https://www.cnblogs.com/jinjiangongzuoshi/p/23987150)
-5. [推荐一款桌面应用自动化开源项目：做自动化不需要再依赖截图和像素匹配了！](https://www.cnblogs.com/jinjiangongzuoshi/p/23997880)
+1. [有责无权，跨部门协调这种事本来就是最累的部分](https://www.cnblogs.com/zhangs1986/p/23539647)
+2. [AI 智能体开发从零到企业实战（第 02 篇）：人工智能、机器学习、深度学习、神经网络与大语言模型——一次搞懂 AI 技术的底层关系](https://www.cnblogs.com/sun-10387834/p/23976948)
+3. [强！GitHub 7.2万 star 开源神器，一行命令让所有软件都能被AI接管！](https://www.cnblogs.com/jinjiangongzuoshi/p/23987150)
+4. [推荐一款桌面应用自动化开源项目：做自动化不需要再依赖截图和像素匹配了！](https://www.cnblogs.com/jinjiangongzuoshi/p/23997880)
+5. [从零构建 MAUI 通用 H5 壳 (七)  从原生页面开始扫码](https://www.cnblogs.com/densen2014/p/23922055)
 6. [为什么有的企业数字员工越用越强？看懂 Harness、RAG 和 Skill 背后的 RSI 进化](https://www.cnblogs.com/aifrontiers/p/23982702)
