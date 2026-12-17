@@ -149,3 +149,53 @@ index,title,desc,hot,url,image,source,type,ranking_id,surface,published_at,datet
 48,设计得很漂亮的AI音乐站只有3万流量，两个按钮的却跑到23万,,99,https://juejin.cn/post/7719329293152026660,,掘金,热门文章,hot,hotlist,,2026-12-17 11:25:28
 49,Flutter—— Stream、StreamBuilder、StreamController,,99,https://juejin.cn/post/7718999476400521216,,掘金,热门文章,hot,hotlist,,2026-12-17 11:25:28
 50,从 MySQL 换到 PostgreSQL,,99,https://juejin.cn/post/7718976531700154419,,掘金,热门文章,hot,hotlist,,2026-12-17 11:25:28
+1,OpenAI 刚发布的 Skydive 是什么：用法、限制和优缺点一次讲清,,1953,https://juejin.cn/post/7719435503519891471,,掘金,热门文章,hot,hotlist,,2026-12-17 18:19:52
+2,前端生成10000页矢量PDF耗时不到10秒，dompdf.js v2.0.9版本性能大提升,,1233,https://juejin.cn/post/7719040580436918313,,掘金,热门文章,hot,hotlist,,2026-12-17 18:19:52
+3,我做了个本地优先的在线工具箱：118 款工具，打开浏览器就能用,,801,https://juejin.cn/post/7719451481528123392,,掘金,热门文章,hot,hotlist,,2026-12-17 18:19:52
+4,反重力接入 Cua Driver，我又震惊瘫坐了,,666,https://juejin.cn/post/7719427367622803465,,掘金,热门文章,hot,hotlist,,2026-12-17 18:19:52
+5,别再给 AI Agent 安排产品经理、技术总监和程序员了,,612,https://juejin.cn/post/7719149243932852233,,掘金,热门文章,hot,hotlist,,2026-12-17 18:19:52
+6,【GPT-6.3 实战】半夜开持续模式写 3D 游戏，睡醒看到翻倍账单和塑料手感我人麻了😭（附 12 款爆款复现）,,522,https://juejin.cn/post/7719467001668091939,,掘金,热门文章,hot,hotlist,,2026-12-17 18:19:52
+7,从零写一个 RAG Demo：用 Node.js + Ollama + Vectra 搭建本地知识库,,495,https://juejin.cn/post/7719467001668223011,,掘金,热门文章,hot,hotlist,,2026-12-17 18:19:52
+8,3 分钟看懂 DeepSeek 1214：昇腾混训、耗时减半，但差距也确实存在,,495,https://juejin.cn/post/7719089686044246050,,掘金,热门文章,hot,hotlist,,2026-12-17 18:19:52
+9,从 GPT-6.3 Astra 的“惨绝人寰”聊起：Java 工程师如何接住长任务、原生音视频与 Agent 洪流,,414,https://juejin.cn/post/7719110819489841215,,掘金,热门文章,hot,hotlist,,2026-12-17 18:19:52
+10,48GB 的 Mac 能跑多大的模型？我实测了 5 种 Qwen4 本地部署方案,,369,https://juejin.cn/post/7719373532501753896,,掘金,热门文章,hot,hotlist,,2026-12-17 18:19:52
+11,重写 vue-sell：24 个组件，又一次拷打ew-solid-ui,,261,https://juejin.cn/post/7719695666502991935,,掘金,热门文章,hot,hotlist,,2026-12-17 18:19:52
+12,货拉拉自研热线：架构与落地实践,,252,https://juejin.cn/post/7719435503520792591,,掘金,热门文章,hot,hotlist,,2026-12-17 18:19:52
+13,为什么我们删掉了 Agent 80% 的工具,,252,https://juejin.cn/post/7719012921184157736,,掘金,热门文章,hot,hotlist,,2026-12-17 18:19:52
+14,DeepSeek 1214实测：稳稳接住长任务,,234,https://juejin.cn/post/7719149243932753929,,掘金,热门文章,hot,hotlist,,2026-12-17 18:19:52
+15,医院一般有哪些系统,,234,https://juejin.cn/post/7719471274988470312,,掘金,热门文章,hot,hotlist,,2026-12-17 18:19:52
+16,🔥🔥别再让 LLM 决定关键执行顺序：用 LangGraph StateGraph 把 Agent 失控风险关进流程图,,225,https://juejin.cn/post/7719046676643692587,,掘金,热门文章,hot,hotlist,,2026-12-17 18:19:52
+17,一个人+AI真能做出一款游戏？于是我自己试了下...,,225,https://juejin.cn/post/7719716624635723791,,掘金,热门文章,hot,hotlist,,2026-12-17 18:19:52
+18,"4.3MB两个小模型, 浏览器里认车牌, 不用服务器",,216,https://juejin.cn/post/7719435503519416335,,掘金,热门文章,hot,hotlist,,2026-12-17 18:19:52
+19,Flutter Release 也有机会抓取 Dart Heap 引用链了,,198,https://juejin.cn/post/7719048320681918474,,掘金,热门文章,hot,hotlist,,2026-12-17 18:19:52
+20,Redis 缓存穿透、击穿、雪崩：Spring Boot + MyBatis-Plus 生产级实战,,189,https://juejin.cn/post/7718999476400750592,,掘金,热门文章,hot,hotlist,,2026-12-17 18:19:52
+21,Skill 路由优化：Agent 选错 Skill 时，如何用归因驱动 description 自进化,,180,https://juejin.cn/post/7719401527127916598,,掘金,热门文章,hot,hotlist,,2026-12-17 18:19:52
+22,连合规卡也停了？英伟达暂停对华交付四款 AI 显卡,,180,https://juejin.cn/post/7719335441975410728,,掘金,热门文章,hot,hotlist,,2026-12-17 18:19:52
+23,封装通用骨架屏：从占位布局到两种切换写法,,171,https://juejin.cn/post/7719353213670031401,,掘金,热门文章,hot,hotlist,,2026-12-17 18:19:52
+24,Node.js手搓本地RAG，看懂检索增强生成完整链路,,162,https://juejin.cn/post/7719762375968112667,,掘金,热门文章,hot,hotlist,,2026-12-17 18:19:52
+25,解除智能体框架的束缚,,162,https://juejin.cn/post/7719503864631115811,,掘金,热门文章,hot,hotlist,,2026-12-17 18:19:52
+26,家人要考法考，我这个程序员干脆做了个软件,,162,https://juejin.cn/post/7719096262658998312,,掘金,热门文章,hot,hotlist,,2026-12-17 18:19:52
+27,不 Root、不插 USB 线，我们怎么控制 Android 手机并让它一直在线？,,153,https://juejin.cn/post/7719048320681934858,,掘金,热门文章,hot,hotlist,,2026-12-17 18:19:52
+28,一天 6.8 亿 Token，先修 4 处缓存失效,,153,https://juejin.cn/post/7719433322376658982,,掘金,热门文章,hot,hotlist,,2026-12-17 18:19:52
+29,Rust 写业务代码，到底有多舒服？,,153,https://juejin.cn/post/7719433322375987238,,掘金,热门文章,hot,hotlist,,2026-12-17 18:19:52
+30,设计得很漂亮的AI音乐站只有3万流量，两个按钮的却跑到23万,,144,https://juejin.cn/post/7719329293152026660,,掘金,热门文章,hot,hotlist,,2026-12-17 18:19:52
+31,后端说前端不用重试，我把 6 种重试写法全跑了一遍,,144,https://juejin.cn/post/7719161776451338240,,掘金,热门文章,hot,hotlist,,2026-12-17 18:19:52
+32,AI 帮你做测试！Midscene Test 新手教程：从装环境到跑通第一条用例,,144,https://juejin.cn/post/7719066628310482995,,掘金,热门文章,hot,hotlist,,2026-12-17 18:19:52
+33,使用 Codex，什么时候压缩上下文最合适？,,144,https://juejin.cn/post/7719030909081600026,,掘金,热门文章,hot,hotlist,,2026-12-17 18:19:52
+34,RAG 到底怎么工作？从 Embedding 到生成答案，一次讲透,,135,https://juejin.cn/post/7719755498035904550,,掘金,热门文章,hot,hotlist,,2026-12-17 18:19:52
+35,从没有明确的数据层，到今天的 Repository,,135,https://juejin.cn/post/7719374224221569043,,掘金,热门文章,hot,hotlist,,2026-12-17 18:19:52
+36,使用全栈代码生成器，我们如何将中后台 CRUD 开发效率提升 300%,,126,https://juejin.cn/post/7719437342503518234,,掘金,热门文章,hot,hotlist,,2026-12-17 18:19:52
+37,大模型多轮对话上下文管理：滑动窗口、Token 预算与摘要压缩的实现对比,,126,https://juejin.cn/post/7719405653012217890,,掘金,热门文章,hot,hotlist,,2026-12-17 18:19:52
+38,Android 18 Beta 1 到底新在哪,,126,https://juejin.cn/post/7718991321625853979,,掘金,热门文章,hot,hotlist,,2026-12-17 18:19:52
+39,那些在一个公司死磕了5-10年的人，最后都怎么样了？,,126,https://juejin.cn/post/7719776017950539810,,掘金,热门文章,hot,hotlist,,2026-12-17 18:19:52
+40,万字详解企业级 RAG 系统架构,,126,https://juejin.cn/post/7719715292876636194,,掘金,热门文章,hot,hotlist,,2026-12-17 18:19:52
+41,🔥🔥Agent 执行中断了怎么办？必须掌握 LangGraph 的持久化、中断恢复与流式输出,,126,https://juejin.cn/post/7719415435871109156,,掘金,热门文章,hot,hotlist,,2026-12-17 18:19:52
+42,如何为 Agent 编写好用的工具：核心原理与实战拆解,,126,https://juejin.cn/post/7719391659331584000,,掘金,热门文章,hot,hotlist,,2026-12-17 18:19:52
+43,AI Agent 画图工具实测横评：Archify、diagram-design、drawio-skill 与 Mermaid 怎么选,,126,https://juejin.cn/post/7719378925462634532,,掘金,热门文章,hot,hotlist,,2026-12-17 18:19:52
+44,在 Flutter 里做一个时段选择器，比想象中难,,117,https://juejin.cn/post/7719433322376200230,,掘金,热门文章,hot,hotlist,,2026-12-17 18:19:52
+45,从 MySQL 换到 PostgreSQL,,117,https://juejin.cn/post/7718976531700154419,,掘金,热门文章,hot,hotlist,,2026-12-17 18:19:52
+46,静态 UI 已死：把这 13 个动效仓库交给你的智能体,,108,https://juejin.cn/post/7719736821845704745,,掘金,热门文章,hot,hotlist,,2026-12-17 18:19:52
+47,一个购物车，藏着 JavaScript 的 9 个设计取舍,,108,https://juejin.cn/post/7719719911371718683,,掘金,热门文章,hot,hotlist,,2026-12-17 18:19:52
+48,时下热门的“FDE”究竟是个什么岗位？居然能分成 7 种不同类型？,,108,https://juejin.cn/post/7719435503519498255,,掘金,热门文章,hot,hotlist,,2026-12-17 18:19:52
+49,Java jar 如何防止被反编译？代码写的太烂，害怕被人发现,,108,https://juejin.cn/post/7719360294459834383,,掘金,热门文章,hot,hotlist,,2026-12-17 18:19:52
+50,Flutter——go_router详解,,108,https://juejin.cn/post/7719352198983991311,,掘金,热门文章,hot,hotlist,,2026-12-17 18:19:52
