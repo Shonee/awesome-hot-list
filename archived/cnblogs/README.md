@@ -1,29 +1,29 @@
 # 博客园热榜
 
-> 更新时间：2026-12-17 07:20:39
+> 更新时间：2026-12-17 11:25:31
 
 ## 最新帖子
 
-1. [[时间序列/算法/数理统计/概率论] K-Sigma 异常检测算法](https://www.cnblogs.com/know-data/p/23990096)
-2. [three.js/WebGL实现3D集装箱堆场管理 之 堆位编码与占用校验](https://www.cnblogs.com/yeyunfei/p/23665170/threejs-webgl-3d-container-yard-slots)
-3. [Vibe Coding with Power BI](https://www.cnblogs.com/aspnetx/p/23994622)
-4. [把电省下来：睡眠、停止、待机，和断电后还活着的那一小块](https://www.cnblogs.com/zw-awa/p/23983034)
-5. [机器学习的第二课——神经网络](https://www.cnblogs.com/iris-water/p/23923017)
-6. [让智能体真正「断点续跑」：从 Microsoft Durable 扩展的五个设计决策，看 Temporal Durable Agent 的另一种答案](https://www.cnblogs.com/shanyou/p/23994366)
-7. [C# .NET 周刊 ｜2026 年 9 月 4 期](https://www.cnblogs.com/InCerry/p/-/dotnet_week_26_9_4)
-8. [写给 Agent 工程师的 LLM 底层课：从注意力、KV Cache 到上下文工程](https://www.cnblogs.com/leikooo/p/23994154)
-9. [告别配置地狱：用 Magpie 一站式搞定所有 AI Agent 的模型与订阅](https://www.cnblogs.com/uniqueDong/p/23993357)
-10. [百度地图点聚合怎么做：JSAPI 4.0 内置 ClusterLayer（替代 MarkerClusterer）](https://www.cnblogs.com/map-3d-vis/p/23993202)
-11. [.NET Core 异常处理基本姿势 (二)](https://www.cnblogs.com/lmy5215006/p/23989839)
-12. [如何用 scikit-learn 判断模型好坏：从score到交叉验证](https://www.cnblogs.com/wang_yb/p/23992659)
-13. [吉司机线段树学习笔记](https://www.cnblogs.com/my-blog-Natsume/p/23992628)
-14. [从“就近读”到“异地写”：JuiceFS 在多云 AI 训推中的实践](https://www.cnblogs.com/JuiceData/p/23992262)
-15. [prometheus实战之三：告警规则](https://www.cnblogs.com/bolingcavalry/p/23989982)
-16. [用 acme.sh 申请免费 HTTPS 证书](https://www.cnblogs.com/yaqiangliu/p/23990194)
-17. [一次工具调用前后：意图、参数校验、修复、评分与续跑](https://www.cnblogs.com/futureF/p/23989748)
-18. [MCP Server 详解与简单实践【.net 10】](https://www.cnblogs.com/hnzhengfy/p/23921091/mcp_server)
-19. [MQTT 协议原理 | 27 个属性，只有 0x26 能自由用](https://www.cnblogs.com/hugogoos/p/23900231)
-20. [设计模式之桥接模式（三分钟学会一个设计模式）](https://www.cnblogs.com/jilodream/p/23987890)
+1. [uni-app 2.x 接入微信 AI 能力尝鲜](https://www.cnblogs.com/vivotech/p/24000131)
+2. [Redis 实操与使用分析（二）：数据类型与底层结构——怎么选、为什么变慢](https://www.cnblogs.com/luo12828-foxmail/p/23940609)
+3. [178 次里 0 次命中，比例就是 0 吗：零事件样本的区间估计](https://www.cnblogs.com/choicesages/p/23999631)
+4. [我用 AI 写了个电子书阅读器](https://www.cnblogs.com/codigger/p/23998663)
+5. [RK3572 RTSP 视频流处理｜GStreamer 接收网络摄像头 H.264 解码显示与时延测试](https://www.cnblogs.com/Tronlong818/p/23998382)
+6. [推荐一款桌面应用自动化开源项目：做自动化不需要再依赖截图和像素匹配了！](https://www.cnblogs.com/jinjiangongzuoshi/p/23997880)
+7. [AI 一分钟写完 30 个字段加签验签，Java 程序员的壁垒到底在哪？](https://www.cnblogs.com/zrui-xyu/p/23997871)
+8. [从零构建 MAUI 通用 H5 壳 (八)  让应用开口说话](https://www.cnblogs.com/densen2014/p/23922056)
+9. [[时间序列/算法/数理统计/概率论] K-Sigma 异常检测算法](https://www.cnblogs.com/know-data/p/23990096)
+10. [three.js/WebGL实现3D集装箱堆场管理 之 堆位编码与占用校验](https://www.cnblogs.com/yeyunfei/p/23665170/threejs-webgl-3d-container-yard-slots)
+11. [Vibe Coding with Power BI](https://www.cnblogs.com/aspnetx/p/23994622)
+12. [把电省下来：睡眠、停止、待机，和断电后还活着的那一小块](https://www.cnblogs.com/zw-awa/p/23983034)
+13. [机器学习的第二课——神经网络](https://www.cnblogs.com/iris-water/p/23923017)
+14. [让智能体真正「断点续跑」：从 Microsoft Durable 扩展的五个设计决策，看 Temporal Durable Agent 的另一种答案](https://www.cnblogs.com/shanyou/p/23994366)
+15. [C# .NET 周刊 ｜2026 年 9 月 4 期](https://www.cnblogs.com/InCerry/p/-/dotnet_week_26_9_4)
+16. [写给 Agent 工程师的 LLM 底层课：从注意力、KV Cache 到上下文工程](https://www.cnblogs.com/leikooo/p/23994154)
+17. [告别配置地狱：用 Magpie 一站式搞定所有 AI Agent 的模型与订阅](https://www.cnblogs.com/uniqueDong/p/23993357)
+18. [百度地图点聚合怎么做：JSAPI 4.0 内置 ClusterLayer（替代 MarkerClusterer）](https://www.cnblogs.com/map-3d-vis/p/23993202)
+19. [.NET Core 异常处理基本姿势 (二)](https://www.cnblogs.com/lmy5215006/p/23989839)
+20. [如何用 scikit-learn 判断模型好坏：从score到交叉验证](https://www.cnblogs.com/wang_yb/p/23992659)
 
 ## 精华帖子
 
