@@ -61,13 +61,5 @@ jobs:
 
       - name: Commit dashboard to data-pages
         run: |
-          git -C runtime config user.name "github-actions[bot]"
-          git -C runtime config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git -C runtime add site/index.html site/data/latest.json site/data/live.json site/data/digest.json site/data/authority.json site/data/reports/
-          if git -C runtime diff --cached --quiet; then
-            echo "no dashboard change"
-            exit 0
-          fi
-          git -C runtime commit -m "chore: render hotlist dashboard $(date -u +'%Y-%m-%d')"
-          git -C runtime pull --rebase origin data-pages
-          git -C runtime push origin HEAD:data-pages
+          "$GITHUB_WORKSPACE/app/.github/scripts/push-data-pages.sh" "$GITHUB_WORKSPACE/runtime" "chore: render hotlist dashboard $(date -u +'%Y-%m-%d')"

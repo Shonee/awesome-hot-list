@@ -1,0 +1,73 @@
+name: Monitor channel health
+
+on:
+  schedule:
+    # Daily 09:05 Beijing time = 01:05 UTC (off-peak).
+    - cron: "5 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      TZ: Asia/Shanghai
+
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          path: app
+
+      - name: Checkout rolling data
+        uses: actions/checkout@v7
+        with:
+          ref: data-pages
+          path: runtime
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: app/src/requirements.txt
+
+      - name: Install dependencies
+        run: python -m pip install -r app/src/requirements.txt
+
+      - name: Inspect channel health
+        run: >-
+          python "$GITHUB_WORKSPACE/app/src/script/check_channel_health.py"
+          --data-root "$GITHUB_WORKSPACE/runtime"
+          --json > health.json
+
+      - name: Sync health monitor issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          issue_title="[Monitor] 渠道采集健康异常"
+          existing_num="$(gh issue list --repo "$GH_REPO" --state open --search "in:title \"$issue_title\"" --json number,title --jq ".[] | select(.title == \"$issue_title\") | .number" | head -n 1 || true)"
+          healthy="$(python -c 'import json; print("true" if json.load(open("health.json"))["healthy"] else "false")')"
+          python - <<'PY' > issue-body.md
+          import json
+          data = json.load(open("health.json", encoding="utf-8"))
+          print(data["markdown"])
+          print("\n---\n自动巡检生成：当所有启用渠道恢复正常时，本 Issue 将自动关闭。")
+          PY
+
+          if [ "$healthy" = "false" ]; then
+            if [ -n "$existing_num" ]; then
+              gh issue edit "$existing_num" --repo "$GH_REPO" --body-file issue-body.md
+            else
+              gh issue create --repo "$GH_REPO" --title "$issue_title" --body-file issue-body.md
+            fi
+          elif [ -n "$existing_num" ]; then
+            gh issue close "$existing_num" --repo "$GH_REPO" --comment "所有启用渠道已恢复正常，自动关闭健康告警。"
+          fi

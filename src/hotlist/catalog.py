@@ -9,8 +9,8 @@ from .registry import CHANNEL_ORDER, get_channel
 
 
 CATALOG_SCHEMA_VERSION = 1
-CATALOG_VERSION = "1.1.4"
-CATALOG_UPDATED_AT = "2026-09-29"
+CATALOG_VERSION = "1.1.5"
+CATALOG_UPDATED_AT = "2026-12-18"
 
 CATEGORY_LABELS = {
     "ai": "AI 平台",
@@ -48,6 +48,7 @@ CHANNEL_CATEGORIES = {
 
 SPECIAL_REQUIREMENTS = {
     "bing": ["仅接受经中文内容校验的国内热点，不回退国际新闻"],
+    "baidu": ["优先使用官方热搜接口，失败时降级到官方页面或受控聚合源"],
     "zhihu": ["ZHIHU_COOKIE 可选；官方接口失败时使用受控降级源"],
     "wechat": ["使用受控聚合源，保留微信原文链接"],
     "maimai": ["需要 MAIMAI_COOKIE，默认不启用且不在页面展示"],

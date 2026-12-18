@@ -460,6 +460,69 @@ class RunnerTests(unittest.TestCase):
         self.assertEqual(summary["errorTypes"], {"request_error": 3})
         self.assertEqual(summary["failedChannels"], ["bad0", "bad1", "bad2"])
 
+    def test_due_only_batch_does_not_fail_on_tiny_one_channel_hiccup(self):
+        one_failed = self._batch(ok_count=0, error_count=1)
+        two_failed = self._batch(ok_count=0, error_count=2)
+        three_failed = self._batch(ok_count=0, error_count=3)
+
+        self.assertEqual(_exit_code_for_snapshots(one_failed, due_only=False), 1)
+        self.assertEqual(_exit_code_for_snapshots(one_failed, due_only=True), 0)
+        self.assertEqual(_exit_code_for_snapshots(two_failed, due_only=True), 0)
+        self.assertEqual(_exit_code_for_snapshots(three_failed, due_only=True), 1)
+
+    def test_concurrent_collect_channels_preserves_order(self):
+        from src.hotlist.registry import ChannelDefinition
+
+        def make_def(cid: str, delay: float) -> ChannelDefinition:
+            def collector():
+                time.sleep(delay)
+                return ChannelSnapshot(
+                    channel_id=cid,
+                    channel_name=cid,
+                    source_url="https://example.com",
+                    fetched_at="2026-09-04 11:30:00",
+                    rankings=[Ranking("hot", "热榜", [HotItem(1, cid, "https://example.com/1")])],
+                )
+            return ChannelDefinition(cid, cid, 1, cid, "#000", collector)
+
+        defs = {
+            "slow": make_def("slow", 0.04),
+            "medium": make_def("medium", 0.02),
+            "fast": make_def("fast", 0.0),
+        }
+        with patch.dict(os.environ, {"HOTLIST_COLLECT_WORKERS": "3"}):
+            snapshots = collect_channels(["slow", "medium", "fast"], definitions=defs)
+
+        self.assertEqual([s.channel_id for s in snapshots], ["slow", "medium", "fast"])
+
+    def test_merge_prunes_disabled_channels_unless_explicitly_collected(self):
+        with tempfile.TemporaryDirectory() as directory:
+            output = os.path.join(directory, "latest.json")
+            with open(output, "w", encoding="utf-8") as file:
+                json.dump(
+                    {
+                        "schemaVersion": 1,
+                        "channels": [
+                            {"channelId": "weibo", "status": "ok", "rankings": [{"id": "hot", "items": [{"rank": 1, "title": "旧微博", "url": "https://example.com/w"}]}]},
+                            {"channelId": "googletrends", "status": "ok", "rankings": [{"id": "hot", "items": [{"rank": 1, "title": "僵尸热点", "url": "https://example.com/g"}]}]},
+                        ],
+                    },
+                    file,
+                )
+            incoming = ChannelSnapshot(
+                "weibo", "微博", "https://s.weibo.com", "2026-09-04 12:00:00",
+                [Ranking("hot", "热搜榜", [HotItem(1, "新微博", "https://example.com/w2")])],
+            )
+            payload = merge_latest_snapshot([incoming], output, channel_order=("weibo", "googletrends"))
+            self.assertEqual([c["channelId"] for c in payload["channels"]], ["weibo"])
+
+            explicit = ChannelSnapshot(
+                "googletrends", "Google Trends", "https://trends.google.com", "2026-09-04 12:05:00",
+                [Ranking("hot", "趋势", [HotItem(1, "手动采集", "https://example.com/g2")])],
+            )
+            payload2 = merge_latest_snapshot([explicit], output, channel_order=("weibo", "googletrends"))
+            self.assertEqual([c["channelId"] for c in payload2["channels"]], ["weibo", "googletrends"])
+
 
 if __name__ == "__main__":
     unittest.main()

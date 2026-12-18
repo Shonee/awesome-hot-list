@@ -93,7 +93,7 @@ def parse_dailyhot(payload) -> list[HotItem]:
 
 def collect() -> "ChannelSnapshot":
     try:
-        items = parse_official_page(get(SOURCE_URL, headers=HEADERS, timeout=25, retries=2))
+        items = parse_official_page(get(SOURCE_URL, headers=HEADERS, timeout=(5, 8), retries=1))
         if not items:
             raise RuntimeError("official page returned no usable items")
         provider_name = "快手官方"

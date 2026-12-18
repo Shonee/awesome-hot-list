@@ -2,8 +2,9 @@ import json
 import unittest
 from unittest.mock import call, patch
 
-from src.hotlist.channels import baidu, eastmoney, googletrends, hackernews
+from src.hotlist.channels import baidu, eastmoney, googletrends, hackernews, jandan
 from src.hotlist.channels import huggingface, kuaishou, lobsters, netease, sina, thepaper
+from src.hotlist.models import EmptySourceError, HotItem
 from src.hotlist.registry import SPECIAL_CHANNELS, get_channel
 
 
@@ -21,6 +22,60 @@ class FirstBatchParserTests(unittest.TestCase):
         self.assertEqual(items[0].title, "百度热点")
         self.assertEqual(items[0].hot, 9988)
         self.assertEqual(items[0].description, "摘要")
+
+    def test_baidu_reads_rank_list_api_payload_and_falls_back_to_tophub(self):
+        api_payload = {
+            "data": {"cards": [{"component": "rankList", "content": [
+                {"word": "新版热搜", "url": "https://www.baidu.com/s?wd=new", "hotScore": "12345", "desc": "说明"}
+            ]}]}
+        }
+        items = baidu.parse_board_payload(api_payload)
+        self.assertEqual(len(items), 1)
+        self.assertEqual(items[0].title, "新版热搜")
+        self.assertEqual(items[0].hot, 12345)
+
+        with (
+            patch("src.hotlist.channels.baidu.get", return_value=api_payload),
+            patch("src.hotlist.channels.baidu.fetch_tophub_ranking") as tophub_fallback,
+        ):
+            result = baidu.collect()
+        self.assertEqual(result.rankings[0].provider_name, "百度官方")
+        self.assertEqual(result.rankings[0].items[0].title, "新版热搜")
+        tophub_fallback.assert_not_called()
+
+        with (
+            patch("src.hotlist.channels.baidu.get", side_effect=RuntimeError("official down")),
+            patch("src.hotlist.channels.baidu.fetch_tophub_ranking", return_value=[
+                HotItem(1, "兜底百度热搜", "https://www.baidu.com/s?wd=fallback")
+            ]),
+        ):
+            fallback_result = baidu.collect()
+        self.assertEqual(fallback_result.rankings[0].provider_name, "今日热榜")
+        self.assertEqual(fallback_result.rankings[0].items[0].title, "兜底百度热搜")
+
+        with (
+            patch("src.hotlist.channels.baidu.get", return_value={}),
+            patch("src.hotlist.channels.baidu.fetch_tophub_ranking", side_effect=RuntimeError("tophub down")),
+        ):
+            with self.assertRaises(EmptySourceError):
+                baidu.collect()
+
+    def test_jandan_falls_back_to_top_html_page(self):
+        html = """
+        <div>
+          <div class="comment-meta"><a class="comment-num" href="/t/6264020">#6264020</a></div>
+          <div class="comment-content">
+            <div class="img-container"><a class="img-link" href="https://img.example/1.jpg">[查看原图]</a></div>
+            <div>段子正文内容</div>
+          </div>
+        </div>
+        """
+        with patch("src.hotlist.channels.jandan.get", side_effect=[RuntimeError("api down"), html]):
+            result = jandan.collect()
+
+        self.assertEqual(result.status, "ok")
+        self.assertEqual(result.rankings[0].items[0].title, "段子正文内容")
+        self.assertEqual(result.rankings[0].items[0].url, "https://jandan.net/t/6264020")
 
     def test_netease_reads_official_flow(self):
         items = netease.parse_news_flow({"code": 200, "data": {"list": [{
@@ -87,8 +142,26 @@ class FirstBatchParserTests(unittest.TestCase):
         self.assertIn("行情增强失败", result.warnings[0])
 
     @patch("src.hotlist.channels.hackernews.get")
+    def test_hackernews_prefers_algolia_single_request(self, request):
+        request.return_value = {
+            "hits": [
+                {"objectID": "500", "title": "Algolia Fast Story", "url": "https://example.com/500", "points": 321, "num_comments": 45, "created_at_i": 1797447227},
+                {"objectID": "501", "title": "Ask HN: No URL", "url": None, "points": 12, "num_comments": 3},
+            ]
+        }
+
+        result = hackernews.collect()
+
+        request.assert_called_once()
+        self.assertEqual(result.rankings[0].provider_name, "Hacker News Algolia API")
+        self.assertEqual(result.rankings[0].items[0].title, "Algolia Fast Story")
+        self.assertEqual(result.rankings[0].items[1].url, "https://news.ycombinator.com/item?id=501")
+
+    @patch("src.hotlist.channels.hackernews.get")
     def test_hackernews_limits_detail_requests(self, request):
         def response(url, **_kwargs):
+            if url == hackernews.ALGOLIA_URL:
+                return {"hits": []}
             if url == hackernews.TOP_STORIES_URL:
                 return list(range(100, 200))
             story_id = int(url.rsplit("/", 1)[-1].split(".", 1)[0])
@@ -98,11 +171,12 @@ class FirstBatchParserTests(unittest.TestCase):
         result = hackernews.collect()
 
         self.assertEqual(len(result.rankings[0].items), hackernews.OUTPUT_LIMIT)
-        self.assertLessEqual(request.call_count, hackernews.DETAIL_LIMIT + 1)
+        self.assertLessEqual(request.call_count, hackernews.DETAIL_LIMIT + 2)
 
     @patch("src.hotlist.channels.hackernews.get")
     def test_hackernews_skips_one_failed_story_request(self, request):
         request.side_effect = [
+            RuntimeError("algolia down"),
             [100, 101],
             RuntimeError("one story failed"),
             {"id": 101, "type": "story", "title": "Still works", "score": 1},

@@ -2,8 +2,8 @@ name: Collect hotlists every 30 minutes
 
 on:
   schedule:
-    # GitHub cron uses UTC; the single scheduled collector runs twice per hour.
-    - cron: "*/30 * * * *"
+    # GitHub cron uses UTC; run off-peak at :17 and :47 to reduce queue drops.
+    - cron: "17,47 * * * *"
   workflow_dispatch:
     inputs:
       channels:
@@ -31,6 +31,7 @@ jobs:
       HOTLIST_DOMAIN_MIN_INTERVAL_SECONDS: ${{ vars.HOTLIST_DOMAIN_MIN_INTERVAL_SECONDS || '1' }}
       # 留 5 分钟给 checkout/依赖安装与提交推送，避免整批被 job 超时杀掉。
       HOTLIST_COLLECT_BUDGET_SECONDS: '600'
+      HOTLIST_COLLECT_WORKERS: '4'
       ZHIHU_COOKIE: ${{ secrets.ZHIHU_COOKIE }}
       MAIMAI_COOKIE: ${{ secrets.MAIMAI_COOKIE }}
 
@@ -71,16 +72,8 @@ jobs:
       - name: Commit snapshots to data-pages
         if: always()
         run: |
-          git -C runtime config user.name "github-actions[bot]"
-          git -C runtime config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git -C runtime add archived/ site/data/latest.json site/data/live.json site/data/digest.json site/data/authority.json
-          if git -C runtime diff --cached --quiet; then
-            echo "no channel data changed"
-            exit 0
-          fi
-          git -C runtime commit -m "chore: update hotlists"
-          git -C runtime pull --rebase origin data-pages
-          git -C runtime push origin HEAD:data-pages
+          "$GITHUB_WORKSPACE/app/.github/scripts/push-data-pages.sh" "$GITHUB_WORKSPACE/runtime" "chore: update hotlists"
 
       - name: Enforce collection health
         if: always()

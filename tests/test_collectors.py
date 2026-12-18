@@ -58,7 +58,18 @@ class GithubParserTests(unittest.TestCase):
 
 
 class HttpRequestTests(unittest.TestCase):
-    @patch("requests.get")
+    def test_user_agent_pool_uses_modern_desktop_browsers(self):
+        from src.utils.http_utils import USER_AGENT_LIST
+
+        self.assertGreaterEqual(len(USER_AGENT_LIST), 5)
+        for ua in USER_AGENT_LIST:
+            self.assertNotIn("iPhone", ua)
+            self.assertNotIn("Android", ua)
+            self.assertNotIn("Mobile", ua)
+            for legacy in ("Chrome/58", "Chrome/83", "Firefox/77"):
+                self.assertNotIn(legacy, ua)
+
+    @patch("requests.sessions.Session.get")
     def test_get_can_return_raw_html_bytes(self, requests_get):
         from src.utils.http_utils import get
 
@@ -69,7 +80,33 @@ class HttpRequestTests(unittest.TestCase):
 
         self.assertEqual(get("https://example.com/", res_type="bytes"), response.content)
 
-    @patch("requests.post")
+    @patch("requests.sessions.Session.get")
+    def test_get_applies_default_headers_and_allows_override(self, requests_get):
+        from src.utils.http_utils import get
+
+        response = requests_get.return_value
+        response.status_code = 200
+        response.text = "ok"
+
+        get("https://example.com/", headers={"Accept-Language": "en-US"})
+        sent_headers = requests_get.call_args.kwargs["headers"]
+        self.assertEqual(sent_headers["Accept-Language"], "en-US")
+        self.assertIn("Accept", sent_headers)
+
+        get("https://example.com/")
+        default_headers = requests_get.call_args.kwargs["headers"]
+        self.assertIn("zh-CN", default_headers["Accept-Language"])
+
+    def test_consecutive_requests_reuse_thread_local_session(self):
+        from src.utils import http_utils
+
+        http_utils.reset_sessions()
+        self.addCleanup(http_utils.reset_sessions)
+        first = http_utils._get_session()
+        second = http_utils._get_session()
+        self.assertIs(first, second)
+
+    @patch("requests.sessions.Session.post")
     def test_post_returns_json_with_shared_request_shape(self, requests_post):
         response = requests_post.return_value
         response.status_code = 200
@@ -82,7 +119,7 @@ class HttpRequestTests(unittest.TestCase):
         self.assertEqual(requests_post.call_args.kwargs["json"], {"page": 1})
 
     @patch("src.utils.http_utils.time.sleep")
-    @patch("requests.get")
+    @patch("requests.sessions.Session.get")
     def test_get_does_not_retry_non_retryable_client_error(self, requests_get, sleep):
         response = requests_get.return_value
         response.status_code = 403
@@ -96,7 +133,7 @@ class HttpRequestTests(unittest.TestCase):
         sleep.assert_not_called()
 
     @patch("src.utils.http_utils.time.sleep")
-    @patch("requests.get")
+    @patch("requests.sessions.Session.get")
     def test_get_retries_transient_server_error(self, requests_get, sleep):
         failed = requests.Response()
         failed.status_code = 503

@@ -72,16 +72,8 @@ jobs:
       - name: Commit snapshots to data-pages
         if: always()
         run: |
-          git -C runtime config user.name "github-actions[bot]"
-          git -C runtime config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git -C runtime add archived/ site/data/latest.json site/data/live.json site/data/digest.json site/data/authority.json
-          if git -C runtime diff --cached --quiet; then
-            echo "no special channel data changed"
-            exit 0
-          fi
-          git -C runtime commit -m "chore: update special hotlists"
-          git -C runtime pull --rebase origin data-pages
-          git -C runtime push origin HEAD:data-pages
+          "$GITHUB_WORKSPACE/app/.github/scripts/push-data-pages.sh" "$GITHUB_WORKSPACE/runtime" "chore: update special hotlists"
 
       - name: Enforce collection health
         if: always()

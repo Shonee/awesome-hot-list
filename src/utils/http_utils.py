@@ -28,20 +28,22 @@ from urllib.parse import urlparse
 logger = logging.getLogger(__name__)
 
 
-# 随机 UA 池，降低被识别为爬虫的概率。
-# 注意：Python 中相邻字符串字面量会被隐式拼接，
-# 历史上这里漏了一个逗号导致两个 UA 被拼成畸形串。
+# 现代桌面浏览器 UA 池，避免过旧版本或移动端 UA 导致桌面页面解析空数据或触发风控
 USER_AGENT_LIST = [
-    'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_5) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.1.1 Safari/605.1.15',
-    'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:77.0) Gecko/20100101 Firefox/77.0',
-    'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36',
-    'Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:77.0) Gecko/20100101 Firefox/77.0',
-    'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36',
-    'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36 Edg/111.0.1661.15',
-    'Mozilla/5.0 (iPhone; CPU iPhone OS 16_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.6 Mobile/15E148 Safari/604.1',
-    'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.110 Safari/537.3',
-    'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/113.0.0.0 Safari/537.36',
+    'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36',
+    'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36',
+    'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36',
+    'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36',
+    'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 Edg/131.0.0.0',
+    'Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:133.0) Gecko/20100101 Firefox/133.0',
+    'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:133.0) Gecko/20100101 Firefox/133.0',
+    'Mozilla/5.0 (Macintosh; Intel Mac OS X 14_7_1) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1 Safari/605.1.15',
 ]
+
+DEFAULT_HEADERS = {
+    'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,application/json;q=0.8,*/*;q=0.7',
+    'Accept-Language': 'zh-CN,zh;q=0.9,en;q=0.8',
+}
 
 
 def random_user_agent() -> str:
@@ -69,6 +71,32 @@ DOMAIN_COOLDOWN_CAP = 120.0
 
 _DOMAIN_STATE = {}
 _DOMAIN_LOCK = threading.Lock()
+_THREAD_LOCAL = threading.local()
+
+
+def _get_session():
+    """Return a per-thread requests.Session configured with connection pooling."""
+    session = getattr(_THREAD_LOCAL, "session", None)
+    if session is None:
+        import requests
+        from requests.adapters import HTTPAdapter
+
+        session = requests.Session()
+        adapter = HTTPAdapter(pool_connections=16, pool_maxsize=16)
+        session.mount("http://", adapter)
+        session.mount("https://", adapter)
+        _THREAD_LOCAL.session = session
+    return session
+
+
+def reset_sessions() -> None:
+    """Close and clear the current thread's cached HTTP session."""
+    session = getattr(_THREAD_LOCAL, "session", None)
+    if session is not None:
+        try:
+            session.close()
+        finally:
+            _THREAD_LOCAL.session = None
 
 
 class DomainCooldownError(RuntimeError):
@@ -133,7 +161,7 @@ def get(url, res_type='text', headers: dict = None, timeout: int = DEFAULT_TIMEO
     """
     import requests
 
-    merged = {'User-Agent': random_user_agent()}
+    merged = {**DEFAULT_HEADERS, 'User-Agent': random_user_agent()}
     if headers:
         merged.update(headers)
 
@@ -141,7 +169,7 @@ def get(url, res_type='text', headers: dict = None, timeout: int = DEFAULT_TIMEO
     for attempt in range(1, max(1, retries) + 1):
         try:
             _domain_gate(url)
-            caller = session or requests
+            caller = session or _get_session()
             response = caller.get(url, headers=merged, timeout=timeout)
             if response.status_code != 200:
                 raise requests.HTTPError(
@@ -185,7 +213,7 @@ def post(url, payload=None, res_type='text', headers: dict = None,
     """发起 JSON POST 请求，沿用 ``get`` 的 UA、超时和重试约定。"""
     import requests
 
-    merged = {'User-Agent': random_user_agent()}
+    merged = {**DEFAULT_HEADERS, 'User-Agent': random_user_agent()}
     if headers:
         merged.update(headers)
 
@@ -193,7 +221,7 @@ def post(url, payload=None, res_type='text', headers: dict = None,
     for attempt in range(1, max(1, retries) + 1):
         try:
             _domain_gate(url)
-            caller = session or requests
+            caller = session or _get_session()
             response = caller.post(url, headers=merged, json=payload, timeout=timeout)
             if response.status_code != 200:
                 raise requests.HTTPError(

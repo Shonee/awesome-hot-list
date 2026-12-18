@@ -1,4 +1,5 @@
 import json
+import subprocess
 import tempfile
 import unittest
 from pathlib import Path
@@ -278,7 +279,8 @@ class WorkflowContractTests(unittest.TestCase):
         content = Path(".github/workflows/collect-hourly.yml").read_text(encoding="utf-8")
 
         self.assertIn("name: Collect hotlists every 30 minutes", content)
-        self.assertIn('cron: "*/30 * * * *"', content)
+        self.assertIn('cron: "17,47 * * * *"', content)
+        self.assertIn("HOTLIST_COLLECT_WORKERS: '4'", content)
         self.assertIn("CHANNELS: ${{ inputs.channels || 'all' }}", content)
         self.assertIn('args+=(--due)', content)
         self.assertIn('[ "$GITHUB_EVENT_NAME" = "schedule" ]', content)
@@ -334,6 +336,68 @@ class WorkflowContractTests(unittest.TestCase):
         deploy_idx = content.index("actions/deploy-pages@v5")
         self.assertLess(upload_idx, wait_idx)
         self.assertLess(wait_idx, deploy_idx)
+
+    def test_writer_workflows_use_shared_push_script_and_health_monitor_exists(self):
+        workflow_root = Path(".github/workflows")
+        for filename in ("collect-hourly.yml", "collect-special.yml", "collect-live.yml", "render-daily.yml"):
+            content = (workflow_root / filename).read_text(encoding="utf-8")
+            with self.subTest(workflow=filename):
+                self.assertIn("push-data-pages.sh", content)
+
+        monitor = (workflow_root / "health-monitor.yml").read_text(encoding="utf-8")
+        self.assertIn("issues: write", monitor)
+        self.assertIn("check_channel_health.py", monitor)
+
+    def test_push_data_pages_script_handles_rebase_and_orphan_compaction(self):
+        script = Path(".github/scripts/push-data-pages.sh").resolve()
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            remote = root / "remote.git"
+            subprocess.run(["git", "init", "--bare", str(remote)], check=True, capture_output=True)
+
+            seed = root / "seed"
+            subprocess.run(["git", "clone", str(remote), str(seed)], check=True, capture_output=True)
+            subprocess.run(["git", "-C", str(seed), "checkout", "-B", "data-pages"], check=True, capture_output=True)
+            subprocess.run(["git", "-C", str(seed), "config", "user.name", "test"], check=True)
+            subprocess.run(["git", "-C", str(seed), "config", "user.email", "test@example.com"], check=True)
+            (seed / "site/data").mkdir(parents=True)
+            (seed / "site/data/latest.json").write_text('{"v":1}\n', encoding="utf-8")
+            (seed / "site/data/today.json").write_text('{"r":1}\n', encoding="utf-8")
+            subprocess.run(["git", "-C", str(seed), "add", "."], check=True)
+            subprocess.run(["git", "-C", str(seed), "commit", "-m", "init"], check=True, capture_output=True)
+            subprocess.run(["git", "-C", str(seed), "push", "-u", "origin", "data-pages"], check=True, capture_output=True)
+
+            runtime = root / "runtime"
+            subprocess.run(["git", "clone", "--branch", "data-pages", "--depth", "1", str(remote), str(runtime)], check=True, capture_output=True)
+
+            # Simulate concurrent push by another workflow (disjoint file today.json)
+            (seed / "site/data/today.json").write_text('{"r":2}\n', encoding="utf-8")
+            subprocess.run(["git", "-C", str(seed), "add", "site/data/today.json"], check=True)
+            subprocess.run(["git", "-C", str(seed), "commit", "-m", "other render"], check=True, capture_output=True)
+            subprocess.run(["git", "-C", str(seed), "push", "origin", "data-pages"], check=True, capture_output=True)
+
+            (runtime / "site/data/latest.json").write_text('{"v":2}\n', encoding="utf-8")
+            subprocess.run(["git", "-C", str(runtime), "add", "site/data/latest.json"], check=True)
+            subprocess.run([str(script), str(runtime), "chore: update hotlists"], check=True, capture_output=True)
+            self.assertEqual((runtime / "site/data/today.json").read_text(encoding="utf-8"), '{"r":2}\n')
+
+            # Simulate weekly archive orphan force-push on remote while runtime holds pre-compaction history
+            subprocess.run(["git", "-C", str(seed), "switch", "--orphan", "compacted"], check=True, capture_output=True)
+            (seed / "site/data").mkdir(parents=True, exist_ok=True)
+            (seed / "site/data/latest.json").write_text('{"v":2}\n', encoding="utf-8")
+            (seed / "site/data/today.json").write_text('{"r":3}\n', encoding="utf-8")
+            subprocess.run(["git", "-C", str(seed), "add", "."], check=True)
+            subprocess.run(["git", "-C", str(seed), "commit", "-m", "compact"], check=True, capture_output=True)
+            subprocess.run(["git", "-C", str(seed), "push", "--force", "origin", "HEAD:data-pages"], check=True, capture_output=True)
+
+            (runtime / "site/data/latest.json").write_text('{"v":3}\n', encoding="utf-8")
+            subprocess.run(["git", "-C", str(runtime), "add", "site/data/latest.json"], check=True)
+            subprocess.run([str(script), str(runtime), "chore: update after compact"], check=True, capture_output=True)
+
+            verify = root / "verify"
+            subprocess.run(["git", "clone", "--branch", "data-pages", "--depth", "1", str(remote), str(verify)], check=True, capture_output=True)
+            self.assertEqual((verify / "site/data/latest.json").read_text(encoding="utf-8"), '{"v":3}\n')
+            self.assertEqual((verify / "site/data/today.json").read_text(encoding="utf-8"), '{"r":3}\n')
 
 
 if __name__ == "__main__":

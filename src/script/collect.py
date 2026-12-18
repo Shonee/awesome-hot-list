@@ -150,19 +150,22 @@ def _env_number(name: str, default: float) -> float:
         return default
 
 
-def _exit_code_for_snapshots(snapshots) -> int:
+def _exit_code_for_snapshots(snapshots, due_only: bool = False) -> int:
     """Fail when a batch is broken, not when one flaky source hiccuped.
 
     单个渠道失败是常态，每天都红会淹掉真正的事故，所以比例和绝对数要同时越界；
-    全军覆没则与批次大小无关，一定是事故。
+    全军覆没在全量/手动批次下必报红，在 --due 调度下仅当到期渠道不少于
+    最小阈值时才视为批次事故（避免单源短暂抖动误伤整轮绿灯）。
     """
     summary = _failure_summary(snapshots)
     if not summary["attempted"]:
         return 0
-    if summary["failed"] == summary["attempted"]:
-        return 1
     ratio = _env_number("HOTLIST_FAILURE_RATIO", 0.5)
     minimum = _env_number("HOTLIST_FAILURE_MIN", 3)
+    if summary["failed"] == summary["attempted"]:
+        if due_only and summary["attempted"] < minimum:
+            return 0
+        return 1
     if summary["failed"] >= minimum and summary["failed"] / summary["attempted"] >= ratio:
         return 1
     return 0
@@ -194,7 +197,7 @@ def main() -> int:
         surface=args.surface,
     )
     _report_failures(snapshots)
-    return _exit_code_for_snapshots(snapshots)
+    return _exit_code_for_snapshots(snapshots, due_only=args.due)
 
 
 if __name__ == "__main__":

@@ -160,6 +160,7 @@ _METADATA = {
 
 _HIDDEN_BY_DEFAULT = {"maimai", "fuliba", "bing", "googletrends", "cctv", "mfa", "wallstreetcn"}
 _EXCLUDED_FROM_REPORT = {"maimai", "fuliba", "bing", "readhub", "cctv", "mfa", "wallstreetcn", "googletrends"}
+DEFAULT_STALE_AFTER_HOURS = 48
 _STALE_AFTER_HOURS = {"bing": 24}
 _HOTLIST_SURFACE_CHANNELS = (
     "weibo", "zhihu", "douyin", "kuaishou", "bilibili", "acfun", "toutiao",
@@ -199,7 +200,7 @@ CHANNELS: Dict[str, ChannelDefinition] = {
         frequency_minutes=CHANNEL_FREQUENCIES.get(channel_id, DEFAULT_FREQUENCY_MINUTES),
         visible_by_default=channel_id not in _HIDDEN_BY_DEFAULT,
         include_in_report=channel_id not in _EXCLUDED_FROM_REPORT,
-        stale_after_hours=_STALE_AFTER_HOURS.get(channel_id),
+        stale_after_hours=_STALE_AFTER_HOURS.get(channel_id, DEFAULT_STALE_AFTER_HOURS),
         surfaces=CHANNEL_SURFACES[channel_id],
         disabled_surfaces=_DISABLED_SURFACES.get(channel_id, ()),
     )

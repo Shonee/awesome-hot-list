@@ -1,5 +1,6 @@
 """Collector runner and static latest.json writer."""
 
+import concurrent.futures
 import json
 import os
 import time
@@ -56,6 +57,86 @@ def _collect_deadline() -> Optional[float]:
     return time.monotonic() + budget
 
 
+DEFAULT_COLLECT_WORKERS = 4
+MAX_COLLECT_WORKERS = 8
+
+
+def _collect_workers() -> int:
+    raw = os.environ.get("HOTLIST_COLLECT_WORKERS", "").strip()
+    if not raw:
+        return DEFAULT_COLLECT_WORKERS
+    try:
+        workers = int(raw)
+    except ValueError:
+        return DEFAULT_COLLECT_WORKERS
+    return max(1, min(MAX_COLLECT_WORKERS, workers))
+
+
+def _collect_one(
+    channel_id: str,
+    definition: ChannelDefinition,
+    use_registered_collectors: bool,
+    surface: str,
+    deadline: Optional[float],
+) -> ChannelSnapshot:
+    started = time.monotonic()
+    try:
+        if deadline is not None and started >= deadline:
+            raise RunDeadlineExceeded("collection budget exhausted before this channel")
+        if definition.collector is None:
+            raise RuntimeError("collector is not implemented")
+        if surface and use_registered_collectors:
+            from .channels import collect_channel
+
+            snapshot = collect_channel(channel_id, surface=surface)
+        else:
+            snapshot = definition.collector()
+        if snapshot.channel_id != channel_id:
+            raise ValueError(
+                f"collector returned channel {snapshot.channel_id!r}, expected {channel_id!r}"
+            )
+        undeclared = sorted({ranking.surface for ranking in snapshot.rankings} - set(definition.surfaces))
+        if undeclared:
+            raise ValueError(
+                f"collector returned undeclared ranking surface(s): {', '.join(undeclared)}"
+            )
+        snapshot.health = {
+            **snapshot.health,
+            "durationMs": round((time.monotonic() - started) * 1000, 1),
+            "itemCount": sum(len(ranking.items) for ranking in snapshot.rankings),
+            "provider": ",".join(sorted({ranking.provider_name for ranking in snapshot.rankings if ranking.provider_name})),
+        }
+        return snapshot
+    except Exception as exc:  # noqa: BLE001 - a single source must not abort the batch
+        duration = round((time.monotonic() - started) * 1000, 1)
+        status = getattr(getattr(exc, "response", None), "status_code", None)
+        if status == 429:
+            error_type = "rate_limited"
+        elif status == 403:
+            error_type = "forbidden"
+        elif status and status >= 500:
+            error_type = "upstream_server"
+        elif isinstance(exc, (DomainCooldownError, RunDeadlineExceeded)):
+            error_type = "rate_limited" if isinstance(exc, DomainCooldownError) else "deadline"
+        elif isinstance(exc, TimeoutError) or exc.__class__.__name__ in {"Timeout", "ConnectTimeout", "ReadTimeout"}:
+            error_type = "timeout"
+        elif isinstance(exc, EmptySourceError):
+            error_type = "empty_response"
+        elif isinstance(exc, ValueError):
+            error_type = "parse_error"
+        else:
+            error_type = "request_error"
+        return ChannelSnapshot.unavailable(
+            channel_id=channel_id,
+            channel_name=definition.name,
+            source_url=definition.homepage,
+            fetched_at=now_string(),
+            status="error",
+            error=str(exc),
+            health={"durationMs": duration, "itemCount": 0, "errorType": error_type},
+        )
+
+
 def collect_channels(
     channel_ids: Iterable[str],
     definitions: Optional[Mapping[str, ChannelDefinition]] = None,
@@ -64,72 +145,42 @@ def collect_channels(
     use_registered_collectors = definitions is None
     definitions = definitions or CHANNELS
     deadline = _collect_deadline()
-    snapshots = []
+    active_ids = []
     for channel_id in channel_ids:
         definition = definitions[channel_id]
         if surface in definition.disabled_surfaces or (
             not surface and set(definition.surfaces).issubset(definition.disabled_surfaces)
         ):
             continue
-        try:
-            started = time.monotonic()
-            if deadline is not None and started >= deadline:
-                raise RunDeadlineExceeded("collection budget exhausted before this channel")
-            if definition.collector is None:
-                raise RuntimeError("collector is not implemented")
-            if surface and use_registered_collectors:
-                from .channels import collect_channel
+        active_ids.append(channel_id)
 
-                snapshot = collect_channel(channel_id, surface=surface)
-            else:
-                snapshot = definition.collector()
-            if snapshot.channel_id != channel_id:
-                raise ValueError(
-                    f"collector returned channel {snapshot.channel_id!r}, expected {channel_id!r}"
-                )
-            undeclared = sorted({ranking.surface for ranking in snapshot.rankings} - set(definition.surfaces))
-            if undeclared:
-                raise ValueError(
-                    f"collector returned undeclared ranking surface(s): {', '.join(undeclared)}"
-                )
-            snapshot.health = {
-                **snapshot.health,
-                "durationMs": round((time.monotonic() - started) * 1000, 1),
-                "itemCount": sum(len(ranking.items) for ranking in snapshot.rankings),
-                "provider": ",".join(sorted({ranking.provider_name for ranking in snapshot.rankings if ranking.provider_name})),
-            }
-            snapshots.append(snapshot)
-        except Exception as exc:  # noqa: BLE001 - a single source must not abort the batch
-            duration = round((time.monotonic() - started) * 1000, 1) if 'started' in locals() else 0
-            status = getattr(getattr(exc, "response", None), "status_code", None)
-            if status == 429:
-                error_type = "rate_limited"
-            elif status == 403:
-                error_type = "forbidden"
-            elif status and status >= 500:
-                error_type = "upstream_server"
-            elif isinstance(exc, (DomainCooldownError, RunDeadlineExceeded)):
-                error_type = "rate_limited" if isinstance(exc, DomainCooldownError) else "deadline"
-            elif isinstance(exc, TimeoutError) or exc.__class__.__name__ in {"Timeout", "ConnectTimeout", "ReadTimeout"}:
-                error_type = "timeout"
-            elif isinstance(exc, EmptySourceError):
-                error_type = "empty_response"
-            elif isinstance(exc, ValueError):
-                error_type = "parse_error"
-            else:
-                error_type = "request_error"
-            snapshots.append(
-                ChannelSnapshot.unavailable(
-                    channel_id=channel_id,
-                    channel_name=definition.name,
-                    source_url=definition.homepage,
-                    fetched_at=now_string(),
-                    status="error",
-                    error=str(exc),
-                    health={"durationMs": duration, "itemCount": 0, "errorType": error_type},
-                )
-            )
-    return snapshots
+    if not active_ids:
+        return []
+
+    workers = min(_collect_workers(), len(active_ids))
+    if workers <= 1:
+        return [
+            _collect_one(channel_id, definitions[channel_id], use_registered_collectors, surface, deadline)
+            for channel_id in active_ids
+        ]
+
+    results: Dict[str, ChannelSnapshot] = {}
+    with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as executor:
+        future_map = {
+            executor.submit(
+                _collect_one,
+                channel_id,
+                definitions[channel_id],
+                use_registered_collectors,
+                surface,
+                deadline,
+            ): channel_id
+            for channel_id in active_ids
+        }
+        for future in concurrent.futures.as_completed(future_map):
+            channel_id = future_map[future]
+            results[channel_id] = future.result()
+    return [results[channel_id] for channel_id in active_ids]
 
 
 def _load_latest(path: str) -> Dict[str, dict]:
@@ -236,8 +287,14 @@ def merge_latest_snapshot(
             item = dict(item)
             item["rankings"] = rankings
             merged[channel_id] = item
+    snapshots = list(snapshots)
+    incoming_ids = {snapshot.channel_id for snapshot in snapshots}
     for channel_id in RETIRED_CHANNEL_IDS:
         merged.pop(channel_id, None)
+    for channel_id in list(merged):
+        definition = CHANNELS.get(channel_id)
+        if definition is not None and not definition.enabled_by_default and channel_id not in incoming_ids:
+            merged.pop(channel_id, None)
     if "ithome" in merged and not any(
         ranking.get("id") == "daily" for ranking in merged["ithome"].get("rankings", [])
         if isinstance(ranking, dict)
