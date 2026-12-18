@@ -523,6 +523,48 @@ class RunnerTests(unittest.TestCase):
             payload2 = merge_latest_snapshot([explicit], output, channel_order=("weibo", "googletrends"))
             self.assertEqual([c["channelId"] for c in payload2["channels"]], ["weibo", "googletrends"])
 
+    def test_snapshot_serialization_compacts_unused_fields_but_keeps_archive_rows_full(self):
+        hot_item = HotItem(1, "普通热榜", "https://example.com/1", hot="", description="详情", image_url="https://img.example/1.jpg", published_at="2026-09-04 11:00:00")
+        live_item = HotItem(1, "快讯", "https://example.com/2", hot=None, description="快讯摘要", image_url="", published_at="2026-09-04 11:05:00")
+        snap = ChannelSnapshot(
+            "cls", "财联社", "https://www.cls.cn", "2026-09-04 12:00:00",
+            [
+                Ranking("hot", "热门", [hot_item], surface="hotlist"),
+                Ranking("live", "电报", [live_item], surface="live"),
+            ],
+        )
+        hot_dict = snap.to_dict()["rankings"][0]["items"][0]
+        live_dict = snap.to_dict()["rankings"][1]["items"][0]
+        self.assertEqual(hot_dict, {"rank": 1, "title": "普通热榜", "url": "https://example.com/1"})
+        self.assertEqual(live_dict, {"rank": 1, "title": "快讯", "url": "https://example.com/2", "publishedAt": "2026-09-04 11:05:00"})
+        legacy_rows = snap.to_legacy_rows()
+        self.assertEqual(legacy_rows[0]["desc"], "详情")
+        self.assertEqual(legacy_rows[0]["image"], "https://img.example/1.jpg")
+
+        with tempfile.TemporaryDirectory() as directory:
+            output = os.path.join(directory, "latest.json")
+            with open(output, "w", encoding="utf-8") as file:
+                json.dump(
+                    {
+                        "schemaVersion": 1,
+                        "channels": [{
+                            "channelId": "kept",
+                            "status": "ok",
+                            "rankings": [{
+                                "id": "hot",
+                                "surface": "hotlist",
+                                "items": [{
+                                    "rank": 1, "title": "旧条", "url": "https://example.com/old",
+                                    "hot": None, "description": "无用摘要", "imageUrl": "https://img.example/old.jpg", "publishedAt": "2026-09-04 09:00:00",
+                                }],
+                            }],
+                        }],
+                    },
+                    file,
+                )
+            payload = merge_latest_snapshot([], output, channel_order=("kept",))
+            self.assertEqual(payload["channels"][0]["rankings"][0]["items"][0], {"rank": 1, "title": "旧条", "url": "https://example.com/old"})
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -407,6 +407,26 @@ class ReportBuilderTests(unittest.TestCase):
         titles = [topic["title"] for topic in report["topTopics"]]
         self.assertLess(titles.index("ZZZ仍在榜热点"), titles.index("AAA早已掉榜热点"))
 
+    def test_word_hits_are_capped_and_omit_redundant_channel_name(self):
+        topics = [
+            "苹果发布人工智能芯片", "谷歌升级人工智能搜索", "微软裁员调整人工智能战略",
+            "华为开源人工智能框架", "特斯拉演示人工智能驾驶", "字节跳动发布人工智能模型",
+            "阿里云推出人工智能算力", "腾讯游戏引入人工智能助手", "百度重塑人工智能生态",
+            "京东物流部署人工智能分拣", "小米汽车搭载人工智能座舱", "网易教育试点人工智能批改",
+            "美团外卖优化人工智能调度", "滴滴出行升级人工智能派单", "哔哩哔哩上线人工智能字幕",
+        ]
+        rows = {
+            "weibo": [
+                {"index": idx, "title": title, "url": f"https://example.com/{idx}"}
+                for idx, title in enumerate(topics, 1)
+            ]
+        }
+        report = build_report_from_rows("2026-09-04", rows)
+        ai_word = next(item for item in report["words"] if item["word"] == "人工智能")
+        self.assertEqual(len(ai_word["hits"]), 10)
+        self.assertNotIn("channelName", ai_word["hits"][0])
+        self.assertEqual(ai_word["hits"][0]["channelId"], "weibo")
+
 
 if __name__ == "__main__":
     unittest.main()

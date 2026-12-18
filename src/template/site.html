@@ -4,6 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>热榜观察站</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='%23ffffff' stroke='%2317191d' stroke-width='2.5'/%3E%3Cpath d='M8 20l7-7 4 4 5-6' fill='none' stroke='%23ce3c32' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preload" href="./data/latest.json" as="fetch" crossorigin>
   <style>
     :root {
       --bg: #f4f5f6;
@@ -385,6 +387,18 @@
 
     .channel-switcher { display: none; gap: 4px; margin-top: 18px; padding: 4px; overflow-x: auto; background: var(--surface-alt); border: 1px solid var(--line); border-radius: var(--radius); }
     .channel-switcher.active { display: flex; }
+    .filter-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-top: 16px; }
+    .category-pills { display: flex; flex-wrap: wrap; gap: 6px; }
+    .cat-pill { min-height: 30px; padding: 0 11px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--muted); cursor: pointer; font-size: 12px; font-weight: 640; transition: border-color .15s, color .15s, background .15s; }
+    .cat-pill:hover { border-color: var(--line-strong); color: var(--ink); }
+    .cat-pill.active { background: var(--contrast); border-color: var(--contrast); color: var(--on-contrast); }
+    .search-box { position: relative; display: flex; align-items: center; min-width: 240px; flex: 0 1 320px; }
+    .search-input { width: 100%; height: 34px; padding: 0 54px 0 12px; color: var(--ink); background: var(--surface); border: 1px solid var(--line-strong); border-radius: 4px; font-size: 13px; }
+    .search-input:focus { outline: 2px solid var(--blue-soft); border-color: var(--blue); }
+    .search-clear { position: absolute; right: 6px; height: 24px; padding: 0 7px; border: 0; border-radius: 3px; background: var(--surface-alt); color: var(--muted); cursor: pointer; font-size: 11px; font-weight: 650; }
+    .search-clear:hover { color: var(--ink); }
+    .search-summary { margin-top: 10px; color: var(--muted); font-size: 12px; }
+    .hot-item.is-read .item-title { color: var(--muted); font-weight: 450; }
     .channel-switch-btn { flex: 0 0 auto; min-height: 34px; padding: 0 13px; border: 0; border-radius: 3px; background: transparent; color: var(--muted); cursor: pointer; font-weight: 650; }
     .channel-switch-btn.active { color: var(--ink); background: var(--surface); box-shadow: 0 1px 3px rgba(20, 25, 32, .12); }
     .channel-grid { display: grid; gap: 16px; margin-top: 20px; align-items: stretch; }
@@ -564,6 +578,7 @@
   </style>
 </head>
 <body>
+    <script data-fouc>(function(){try{var s=JSON.parse(localStorage.getItem('awesome-hot-list.preferences.v1')||'null');var t=s&&s.theme?s.theme:'system';var d=t==='night'||(t==='system'&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches);document.body.dataset.theme=d?'night':'editorial';}catch(e){}})();</script>
   <header class="topbar">
     <div class="topbar-inner">
       <div class="brand">
@@ -586,6 +601,7 @@
             <path d="M8 19c-3 .92-3-1.5-4-2"/>
           </svg>
         </a>
+        <button class="plain-btn" id="refreshLatest" type="button" title="刷新最新热榜">刷新</button>
         <button class="plain-btn" id="openSettings">显示设置</button>
       </div>
     </div>
@@ -597,6 +613,14 @@
         <div><div class="eyebrow" id="latestEyebrow">LATEST SNAPSHOT</div><h1>最新热榜</h1></div>
         <div class="heading-note"><span id="latestNote">正在加载各渠道最新快照</span> <button class="plain-btn" id="retryLatest" type="button" hidden>重试</button></div>
       </div>
+      <div class="filter-bar">
+        <div class="category-pills" id="categoryFilter" role="tablist" aria-label="渠道分类筛选"></div>
+        <div class="search-box">
+          <input class="search-input" id="globalSearch" type="search" placeholder="搜索全站热榜... (按 / 聚焦)" aria-label="搜索全站热榜">
+          <button class="search-clear" id="clearSearch" type="button" hidden>清空</button>
+        </div>
+      </div>
+      <div class="search-summary" id="searchSummary" hidden></div>
       <div class="channel-switcher" id="channelSwitcher" aria-label="渠道切换"></div>
       <div class="channel-grid" id="channelGrid"></div>
     </section>
@@ -702,6 +726,7 @@
         <div class="setting-block">
           <div class="setting-title">页面主题</div>
           <div class="choice-grid" id="themeChoices">
+            <button class="choice-btn" data-theme-choice="system">跟随系统</button>
             <button class="choice-btn" data-theme-choice="editorial">编辑部浅色</button>
             <button class="choice-btn" data-theme-choice="night">夜间阅读</button>
           </div>
@@ -736,6 +761,8 @@
   </dialog>
   <script>
     const STORAGE_KEY = 'awesome-hot-list.preferences.v1';
+    const READ_STORAGE_KEY = 'awesome-hot-list.read.v1';
+    const MAX_READ_URLS = 500;
     const PREFS_SCHEMA_VERSION = 3;
     const MOBILE_TOP_COUNT = 10;
     const INITIAL_DOM_BUDGET = 1500;
@@ -745,10 +772,20 @@
       authority: './data/authority.json'
     });
     const MOBILE_VIEWPORT = window.matchMedia('(max-width: 680px)');
+    const SYSTEM_DARK_MEDIA = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : { matches: false, addEventListener() {} };
     const DISPLAY_THEMES = Object.freeze({
+      system: '跟随系统',
       editorial: '编辑部浅色',
       night: '夜间阅读'
     });
+    const CATEGORY_GROUPS = Object.freeze([
+      { id: 'all', label: '全部' },
+      { id: 'news', label: '资讯媒体', categories: ['news', 'media', 'aggregator', 'authority', 'search'] },
+      { id: 'tech', label: '科技开发', categories: ['developer', 'ai'] },
+      { id: 'finance', label: '财经', categories: ['finance'] },
+      { id: 'community', label: '社区', categories: ['community', 'workplace', 'sports'] },
+      { id: 'social', label: '社交视频', categories: ['social', 'video', 'entertainment'] }
+    ]);
     const HOTLIST_LAYOUTS = Object.freeze({
       cards: '卡片网格',
       list: '紧凑列表',
@@ -789,11 +826,13 @@
     let channelObserver = null;
     let lazyRenderGeneration = 0;
     let enforceInitialDomBudget = true;
+    let activeCategoryGroup = 'all';
+    let searchQuery = '';
 
     const defaultPrefs = {
       preferencesVersion: PREFS_SCHEMA_VERSION,
       topCount: 20,
-      theme: 'editorial',
+      theme: 'system',
       layout: 'cards',
       activeChannel: 'bilibili',
       activeRankings: {},
@@ -1011,13 +1050,76 @@
       return `${parts.join('-')} ${time}`;
     }
 
+    function resolveTheme(theme, prefersDark = (typeof SYSTEM_DARK_MEDIA !== 'undefined' && SYSTEM_DARK_MEDIA.matches)) {
+      if (theme === 'system') return prefersDark ? 'night' : 'editorial';
+      return Object.hasOwn(DISPLAY_THEMES, theme) ? theme : 'editorial';
+    }
+
+    function formatRelativeTime(value, nowMs = Date.now(), fallback = '--') {
+      const text = String(value || '').trim();
+      if (!text) return fallback || '--';
+      const parsedMs = /^\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}$/.test(text)
+        ? Date.parse(`${text.replace(' ', 'T')}+08:00`)
+        : Date.parse(text);
+      if (!Number.isFinite(parsedMs)) return fallback || shortDateTime(text);
+      const diffMinutes = Math.floor((nowMs - parsedMs) / 60000);
+      if (diffMinutes < 1) return '刚刚';
+      if (diffMinutes < 60) return `${diffMinutes} 分钟前`;
+      const diffHours = Math.floor(diffMinutes / 60);
+      if (diffHours < 24) return `${diffHours} 小时前`;
+      const diffDays = Math.floor(diffHours / 24);
+      if (diffDays <= 7) return `${diffDays} 天前`;
+      return shortDateTime(text);
+    }
+
+    function categoryGroupFor(category) {
+      const group = CATEGORY_GROUPS.find(entry => Array.isArray(entry.categories) && entry.categories.includes(category));
+      return group ? group.id : 'all';
+    }
+
+    function loadReadUrls() {
+      try {
+        const list = JSON.parse(localStorage.getItem(READ_STORAGE_KEY) || '[]');
+        return Array.isArray(list) ? list.filter(item => typeof item === 'string' && item) : [];
+      } catch {
+        return [];
+      }
+    }
+
+    let readUrlList = loadReadUrls();
+    let readUrlSet = new Set(readUrlList);
+
+    function isReadUrl(url) {
+      return Boolean(url && readUrlSet.has(url));
+    }
+
+    function markReadUrl(url) {
+      if (!url || url === '#') return;
+      readUrlList = [url, ...readUrlList.filter(item => item !== url)].slice(0, MAX_READ_URLS);
+      readUrlSet = new Set(readUrlList);
+      try {
+        localStorage.setItem(READ_STORAGE_KEY, JSON.stringify(readUrlList));
+      } catch { /* ignore quota failures */ }
+    }
+
+    function activeSearchQuery() {
+      return String(typeof searchQuery === 'string' ? searchQuery : '').trim().toLowerCase();
+    }
+
+    function matchingChannelRows(allRows, query) {
+      if (!query) return allRows;
+      return allRows.filter(item => String(item.title || '').toLowerCase().includes(query));
+    }
+
     function channelCard(key) {
       const channel = CHANNELS[key];
       const rankings = CHANNEL_RANKINGS[key] || { '榜单': [] };
       const rankingNames = Object.keys(rankings);
       if (key === 'zhihu') rankingNames.sort((left, right) => Number(right === '知乎热榜') - Number(left === '知乎热榜'));
       const activeRanking = rankingNames.includes(prefs.activeRankings[key]) ? prefs.activeRankings[key] : rankingNames[0];
-      const allRows = rankings[activeRanking] || [];
+      const rawRows = rankings[activeRanking] || [];
+      const query = typeof activeSearchQuery === 'function' ? activeSearchQuery() : '';
+      const allRows = query && typeof matchingChannelRows === 'function' ? matchingChannelRows(rawRows, query) : rawRows;
       const isLive = CHANNEL_RANKING_SURFACES[key]?.[activeRanking] === 'live';
       const effectiveTopCount = isMobileViewport() ? MOBILE_TOP_COUNT : prefs.topCount;
       const rows = allRows.slice(0, isLive ? 100 : effectiveTopCount);
@@ -1027,11 +1129,14 @@
       const tabs = rankingNames.length > 1 ? `<div class="ranking-tabs" role="tablist" aria-label="${escapeHtml(channel.name)}榜单">
         ${rankingNames.map(name => `<button class="ranking-tab ${name === activeRanking ? 'active' : ''}" data-ranking-channel="${key}" data-ranking-name="${escapeHtml(name)}" role="tab" aria-selected="${name === activeRanking}">${escapeHtml(name)}</button>`).join('')}
       </div>` : '';
+      const readChecker = typeof isReadUrl === 'function' ? isReadUrl : () => false;
       const body = rows.length ? `<ol class="hotlist">${rows.map((item, index) => {
         const marker = isLive ? publishedLabel(item.publishedAt).slice(11, 16) || '--:--' : Number(item.rank) || index + 1;
-        return `<li class="hot-item ${isLive ? 'live-item' : ''}"><span class="${isLive ? 'live-time' : 'item-rank'}">${escapeHtml(marker)}</span><a class="item-link" href="${safeUrl(item.url)}" target="_blank" rel="noopener" title="${escapeHtml(item.title)}"><span class="item-title">${escapeHtml(item.title)}</span></a>${!isLive ? `<span class="item-hot">${escapeHtml(fmtHot(item.hot))}</span>` : ''}</li>`;
+        const itemUrl = safeUrl(item.url);
+        const readClass = readChecker(itemUrl) ? ' is-read' : '';
+        return `<li class="hot-item${isLive ? ' live-item' : ''}${readClass}"><span class="${isLive ? 'live-time' : 'item-rank'}">${escapeHtml(marker)}</span><a class="item-link" href="${itemUrl}" target="_blank" rel="noopener" title="${escapeHtml(item.title)}"><span class="item-title">${escapeHtml(item.title)}</span></a>${!isLive ? `<span class="item-hot">${escapeHtml(fmtHot(item.hot))}</span>` : ''}</li>`;
       }).join('')}</ol>`
-        : `<div class="empty-channel"><div><strong>暂无可展示数据</strong>${escapeHtml(channel.statusMessage || '等待下一次渠道采集')}</div></div>`;
+        : `<div class="empty-channel"><div><strong>${query ? '无匹配条目' : '暂无可展示数据'}</strong>${escapeHtml(query ? '当前榜单中没有包含该关键词的热点' : (channel.statusMessage || '等待下一次渠道采集'))}</div></div>`;
       const providerNote = provider?.name
         ? ` · <span class="provider-note" title="实际数据源：${escapeHtml(provider.name)}">来源 ${escapeHtml(provider.name)}</span>`
         : '';
@@ -1039,8 +1144,13 @@
       const statusTitle = channel.checkedAt && status === 'stale'
         ? `${channel.statusMessage}；最近检查 ${shortDateTime(channel.checkedAt)}`
         : channel.statusMessage;
+      const updatedLabel = typeof formatRelativeTime === 'function'
+        ? formatRelativeTime(channel.fetchedAt || '', Date.now(), channel.updated || '--')
+        : (channel.updated || '--');
+      const updatedTitle = channel.fetchedAt ? `更新于 ${channel.fetchedAt}` : (channel.updated || '');
+      const countText = query ? `匹配 ${rows.length} / ${rawRows.length}` : `共 ${allRows.length} 条`;
       return `<article class="channel-card" data-channel="${key}">
-        <header class="channel-head"><div class="channel-id"><span class="channel-icon" style="background:${channel.color}">${channel.short}</span><div><div class="channel-name">${escapeHtml(channel.name)}</div><div class="channel-sub">${rankingNames.length > 1 ? `${rankingNames.length} 个榜单` : escapeHtml(activeRanking)} · <span class="channel-status status-${status}" title="${escapeHtml(statusTitle)}">${channelStatusLabel(status)}</span> · 更新 ${channel.updated}${providerNote}</div></div></div><div class="channel-count"><strong>${rows.length}</strong>共 ${allRows.length} 条</div></header>${tabs}<div class="channel-body">${body}</div><footer class="channel-foot">${detailLink}</footer>
+        <header class="channel-head"><div class="channel-id"><span class="channel-icon" style="background:${channel.color}">${channel.short}</span><div><div class="channel-name">${escapeHtml(channel.name)}</div><div class="channel-sub">${rankingNames.length > 1 ? `${rankingNames.length} 个榜单` : escapeHtml(activeRanking)} · <span class="channel-status status-${status}" title="${escapeHtml(statusTitle)}">${channelStatusLabel(status)}</span> · <span title="${escapeHtml(updatedTitle)}">更新 ${escapeHtml(updatedLabel)}</span>${providerNote}</div></div></div><div class="channel-count"><strong>${rows.length}</strong>${countText}</div></header>${tabs}<div class="channel-body">${body}</div><footer class="channel-foot">${detailLink}</footer>
       </article>`;
     }
 
@@ -1154,8 +1264,51 @@
       return true;
     }
 
+    function renderCategoryFilter() {
+      const container = document.getElementById('categoryFilter');
+      if (!container) return;
+      container.innerHTML = CATEGORY_GROUPS.map(group => {
+        const selected = group.id === activeCategoryGroup;
+        return `<button class="cat-pill ${selected ? 'active' : ''}" type="button" data-category-group="${group.id}" role="tab" aria-selected="${selected}">${escapeHtml(group.label)}</button>`;
+      }).join('');
+    }
+
+    function filterVisibleKeys(visibleKeys) {
+      const categoryKeys = activeCategoryGroup === 'all'
+        ? visibleKeys
+        : visibleKeys.filter(key => categoryGroupFor(CHANNELS[key]?.category) === activeCategoryGroup);
+      const query = activeSearchQuery();
+      if (!query) return { keys: categoryKeys, matchItems: 0 };
+      let matchItems = 0;
+      const matchedKeys = [];
+      for (const key of categoryKeys) {
+        const rankings = CHANNEL_RANKINGS[key] || {};
+        const rankingNames = Object.keys(rankings);
+        if (key === 'zhihu') rankingNames.sort((left, right) => Number(right === '知乎热榜') - Number(left === '知乎热榜'));
+        const activeRanking = rankingNames.includes(prefs.activeRankings[key]) ? prefs.activeRankings[key] : rankingNames[0];
+        const count = matchingChannelRows(rankings[activeRanking] || [], query).length;
+        if (count > 0) {
+          matchedKeys.push(key);
+          matchItems += count;
+        }
+      }
+      return { keys: matchedKeys, matchItems };
+    }
+
     function renderChannels() {
-      const visibleKeys = prefs.order.filter(key => prefs.visible[key] && channelHasEnabledSurface(key));
+      renderCategoryFilter();
+      const baseVisibleKeys = prefs.order.filter(key => prefs.visible[key] && channelHasEnabledSurface(key));
+      const { keys: visibleKeys, matchItems } = filterVisibleKeys(baseVisibleKeys);
+      const query = activeSearchQuery();
+      const searchSummary = document.getElementById('searchSummary');
+      if (searchSummary) {
+        searchSummary.hidden = !query;
+        if (query) {
+          searchSummary.textContent = visibleKeys.length
+            ? `关键词「${searchQuery.trim()}」匹配 ${matchItems} 条热搜，涉及 ${visibleKeys.length} 个渠道`
+            : `未找到包含「${searchQuery.trim()}」的热搜条目`;
+        }
+      }
       const switcher = document.getElementById('channelSwitcher');
       const grid = document.getElementById('channelGrid');
       grid.className = `channel-grid layout-${prefs.layout}`;
@@ -1173,17 +1326,19 @@
         switcher.innerHTML = '';
       }
       if (keys.length) {
-        const eager = prefs.layout === 'channel-tabs' ? new Set(keys) : eagerChannelKeys(keys);
+        const eager = (prefs.layout === 'channel-tabs' || Boolean(query)) ? new Set(keys) : eagerChannelKeys(keys);
         grid.innerHTML = keys.map(key => eager.has(key) ? channelCard(key) : channelPlaceholder(key)).join('');
         observeLazyChannels(grid);
       } else {
-        grid.innerHTML = '<div class="empty-channel"><div><strong>未选择展示渠道</strong>请在显示设置中至少启用一个渠道</div></div>';
+        grid.innerHTML = query
+          ? '<div class="empty-channel"><div><strong>未匹配到相关热搜</strong>试试更换关键词或切换全部分类</div></div>'
+          : '<div class="empty-channel"><div><strong>未选择展示渠道</strong>请在显示设置中至少启用一个渠道或切换全部分类</div></div>';
       }
       document.getElementById('drawerTopCount').value = String(prefs.topCount);
     }
 
     function renderPreferenceChoices() {
-      document.body.dataset.theme = prefs.theme;
+      document.body.dataset.theme = resolveTheme(prefs.theme);
       document.querySelectorAll('[data-theme-choice]').forEach(button => {
         const selected = button.dataset.themeChoice === prefs.theme;
         button.classList.toggle('active', selected);
@@ -1254,11 +1409,28 @@
       });
     }
 
-    function switchView(name) {
+    function syncUrlHash(viewName, historyDate = '') {
+      if (!window.history?.replaceState) return;
+      const hash = viewName === 'history' && historyDate
+        ? `#history/${historyDate}`
+        : viewName === 'latest'
+          ? '#latest'
+          : `#${viewName}`;
+      if (window.location.hash !== hash) {
+        window.history.replaceState(null, '', hash);
+      }
+    }
+
+    function switchView(name, { updateHash = true } = {}) {
+      name = ['latest', 'today', 'history'].includes(name) ? name : 'latest';
       document.querySelectorAll('.view').forEach(view => view.classList.toggle('active', view.id === `view-${name}`));
       document.querySelectorAll('.nav-btn').forEach(button => button.classList.toggle('active', button.dataset.viewTarget === name));
       if (name === 'today') loadTodayReport();
       if (name === 'history') loadHistoryReport();
+      if (updateHash) {
+        const selectedDate = document.getElementById('historyDateSelect')?.selectedOptions?.[0]?.dataset?.reportDate || '';
+        syncUrlHash(name, selectedDate);
+      }
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
     function openSettings() { document.getElementById('settingsLayer').classList.add('open'); document.getElementById('settingsLayer').setAttribute('aria-hidden', 'false'); }
@@ -1440,6 +1612,7 @@
         CHANNEL_RANKING_PROVIDERS[key] = {};
         CHANNEL_RANKING_SURFACES[key] = {};
         CHANNELS[key].status = 'unavailable';
+        CHANNELS[key].fetchedAt = '';
         CHANNELS[key].checkedAt = '';
         CHANNELS[key].statusMessage = '该渠道尚无统一快照';
       });
@@ -1490,6 +1663,7 @@
         }
         CHANNELS[key].name = snapshot.channelName || CHANNELS[key].name;
         CHANNELS[key].sourceUrl = snapshot.sourceUrl || CHANNELS[key].sourceUrl;
+        CHANNELS[key].fetchedAt = snapshot.fetchedAt || '';
         CHANNELS[key].updated = shortDateTime(snapshot.fetchedAt);
         CHANNELS[key].status = snapshot.status || 'unavailable';
         CHANNELS[key].checkedAt = snapshot.checkedAt || '';
@@ -1587,7 +1761,9 @@
       if (fallbackOption) select.value = fallbackOption.value;
     }
 
-    async function loadSelectedHistory(path) {
+    let pendingHistoryDate = '';
+
+    async function loadSelectedHistory(path, { updateHash = true } = {}) {
       if (!path) return false;
       const select = document.getElementById('historyDateSelect');
       select.disabled = true;
@@ -1596,6 +1772,7 @@
         const report = await fetchJson(path);
         if (select.value === path) {
           renderReport('history', report);
+          if (updateHash && report?.date) syncUrlHash('history', report.date);
           return true;
         }
         return false;
@@ -1682,8 +1859,19 @@
         document.getElementById('historyNote').textContent = '历史报告暂不可用，请重新进入该视图重试。';
       }
       populateHistoryDates(dates, fallback);
-      if (!fallback && document.getElementById('historyDateSelect').value) {
-        historyLoaded = await loadSelectedHistory(document.getElementById('historyDateSelect').value);
+      const select = document.getElementById('historyDateSelect');
+      if (pendingHistoryDate) {
+        const requested = [...select.options].find(option => option.dataset.reportDate === pendingHistoryDate);
+        pendingHistoryDate = '';
+        if (requested && requested.value !== select.value) {
+          select.value = requested.value;
+          historyLoaded = await loadSelectedHistory(requested.value, { updateHash: false });
+          historyLoading = false;
+          return;
+        }
+      }
+      if (!fallback && select.value) {
+        historyLoaded = await loadSelectedHistory(select.value);
       }
       historyLoading = false;
     }
@@ -1713,11 +1901,54 @@
     }));
     document.getElementById('drawerTopCount').addEventListener('change', event => { prefs.topCount = Math.min(50, Number(event.target.value) || 20); savePrefs(); renderChannels(); });
     MOBILE_VIEWPORT.addEventListener('change', renderChannels);
-    document.getElementById('resetSettings').addEventListener('click', () => { prefs = structuredClone(defaultPrefs); savePrefs(); renderSettings(); renderChannels(); showToast('已恢复默认显示设置'); });
-    document.getElementById('closeTopicDialog').addEventListener('click', () => document.getElementById('topicDialog').close());
+    SYSTEM_DARK_MEDIA.addEventListener('change', () => { if (prefs.theme === 'system') renderPreferenceChoices(); });
+    document.getElementById('resetSettings').addEventListener('click', () => {
+      prefs = structuredClone(defaultPrefs);
+      savePrefs();
+      readUrlList = [];
+      readUrlSet = new Set();
+      localStorage.removeItem(READ_STORAGE_KEY);
+      renderSettings();
+      renderChannels();
+      showToast('已恢复默认显示设置');
+    });
+    const topicDialog = document.getElementById('topicDialog');
+    document.getElementById('closeTopicDialog').addEventListener('click', () => topicDialog.close());
+    topicDialog.addEventListener('click', event => { if (event.target === topicDialog) topicDialog.close(); });
     document.getElementById('historyDateSelect').addEventListener('change', event => loadSelectedHistory(event.target.value));
     document.getElementById('retryLatest').addEventListener('click', () => loadLatest(true));
+    document.getElementById('refreshLatest').addEventListener('click', async () => {
+      await loadLatest(true);
+      showToast('已刷新最新热榜');
+    });
+    document.getElementById('categoryFilter').addEventListener('click', event => {
+      const button = event.target.closest('[data-category-group]');
+      if (!button) return;
+      activeCategoryGroup = button.dataset.categoryGroup;
+      renderChannels();
+    });
+    const globalSearch = document.getElementById('globalSearch');
+    const clearSearch = document.getElementById('clearSearch');
+    globalSearch.addEventListener('input', () => {
+      searchQuery = globalSearch.value;
+      clearSearch.hidden = !searchQuery.trim();
+      renderChannels();
+    });
+    clearSearch.addEventListener('click', () => {
+      searchQuery = '';
+      globalSearch.value = '';
+      clearSearch.hidden = true;
+      renderChannels();
+      globalSearch.focus();
+    });
     document.getElementById('channelGrid').addEventListener('click', event => {
+      const link = event.target.closest('.item-link');
+      if (link) {
+        const href = link.getAttribute('href');
+        markReadUrl(href);
+        link.closest('.hot-item')?.classList.add('is-read');
+        return;
+      }
       const button = event.target.closest('[data-ranking-channel]');
       if (!button) return;
       prefs.activeRankings[button.dataset.rankingChannel] = button.dataset.rankingName;
@@ -1731,7 +1962,50 @@
       savePrefs();
       renderChannels();
     });
-    document.addEventListener('keydown', event => { if (event.key === 'Escape') closeSettings(); });
+    document.addEventListener('keydown', event => {
+      if (event.key === '/' && !event.ctrlKey && !event.metaKey && !event.altKey) {
+        const tag = document.activeElement?.tagName;
+        if (!['INPUT', 'TEXTAREA', 'SELECT'].includes(tag)) {
+          event.preventDefault();
+          if (!document.getElementById('view-latest').classList.contains('active')) switchView('latest');
+          globalSearch.focus();
+          globalSearch.select();
+        }
+      } else if (event.key === 'Escape') {
+        if (document.activeElement === globalSearch && globalSearch.value) {
+          searchQuery = '';
+          globalSearch.value = '';
+          clearSearch.hidden = true;
+          renderChannels();
+          globalSearch.blur();
+        }
+        closeSettings();
+        if (topicDialog.open) topicDialog.close();
+      }
+    });
+
+    function applyHashRoute() {
+      const raw = String(window.location.hash || '').replace(/^#/, '');
+      if (!raw) return;
+      if (raw.startsWith('history/')) {
+        pendingHistoryDate = raw.slice('history/'.length);
+        switchView('history', { updateHash: false });
+        if (historyLoaded) {
+          const select = document.getElementById('historyDateSelect');
+          const requested = [...select.options].find(option => option.dataset.reportDate === pendingHistoryDate);
+          if (requested) {
+            select.value = requested.value;
+            loadSelectedHistory(requested.value, { updateHash: false });
+            pendingHistoryDate = '';
+          }
+        }
+        return;
+      }
+      if (['latest', 'today', 'history'].includes(raw)) {
+        switchView(raw, { updateHash: false });
+      }
+    }
+    window.addEventListener('hashchange', applyHashRoute);
 
     renderTopList('todayTop', topTopics);
     renderTopList('historyTop', historyTopics);
@@ -1744,6 +2018,7 @@
     renderSettings();
     document.getElementById('channelGrid').innerHTML = '<div class="empty-report">正在读取最新快照</div>';
     loadSiteData();
+    applyHashRoute();
   </script>
 </body>
 </html>

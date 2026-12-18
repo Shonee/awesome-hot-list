@@ -252,10 +252,12 @@ def _sampling_coverage(date: str, records: List[tuple], enabled_channels: List[o
     return round(actual_total / max(1, expected_total) * 100)
 
 
+WORD_HITS_LIMIT = 10
+
+
 def _hit(channel_id: str, row: dict) -> dict:
     return {
         "channelId": channel_id,
-        "channelName": get_channel(channel_id).name,
         "ranking": row.get("type") or "热榜",
         "rank": _rank(row.get("index")) or None,
         "title": row.get("title") or "",
@@ -263,7 +265,7 @@ def _hit(channel_id: str, row: dict) -> dict:
     }
 
 
-def _unique_hits(rows: Iterable[tuple]) -> List[dict]:
+def _unique_hits(rows: Iterable[tuple], limit: int = 30) -> List[dict]:
     hits = []
     seen = defaultdict(list)
     for channel_id, row in rows:
@@ -273,7 +275,7 @@ def _unique_hits(rows: Iterable[tuple]) -> List[dict]:
             continue
         seen[channel_id].append(title)
         hits.append(hit)
-        if len(hits) == 30:
+        if len(hits) >= limit:
             break
     return hits
 
@@ -523,7 +525,7 @@ def build_report_from_rows(date: str, rows_by_channel: Mapping[str, List[dict]])
                 "word": word,
                 "weight": count,
                 "tone": tones[index % len(tones)],
-                "hits": _unique_hits(matches),
+                "hits": _unique_hits(matches, limit=WORD_HITS_LIMIT),
             }
         )
 

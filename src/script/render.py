@@ -18,6 +18,7 @@ PROJECT_ROOT = os.path.abspath(
 if PROJECT_ROOT not in sys.path:
     sys.path.insert(0, PROJECT_ROOT)
 
+from src.hotlist.catalog import CATEGORY_LABELS, CHANNEL_CATEGORIES
 from src.hotlist.models import ChannelSnapshot, Ranking, items_from_legacy
 from src.hotlist.registry import CHANNEL_ORDER, get_channel, iter_channels
 from src.hotlist.report import add_day_comparison as _add_day_comparison
@@ -32,12 +33,16 @@ logging.basicConfig(format="%(asctime)s %(levelname)s - %(message)s", level=logg
 
 
 def _channel_config() -> list[dict]:
-    return [
-        {
+    configs = []
+    for channel in iter_channels():
+        category = CHANNEL_CATEGORIES[channel.channel_id]
+        configs.append({
             "channelId": channel.channel_id,
             "name": channel.name,
             "short": channel.short_name,
             "color": channel.color,
+            "category": category,
+            "categoryLabel": CATEGORY_LABELS[category],
             "sourceUrl": channel.homepage,
             "enabledByDefault": channel.enabled_by_default,
             "visibleByDefault": getattr(channel, "visible_by_default", True),
@@ -45,9 +50,8 @@ def _channel_config() -> list[dict]:
             "staleAfterHours": getattr(channel, "stale_after_hours", None),
             "surfaces": list(channel.surfaces),
             "disabledSurfaces": list(channel.disabled_surfaces),
-        }
-        for channel in iter_channels()
-    ]
+        })
+    return configs
 
 
 @contextmanager

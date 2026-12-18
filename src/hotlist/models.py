@@ -31,16 +31,17 @@ class HotItem:
         if not self.title:
             raise ValueError("hot item title must not be empty")
 
-    def to_dict(self) -> dict:
-        return {
+    def to_dict(self, include_published_at: bool = False) -> dict:
+        payload = {
             "rank": self.rank,
             "title": self.title,
             "url": self.url,
-            "hot": self.hot,
-            "description": self.description,
-            "imageUrl": self.image_url,
-            "publishedAt": self.published_at,
         }
+        if self.hot is not None and self.hot != "":
+            payload["hot"] = self.hot
+        if include_published_at and self.published_at:
+            payload["publishedAt"] = self.published_at
+        return payload
 
 
 @dataclass
@@ -73,7 +74,10 @@ class Ranking:
             "providerName": self.provider_name,
             "providerUrl": self.provider_url,
             "surface": self.surface,
-            "items": [item.to_dict() for item in self.items],
+            "items": [
+                item.to_dict(include_published_at=(self.surface == "live"))
+                for item in self.items
+            ],
         }
 
 

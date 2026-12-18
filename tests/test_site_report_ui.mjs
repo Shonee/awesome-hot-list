@@ -17,6 +17,7 @@ loadFunctions('openTopic', 'bindTopicButtons');
 loadFunctions('safeUrl', 'rankMovementValue');
 loadFunctions('snapshotTimeMs', 'applyLatest');
 loadFunctions('applyLatest', 'populateHistoryDates');
+loadFunctions('resolveTheme', 'channelCard');
 loadFunctions('channelCard', 'htmlNodeCount');
 new vm.Script(source.replace('__HOTLIST_CHANNEL_CONFIG__', '[]'));
 
@@ -212,4 +213,34 @@ test('channel names from published JSON reach the DOM only through escapeHtml', 
   assert.ok(html.includes('${escapeHtml(channel.name)}'));
   assert.ok(html.includes('${escapeHtml(CHANNELS[key].name)}'));
   assert.ok(html.includes(': escapeHtml(activeRanking)}'));
+});
+
+test('relative time formatting, theme resolution, category grouping, and search matching work cleanly', () => {
+  context.DISPLAY_THEMES = { system: '跟随系统', editorial: '编辑部浅色', night: '夜间阅读' };
+  context.CATEGORY_GROUPS = [
+    { id: 'all', label: '全部' },
+    { id: 'tech', label: '科技开发', categories: ['developer', 'ai'] },
+    { id: 'finance', label: '财经', categories: ['finance'] },
+  ];
+  context.shortDateTime = value => String(value || '').slice(5, 16);
+
+  assert.equal(context.resolveTheme('system', true), 'night');
+  assert.equal(context.resolveTheme('system', false), 'editorial');
+  assert.equal(context.resolveTheme('night', false), 'night');
+
+  const base = Date.parse('2026-12-18T10:00:00+08:00');
+  assert.equal(context.formatRelativeTime('2026-12-18 09:59:40', base), '刚刚');
+  assert.equal(context.formatRelativeTime('2026-12-18 09:45:00', base), '15 分钟前');
+  assert.equal(context.formatRelativeTime('2026-12-18 07:00:00', base), '3 小时前');
+  assert.equal(context.formatRelativeTime('2026-12-16 09:00:00', base), '2 天前');
+
+  assert.equal(context.categoryGroupFor('ai'), 'tech');
+  assert.equal(context.categoryGroupFor('finance'), 'finance');
+
+  const matched = context.matchingChannelRows([
+    { title: 'DeepSeek V4 发布' },
+    { title: '普通新闻一条' },
+  ], 'deepseek');
+  assert.equal(matched.length, 1);
+  assert.equal(matched[0].title, 'DeepSeek V4 发布');
 });

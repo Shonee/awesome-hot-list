@@ -266,6 +266,40 @@ def due_channel_ids(
     return due
 
 
+def _compact_item_dict(item: dict, keep_published_at: bool) -> dict:
+    if not isinstance(item, dict):
+        return item
+    compacted = {
+        "rank": item.get("rank"),
+        "title": item.get("title", ""),
+        "url": item.get("url", ""),
+    }
+    hot = item.get("hot")
+    if hot is not None and hot != "":
+        compacted["hot"] = hot
+    published_at = item.get("publishedAt")
+    if keep_published_at and published_at:
+        compacted["publishedAt"] = published_at
+    return compacted
+
+
+def _compact_channel_dict(channel: dict) -> dict:
+    rankings = []
+    for ranking in channel.get("rankings", []):
+        if not isinstance(ranking, dict):
+            continue
+        updated_ranking = dict(ranking)
+        keep_published_at = str(ranking.get("surface") or "hotlist").strip().lower() == "live"
+        updated_ranking["items"] = [
+            _compact_item_dict(item, keep_published_at=keep_published_at)
+            for item in ranking.get("items", [])
+        ]
+        rankings.append(updated_ranking)
+    updated_channel = dict(channel)
+    updated_channel["rankings"] = rankings
+    return updated_channel
+
+
 def merge_latest_snapshot(
     snapshots: Iterable[ChannelSnapshot],
     output_path: str,
@@ -369,7 +403,7 @@ def merge_latest_snapshot(
     payload = {
         "schemaVersion": 1,
         "generatedAt": now_string(),
-        "channels": [merged[channel_id] for channel_id in ordered_ids],
+        "channels": [_compact_channel_dict(merged[channel_id]) for channel_id in ordered_ids],
     }
     write_json(payload, output_path, indent=None, atomic=True)
     return payload
