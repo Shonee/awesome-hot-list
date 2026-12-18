@@ -323,6 +323,18 @@ class WorkflowContractTests(unittest.TestCase):
         self.assertIn("src/script/render.py", content)
         self.assertNotIn("cleanup_master", content)
 
+    def test_pages_workflow_waits_for_artifact_metadata(self):
+        content = Path(".github/workflows/pages.yml").read_text(encoding="utf-8")
+        self.assertIn("actions: read", content)
+        self.assertIn("GH_TOKEN: ${{ github.token }}", content)
+        self.assertIn("/actions/runs/${GITHUB_RUN_ID}/artifacts?name=github-pages", content)
+
+        upload_idx = content.index("actions/upload-pages-artifact@v5")
+        wait_idx = content.index("Wait for Pages artifact metadata")
+        deploy_idx = content.index("actions/deploy-pages@v5")
+        self.assertLess(upload_idx, wait_idx)
+        self.assertLess(wait_idx, deploy_idx)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -14,6 +14,7 @@ on:
     branches: ["master"]
 
 permissions:
+  actions: read
   contents: read
   pages: write
   id-token: write
@@ -53,6 +54,27 @@ jobs:
         uses: actions/upload-pages-artifact@v5
         with:
           path: site
+
+      - name: Wait for Pages artifact metadata
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sleep 2
+          for attempt in $(seq 1 15); do
+            if response=$(gh api "/repos/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}/artifacts?name=github-pages" \
+              --jq '[.artifacts[] | select(.name == "github-pages" and .expired == false)] | length'); then
+              count="${response:-0}"
+            else
+              count=0
+            fi
+            if [[ "${count}" =~ ^[0-9]+$ ]] && [ "${count}" -ge 1 ]; then
+              echo "Pages artifact metadata is visible (attempt ${attempt}, count=${count})."
+              exit 0
+            fi
+            echo "Waiting for Pages artifact metadata (attempt ${attempt}/15)..."
+            sleep 2
+          done
+          echo "::warning::Pages artifact metadata was not observed via REST API within 30s; proceeding to deploy-pages."
 
       - name: Deploy
         id: deployment
