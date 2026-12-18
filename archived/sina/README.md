@@ -1,6 +1,6 @@
 # 新浪热榜
 
-> 更新时间：2026-12-19 04:36:02
+> 更新时间：2026-12-19 07:55:26
 
 ## 新闻热榜
 
@@ -27,23 +27,23 @@
 
 ## 财经热榜
 
-1. [马斯克称，SpaceX股票可能于周二进入特朗普账户](https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkenmkz1461743.shtml)
-2. [拒绝普京的邀请，泽连斯基不想停战？特朗普一句话封死乌克兰后路](https://finance.sina.com.cn/roll/2026-12-18/doc-inkenmma6312246.shtml)
-3. [星星人成羊年春晚吉祥物，小羊款盲盒身价翻倍，涨价至388元](https://finance.sina.com.cn/wm/2026-12-18/doc-inkeptes0662022.shtml)
-4. [24小时内，特朗普的一个重大失败](https://finance.sina.com.cn/roll/2026-12-18/doc-inkepaiq3188048.shtml)
-5. [宗馥莉的“哈兜兜”已投产，娃哈哈有员工月薪仅8块多](https://finance.sina.com.cn/jjxw/2026-12-18/doc-inkepnxm9554858.shtml)
-6. [四大证券报头版头条内容精华摘要_2026年12月18日_财经新闻](https://finance.sina.com.cn/stock/y/2026-12-18/doc-inkepaht1297251.shtml)
-7. [离婚条件没谈拢，广西一男子踹死出轨妻子后抛尸，法院：其妻子有过错但尚未达到严重过错程度，男子构成故意杀人罪，判处无期徒刑](https://finance.sina.com.cn/wm/2026-12-18/doc-inkepnwq6110622.shtml)
-8. [高校女生因系统卡单泼店员咖啡 校方：双方在校园警务站进行调解](https://finance.sina.com.cn/jjxw/2026-12-18/doc-inkepnxk3141034.shtml)
-9. [娃哈哈下沙基地已停产一个多月，有员工月薪到手仅8.61元，留下还是离开？](https://finance.sina.com.cn/roll/2026-12-18/doc-inkepxni1263016.shtml)
-10. [三天累计跌幅近25%！真视通连夜公告：市盈率已为负，行业均值是55倍](https://finance.sina.com.cn/jjxw/2026-12-18/doc-inkepahu6151663.shtml)
-11. [ST远智：采取多种方式降低汇率波动对海外业务的影响](https://finance.sina.com.cn/stock/relnews/dongmiqa/2026-12-18/doc-inkepnwq6058471.shtml)
-12. [连续六年年报造假，编造发行文件！红相股份及实控人杨成等被公诉](https://finance.sina.com.cn/stock/s/2026-12-18/doc-inkephrn3129813.shtml)
-13. [特朗普称探讨美国原油运中国提炼 外交部回应](https://finance.sina.com.cn/china/2026-12-18/doc-inkepxnk5965290.shtml)
-14. [封死跌停！10年前市值3000多亿元的A股地产一哥，股价跌破1元，退市警报拉响？](https://finance.sina.com.cn/stock/roll/2026-12-18/doc-inkepxni1291438.shtml)
-15. [因虚增利润逾10亿元，000839被5104名投资者索赔近9亿元，652起调解赔付2610万元](https://finance.sina.com.cn/jjxw/2026-12-18/doc-inkenmma6320825.shtml)
-16. [12月18日隔夜要闻：三大股指大涨 布油涨4% 特朗普对美联储感到失望 Meta公布AI路线图 欧央行考虑进一步加息](https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkenvyw6195075.shtml)
-17. [黄金正逼近2013年以来最差年度表现，明年还能重返巅峰吗？](https://finance.sina.com.cn/money/nmetal/gjshz/2026-12-18/doc-inkepaht1300607.shtml)
-18. [耐克第二季度营收110亿美元，持续推进业务调整](https://finance.sina.com.cn/roll/2026-12-18/doc-inkephqw0673359.shtml)
-19. [全球首款卷轴屏手机要来了，三星已提交商标申请](https://finance.sina.com.cn/wm/2026-12-18/doc-inkephrn3134610.shtml)
-20. [共和党罕见倒戈 美国国会推翻特朗普对爱泼斯坦文件公开法案的否决](https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkenrsy6273566.shtml)
+1. [黄金正逼近2013年以来最差年度表现，明年还能重返巅峰吗？](https://finance.sina.com.cn/money/nmetal/gjshz/2026-12-18/doc-inkepaht1300607.shtml)
+2. [耐克第二季度营收110亿美元，持续推进业务调整](https://finance.sina.com.cn/roll/2026-12-18/doc-inkephqw0673359.shtml)
+3. [全球首款卷轴屏手机要来了，三星已提交商标申请](https://finance.sina.com.cn/wm/2026-12-18/doc-inkephrn3134610.shtml)
+4. [共和党罕见倒戈 美国国会推翻特朗普对爱泼斯坦文件公开法案的否决](https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkenrsy6273566.shtml)
+5. [昨夜今晨，集体飙涨！美联储官员“放鹰”，特朗普：非常失望！霍尔木兹海峡，最新消息→](https://finance.sina.com.cn/money/future/fmnews/2026-12-18/doc-inkepaht1302121.shtml)
+6. [中信证券：从“托”底到“筑”底：积极稳市成效几何？](https://finance.sina.com.cn/stock/marketresearch/2026-12-18/doc-inkepahu6144246.shtml)
+7. [诸葛文达：水泥要给磷石膏项目“让路”](https://finance.sina.com.cn/roll/2026-12-18/doc-inkenmmu6785331.shtml)
+8. [共和党人倒戈，特朗普对“爱泼斯坦文件”法案的否决被推翻](https://finance.sina.com.cn/jjxw/2026-12-18/doc-inkepaht1299060.shtml)
+9. [12月18日美股成交前20：英伟达收涨11.75% 成交额518.09亿美元](https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkepaht1247095.shtml)
+10. [英伟达董事会首次回应：不得不请回黄仁勋](https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkequry5784142.shtml)
+11. [宁德时代 注销超12万份股票期权](https://finance.sina.com.cn/roll/2026-12-18/doc-inkenvyw6182047.shtml)
+12. [刘元春：AI泡沫及其消解的路径](https://finance.sina.com.cn/zl/china/2026-12-18/zl-inkephqs6092407.shtml)
+13. [12月18日外盘头条：两院推翻特朗普对爱泼斯坦法案的否决 英伟达拟与云服务商收入分成 美光Q1财报超预期](https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkenvyw6189526.shtml)
+14. [壹快评｜4个月近千条恶意差评“搞死”一家店，谁在吃“人血馒头”](https://finance.sina.com.cn/jjxw/2026-12-18/doc-inkepahu6154978.shtml)
+15. [美股收盘：三大指数均大幅收涨、费城半导体指数两日涨幅创2002年以来最大，英伟达大涨近12%市值增加3520亿美元](https://finance.sina.com.cn/jjxw/2026-12-18/doc-inkepahy0664744.shtml)
+16. [收评：创业板指跌超1% 海南自贸区板块集体爆发](https://finance.sina.com.cn/tob/2026-12-18/doc-inkepten6060199.shtml)
+17. [外交部：中方在美国输华芯片问题上的立场是一贯的](https://finance.sina.com.cn/china/2026-12-18/doc-inkepxnq0609214.shtml)
+18. [沪一网约车司机“横行”霸道，连变3条车道，直接撞车，甩锅“导航让我变”！交警接下来这波操作“封神”](https://finance.sina.com.cn/roll/2026-12-18/doc-inkephqw0638320.shtml)
+19. [全球首款卷轴屏手机，要来了](https://finance.sina.com.cn/wm/2026-12-18/doc-inkenmma6312857.shtml)
+20. [工信部等九部门印发《国家人形机器人产业标准体系建设指南（2026版）》](https://finance.sina.com.cn/wm/2026-12-18/doc-inkephqs6089941.shtml)
