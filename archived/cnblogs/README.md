@@ -1,29 +1,29 @@
 # 博客园热榜
 
-> 更新时间：2026-12-18 18:05:16
+> 更新时间：2026-12-19 00:15:44
 
 ## 最新帖子
 
-1. [Redis 实操与使用分析（七）：集群建设与运维——搭建、扩缩容、迁移与升级](https://www.cnblogs.com/luo12828-foxmail/p/23940647)
-2. [防火墙旁挂部署基于策略路由实现流量引流](https://www.cnblogs.com/Johny-zhao/p/24015103)
-3. [老旧办公电脑安装Linux系统（2）——实战体验](https://www.cnblogs.com/zwj365589/p/23977588)
-4. [K8S 自定义控制器启动报错too old resource version](https://www.cnblogs.com/yennie/p/24013482)
-5. [Tauri 多窗口内存优化：隐藏 2 分钟后，WebView2 renderer 从 143MB 挂起到 1.8MB](https://www.cnblogs.com/ucfar/p/24013822)
-6. [机械臂2D手眼标定](https://www.cnblogs.com/goldsunshine/p/24011192)
-7. [利用 SQLite 内存模式开发一个自己的 Redis 服务器 ：MyRedisSrv](https://www.cnblogs.com/softlee/p/24010971)
-8. [提交暴涨 240%，发布只多 30%：谁在生产没人交付的代码？](https://www.cnblogs.com/codigger/p/24010621)
-9. [MQTT 协议原理 | 抓包实战：Wireshark 逐字节解析](https://www.cnblogs.com/hugogoos/p/23906832)
-10. [prometheus实战之五：飞书通知告警](https://www.cnblogs.com/bolingcavalry/p/24009713)
-11. [Vibe coding with Power BI 2](https://www.cnblogs.com/aspnetx/p/24009833)
-12. [太强了！狂揽18万Star，Orca这个开源工具同时让多AI Agent组队帮你干活！](https://www.cnblogs.com/jinjiangongzuoshi/p/24009699)
-13. [百度地图轨迹回放：JSAPI 4.0 内置 TrackLine（替代路书 LuShu）](https://www.cnblogs.com/map-3d-vis/p/24009541)
-14. [Remoting 死了，WCF 封印了：二十年后我把第三个「像本地调用一样」做完了](https://www.cnblogs.com/netcasewqs/p/24006591)
-15. [一条指令的一生：PC、流水线、BL、BX，和住在 RAM 里的那些函数](https://www.cnblogs.com/zw-awa/p/24006425)
-16. [周期性的代码治理：敏捷开发中 LLM 辅助优化与局部重构的工程学研究](https://www.cnblogs.com/learnhow/p/24006279)
-17. [AI 智能体开发从零到企业实战（第 03 篇）：大语言模型 LLM 的基本工作原理——从训练数据到模型生成回答](https://www.cnblogs.com/sun-10387834/p/23979818)
-18. [【轻量化复刻大模型 / π0.5】（11）Motus 中 Mixture‑of‑Transformers (MoT) 解析](https://www.cnblogs.com/rossiXYZ/p/23831432)
-19. [AI时代，在线客服系统的用户体验演进与工程实践](https://www.cnblogs.com/sheng_chao/p/24006148)
-20. [KTT](https://www.cnblogs.com/my-blog-Natsume/p/24006062)
+1. [20261218-PlatON LAT 代币增发事件：链级别的记账漏洞](https://www.cnblogs.com/ACaiGarden/p/24017374)
+2. [题解：P18199 [ICPC 2026 Yokohama R] Rainbow Items](https://www.cnblogs.com/Superlollipop/p/24017164)
+3. [mysql按照条件查询-聚合函数和分组查询](https://www.cnblogs.com/ishoulgodo/p/24017025)
+4. [Redis进阶学习（四）—— 哨兵Sentinel](https://www.cnblogs.com/mengyingblog/p/24016947)
+5. [Redis 实操与使用分析（七）：集群建设与运维——搭建、扩缩容、迁移与升级](https://www.cnblogs.com/luo12828-foxmail/p/23940647)
+6. [防火墙旁挂部署基于策略路由实现流量引流](https://www.cnblogs.com/Johny-zhao/p/24015103)
+7. [老旧办公电脑安装Linux系统（2）——实战体验](https://www.cnblogs.com/zwj365589/p/23977588)
+8. [K8S 自定义控制器启动报错too old resource version](https://www.cnblogs.com/yennie/p/24013482)
+9. [Tauri 多窗口内存优化：隐藏 2 分钟后，WebView2 renderer 从 143MB 挂起到 1.8MB](https://www.cnblogs.com/ucfar/p/24013822)
+10. [机械臂2D手眼标定](https://www.cnblogs.com/goldsunshine/p/24011192)
+11. [利用 SQLite 内存模式开发一个自己的 Redis 服务器 ：MyRedisSrv](https://www.cnblogs.com/softlee/p/24010971)
+12. [提交暴涨 240%，发布只多 30%：谁在生产没人交付的代码？](https://www.cnblogs.com/codigger/p/24010621)
+13. [MQTT 协议原理 | 抓包实战：Wireshark 逐字节解析](https://www.cnblogs.com/hugogoos/p/23906832)
+14. [prometheus实战之五：飞书通知告警](https://www.cnblogs.com/bolingcavalry/p/24009713)
+15. [Vibe coding with Power BI 2](https://www.cnblogs.com/aspnetx/p/24009833)
+16. [太强了！狂揽18万Star，Orca这个开源工具同时让多AI Agent组队帮你干活！](https://www.cnblogs.com/jinjiangongzuoshi/p/24009699)
+17. [百度地图轨迹回放：JSAPI 4.0 内置 TrackLine（替代路书 LuShu）](https://www.cnblogs.com/map-3d-vis/p/24009541)
+18. [Remoting 死了，WCF 封印了：二十年后我把第三个「像本地调用一样」做完了](https://www.cnblogs.com/netcasewqs/p/24006591)
+19. [一条指令的一生：PC、流水线、BL、BX，和住在 RAM 里的那些函数](https://www.cnblogs.com/zw-awa/p/24006425)
+20. [周期性的代码治理：敏捷开发中 LLM 辅助优化与局部重构的工程学研究](https://www.cnblogs.com/learnhow/p/24006279)
 
 ## 精华帖子
 
@@ -50,9 +50,9 @@
 
 ## 48 小时阅读排行
 
-1. [推荐一款桌面应用自动化开源项目：做自动化不需要再依赖截图和像素匹配了！](https://www.cnblogs.com/jinjiangongzuoshi/p/23997880)
-2. [Remoting 死了，WCF 封印了：二十年后我把第三个「像本地调用一样」做完了](https://www.cnblogs.com/netcasewqs/p/24006591)
+1. [Remoting 死了，WCF 封印了：二十年后我把第三个「像本地调用一样」做完了](https://www.cnblogs.com/netcasewqs/p/24006591)
+2. [推荐一款桌面应用自动化开源项目：做自动化不需要再依赖截图和像素匹配了！](https://www.cnblogs.com/jinjiangongzuoshi/p/23997880)
 3. [12GB 显存 + 30GB 内存跑 35B MoE：Strata 本地大模型落地实战](https://www.cnblogs.com/ChesterXue/p/24003271)
 4. [我用 AI 写了个电子书阅读器](https://www.cnblogs.com/codigger/p/23998663)
-5. [C# .NET 周刊 ｜2026 年 9 月 4 期](https://www.cnblogs.com/InCerry/p/-/dotnet_week_26_9_4)
-6. [把 .net 10 WebAPI 打造成 Mcp Server 的两种方式对比](https://www.cnblogs.com/hnzhengfy/p/23981230/WebAPI_MCPServer)
+5. [把 .net 10 WebAPI 打造成 Mcp Server 的两种方式对比](https://www.cnblogs.com/hnzhengfy/p/23981230/WebAPI_MCPServer)
+6. [利用 SQLite 内存模式开发一个自己的 Redis 服务器 ：MyRedisSrv](https://www.cnblogs.com/softlee/p/24010971)

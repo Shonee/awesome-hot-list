@@ -1,15 +1,15 @@
 # 雪球热榜
 
-> 更新时间：2026-12-18 18:05:27
+> 更新时间：2026-12-19 00:15:55
 
 ## 热门话题
 
-1. [零售概念活跃，新华百货2连板](https://xueqiu.com/hot_event/542310)
-2. [碳化硅概念走高，露笑科技涨停](https://xueqiu.com/hot_event/542311)
-3. [旅游酒店股走强，西安饮食再涨停](https://xueqiu.com/hot_event/542308)
-4. [端侧AI持续活跃，国光电器6天4板](https://xueqiu.com/hot_event/542309)
-5. [美国三大股指全线收涨，纳指涨超4%](https://xueqiu.com/hot_event/542283)
-6. [3600点“三剑客”，你更看好谁？](https://xueqiu.com/hot_event/542378)
+1. [3600点“三剑客”，你更看好谁？](https://xueqiu.com/hot_event/542378)
+2. [零售概念活跃，新华百货2连板](https://xueqiu.com/hot_event/542310)
+3. [碳化硅概念走高，露笑科技涨停](https://xueqiu.com/hot_event/542311)
+4. [旅游酒店股走强，西安饮食再涨停](https://xueqiu.com/hot_event/542308)
+5. [端侧AI持续活跃，国光电器6天4板](https://xueqiu.com/hot_event/542309)
+6. [美国三大股指全线收涨，纳指涨超4%](https://xueqiu.com/hot_event/542283)
 7. [电网设备板块拉升，新亚电缆涨停](https://xueqiu.com/hot_event/542064)
 8. [液冷服务器概念走高，淳中科技涨停](https://xueqiu.com/hot_event/542046)
 9. [PCB概念拉升，生益电子大涨](https://xueqiu.com/hot_event/542045)
