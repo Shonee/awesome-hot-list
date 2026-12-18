@@ -1,6 +1,6 @@
 # Hacker News热榜
 
-> 更新时间：2026-12-18 11:18:12
+> 更新时间：2026-12-18 18:05:28
 
 ## Top Stories
 
@@ -10,17 +10,17 @@
 4. [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/)
 5. [Goodbye Electron: Native desktop and web on Rune](https://opencode.ai/changelog/v2.6.0)
 6. [Ask HN: Google disabled my company's billing mail out of the blue](https://news.ycombinator.com/item?id=50936177)
-7. [Claude Conjectures](https://www.anthropic.com/conjectures)
-8. [Unshredding the Epstein Files](https://thijs.net/posts/epstein-files-unshredded)
-9. [Reflections on xkcd's “Internet Friends”](https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/)
-10. [Google Search now forcing login after 30 results](https://www.seroundtable.com/google-search-login-30-results-42783.html)
-11. [1Password autofill leaked name, email and partial card numbers](https://www.terra.security/blog/1leak-1password-autofill-leak)
+7. [Unshredding the Epstein Files](https://thijs.net/posts/epstein-files-unshredded)
+8. [Claude Conjectures](https://www.anthropic.com/conjectures)
+9. [Google Search now forcing login after 30 results](https://www.seroundtable.com/google-search-login-30-results-42783.html)
+10. [1Password autofill leaked name, email and partial card numbers](https://www.terra.security/blog/1leak-1password-autofill-leak)
+11. [Keycloak authentication bypass/account takeover vulnerability](https://nvd.nist.gov/vuln/detail/cve-2026-127227)
 12. [UK House of Lords to be scrapped in Burnham's 10-year plan](https://www.bbc.co.uk/news/live/c6n4e8gd77yrt)
-13. [Keycloak authentication bypass/account takeover vulnerability](https://nvd.nist.gov/vuln/detail/cve-2026-127227)
-14. [Pixel art for an incompetent artist](https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/)
-15. [CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection](https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp)
+13. [The Hacker News community in your city](https://meet.hn)
+14. [Magnolia, a free post-quantum CA operated in Europe](https://blog.magnolia-ca.eu/hello/)
+15. [Gmail "Send as" for third-party accounts is staying](https://support.google.com/mail/answer/17101213?hl=en)
 16. [Evolving a Coding Font for Astigmatism](https://healeycodes.com/evolving-a-coding-font-for-astigmatism)
-17. [Magnolia, a free post-quantum CA operated in Europe](https://blog.magnolia-ca.eu/hello/)
-18. [Go 1.28 Release Candidate is released](https://go.dev/doc/go1.28)
+17. [Pangram Bounty Claimed](https://www.pangram.com/blog/false-positive-bounty-update-2026)
+18. [NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card](https://github.com/jonathanmuller/NoModem)
 19. [BX3D Engine for NES](https://www.bxfoundry.com/bx3d/)
-20. [Superconductivity in high-pressure hydrides confirmed near the ice point](https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides)
+20. [Mathocalypse Tracker](https://defensesindepth.bio/mathocalypse-tracker/)
