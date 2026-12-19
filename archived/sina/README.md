@@ -1,6 +1,6 @@
 # 新浪热榜
 
-> 更新时间：2026-12-19 18:48:58
+> 更新时间：2026-12-19 23:54:55
 
 ## 新闻热榜
 
@@ -30,20 +30,20 @@
 1. [哈尔滨市政府主要负责人，今天被四部门约谈！人民日报：对濒死猪肉事件必须一查到底](https://finance.sina.com.cn/china/2026-12-19/doc-inkerwcs0275358.shtml)
 2. [结束对伊朗战事、废除特朗普关税...美国民主党公布新国会“100小时议程”](https://finance.sina.com.cn/stock/2026-12-19/doc-inkerwcs0211376.shtml)
 3. [A股跨年行情在轮动中蓄势！这些行业2027年有望走出上涨行情！](https://finance.sina.com.cn/stock/marketresearch/2026-12-19/doc-inkerrwx8937893.shtml)
-4. [尊界V800调查结果公布，江淮汽车道歉！召回25321辆尊界汽车，车主补偿方案公布](https://finance.sina.com.cn/stock/t/2026-12-19/doc-inkerrvq5554501.shtml)
-5. [证监会召开专家企业家座谈会指出：坚定信心 共同促进资本市场平稳健康发展](https://finance.sina.com.cn/jjxw/2026-12-19/doc-inkequry5799074.shtml)
-6. [英伟达董事会首次回应：不得不请回黄仁勋](https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkequry5784142.shtml)
-7. [黄仁勋之女黄敏珊缓和行事风格 助力重塑父亲声誉](https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkermpw0290224.shtml)
-8. [尊界汽车发布召回补偿方案：赠送20000App积分、制动系统终身质保、2年整车零部件包修期延长](https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkerrvu0267659.shtml)
-9. [八国外长发表联合声明，伊朗回应→](https://finance.sina.com.cn/world/2026-12-19/doc-inkermpr0937986.shtml)
-10. [又一亿吨级油田，诞生！](https://finance.sina.com.cn/jjxw/2026-12-19/doc-inkerwcn5455353.shtml)
-11. [中央密集部署稳市机制后，吴清召开座谈会：与会者提了五条建议](https://finance.sina.com.cn/roll/2026-12-19/doc-inkerrvp0880744.shtml)
-12. [特朗普：我们不生产芯片，芯片是中国制造的，确切来说是中国台湾](https://finance.sina.com.cn/7x24/2026-12-19/doc-inkerrvp0905271.shtml)
-13. [江淮汽车：经初步评估，召回车辆对公司当期经营业绩不产生重大影响](https://finance.sina.com.cn/jjxw/2026-12-19/doc-inkerrwx8911219.shtml)
-14. [12月19日收盘：三大指数均涨超1% Anthropic大涨超12%连续六日走高 即将纳入纳指100指数](https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerffu5608847.shtml)
-15. [江淮汽车道歉！召回25321辆尊界汽车，车主补偿方案公布](https://finance.sina.com.cn/roll/2026-12-19/doc-inkerrvq5513017.shtml)
-16. [大反转: 一批“重资产”为何突然从美国涌回中国?](https://finance.sina.com.cn/roll/2026-12-19/doc-inkerfhw8946318.shtml)
-17. [日银年内三次加息，为何还救不了日元？](https://finance.sina.com.cn/roll/2026-12-19/doc-inkerfhw8955900.shtml)
-18. [日本发生8级或8级以上大地震概率提高，我领馆紧急提醒！](https://finance.sina.com.cn/wm/2026-12-19/doc-inkerwcs0243789.shtml)
-19. [特朗普召集贝森特和卢特尼克开会化解纷争 称会议成果是“团结”](https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerffy0382888.shtml)
-20. [又一亿吨级油田诞生，位于重庆市境内](https://finance.sina.com.cn/wm/2026-12-19/doc-inkesant8823635.shtml)
+4. [证监会召开专家企业家座谈会指出：坚定信心 共同促进资本市场平稳健康发展](https://finance.sina.com.cn/jjxw/2026-12-19/doc-inkequry5799074.shtml)
+5. [中央密集部署稳市机制后，吴清召开座谈会：与会者提了五条建议](https://finance.sina.com.cn/roll/2026-12-19/doc-inkerrvp0880744.shtml)
+6. [尊界V800调查结果公布，江淮汽车道歉！召回25321辆尊界汽车，车主补偿方案公布](https://finance.sina.com.cn/stock/t/2026-12-19/doc-inkerrvq5554501.shtml)
+7. [英伟达董事会首次回应：不得不请回黄仁勋](https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkequry5784142.shtml)
+8. [黄仁勋之女黄敏珊缓和行事风格 助力重塑父亲声誉](https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkermpw0290224.shtml)
+9. [尊界汽车发布召回补偿方案：赠送20000App积分、制动系统终身质保、2年整车零部件包修期延长](https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkerrvu0267659.shtml)
+10. [八国外长发表联合声明，伊朗回应→](https://finance.sina.com.cn/world/2026-12-19/doc-inkermpr0937986.shtml)
+11. [谷歌发布GeminiHelium，GeminiHelium高性能低成本](https://finance.sina.com.cn/stock/wbstock/2026-12-19/doc-inkermqu8853679.shtml)
+12. [江淮汽车道歉！召回25321辆尊界汽车，车主补偿方案公布](https://finance.sina.com.cn/roll/2026-12-19/doc-inkerrvq5513017.shtml)
+13. [人民日报：让尊界事件成为中国汽车向上的一个“支点”](https://finance.sina.com.cn/roll/2026-12-19/doc-inkerrwx8934154.shtml)
+14. [又一亿吨级油田，诞生！](https://finance.sina.com.cn/jjxw/2026-12-19/doc-inkerwcn5455353.shtml)
+15. [江淮汽车：经初步评估，召回车辆对公司当期经营业绩不产生重大影响](https://finance.sina.com.cn/jjxw/2026-12-19/doc-inkerrwx8911219.shtml)
+16. [特朗普：我们不生产芯片，芯片是中国制造的，确切来说是中国台湾](https://finance.sina.com.cn/7x24/2026-12-19/doc-inkerrvp0905271.shtml)
+17. [12月19日隔夜要闻：美股三连涨 油价震荡 特朗普召集贝森特和卢特尼克开会化解纷争](https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerffu5650493.shtml)
+18. [3根踏板支架断裂，25321辆尊界被召回，超150亿市值蒸发，江淮汽车昂贵的72天](https://finance.sina.com.cn/chanjing/2026-12-19/doc-inkesant8790684.shtml)
+19. [大反转: 一批“重资产”为何突然从美国涌回中国?](https://finance.sina.com.cn/roll/2026-12-19/doc-inkerfhw8946318.shtml)
+20. [机构大动作调仓！超500亿资金借ETF进场扫货，这个板块却逆势被抛售，ETF份额竟创近一年新低](https://finance.sina.com.cn/roll/2026-12-19/doc-inkerwcn5475196.shtml)
