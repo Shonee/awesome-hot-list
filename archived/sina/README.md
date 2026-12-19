@@ -1,6 +1,6 @@
 # 新浪热榜
 
-> 更新时间：2026-12-19 07:55:26
+> 更新时间：2026-12-19 13:13:55
 
 ## 新闻热榜
 
@@ -27,23 +27,23 @@
 
 ## 财经热榜
 
-1. [黄金正逼近2013年以来最差年度表现，明年还能重返巅峰吗？](https://finance.sina.com.cn/money/nmetal/gjshz/2026-12-18/doc-inkepaht1300607.shtml)
-2. [耐克第二季度营收110亿美元，持续推进业务调整](https://finance.sina.com.cn/roll/2026-12-18/doc-inkephqw0673359.shtml)
-3. [全球首款卷轴屏手机要来了，三星已提交商标申请](https://finance.sina.com.cn/wm/2026-12-18/doc-inkephrn3134610.shtml)
-4. [共和党罕见倒戈 美国国会推翻特朗普对爱泼斯坦文件公开法案的否决](https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkenrsy6273566.shtml)
-5. [昨夜今晨，集体飙涨！美联储官员“放鹰”，特朗普：非常失望！霍尔木兹海峡，最新消息→](https://finance.sina.com.cn/money/future/fmnews/2026-12-18/doc-inkepaht1302121.shtml)
-6. [中信证券：从“托”底到“筑”底：积极稳市成效几何？](https://finance.sina.com.cn/stock/marketresearch/2026-12-18/doc-inkepahu6144246.shtml)
-7. [诸葛文达：水泥要给磷石膏项目“让路”](https://finance.sina.com.cn/roll/2026-12-18/doc-inkenmmu6785331.shtml)
-8. [共和党人倒戈，特朗普对“爱泼斯坦文件”法案的否决被推翻](https://finance.sina.com.cn/jjxw/2026-12-18/doc-inkepaht1299060.shtml)
-9. [12月18日美股成交前20：英伟达收涨11.75% 成交额518.09亿美元](https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkepaht1247095.shtml)
-10. [英伟达董事会首次回应：不得不请回黄仁勋](https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkequry5784142.shtml)
-11. [宁德时代 注销超12万份股票期权](https://finance.sina.com.cn/roll/2026-12-18/doc-inkenvyw6182047.shtml)
-12. [刘元春：AI泡沫及其消解的路径](https://finance.sina.com.cn/zl/china/2026-12-18/zl-inkephqs6092407.shtml)
-13. [12月18日外盘头条：两院推翻特朗普对爱泼斯坦法案的否决 英伟达拟与云服务商收入分成 美光Q1财报超预期](https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkenvyw6189526.shtml)
-14. [壹快评｜4个月近千条恶意差评“搞死”一家店，谁在吃“人血馒头”](https://finance.sina.com.cn/jjxw/2026-12-18/doc-inkepahu6154978.shtml)
-15. [美股收盘：三大指数均大幅收涨、费城半导体指数两日涨幅创2002年以来最大，英伟达大涨近12%市值增加3520亿美元](https://finance.sina.com.cn/jjxw/2026-12-18/doc-inkepahy0664744.shtml)
-16. [收评：创业板指跌超1% 海南自贸区板块集体爆发](https://finance.sina.com.cn/tob/2026-12-18/doc-inkepten6060199.shtml)
-17. [外交部：中方在美国输华芯片问题上的立场是一贯的](https://finance.sina.com.cn/china/2026-12-18/doc-inkepxnq0609214.shtml)
-18. [沪一网约车司机“横行”霸道，连变3条车道，直接撞车，甩锅“导航让我变”！交警接下来这波操作“封神”](https://finance.sina.com.cn/roll/2026-12-18/doc-inkephqw0638320.shtml)
-19. [全球首款卷轴屏手机，要来了](https://finance.sina.com.cn/wm/2026-12-18/doc-inkenmma6312857.shtml)
-20. [工信部等九部门印发《国家人形机器人产业标准体系建设指南（2026版）》](https://finance.sina.com.cn/wm/2026-12-18/doc-inkephqs6089941.shtml)
+1. [英伟达董事会首次回应：不得不请回黄仁勋](https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkequry5784142.shtml)
+2. [黄仁勋之女黄敏珊缓和行事风格 助力重塑父亲声誉](https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkermpw0290224.shtml)
+3. [12月19日收盘：三大指数均涨超1% Anthropic大涨超12%连续六日走高 即将纳入纳指100指数](https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerffu5608847.shtml)
+4. [八国外长发表联合声明，伊朗回应→](https://finance.sina.com.cn/world/2026-12-19/doc-inkermpr0937986.shtml)
+5. [日银年内三次加息，为何还救不了日元？](https://finance.sina.com.cn/roll/2026-12-19/doc-inkerfhw8955900.shtml)
+6. [12月19日美股成交额前20：Anthropic大涨逾12%，美光放量重挫](https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerfft0978972.shtml)
+7. [尊界汽车发布召回补偿方案：赠送20000App积分、制动系统终身质保、2年整车零部件包修期延长](https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkerrvu0267659.shtml)
+8. [三部门通报！尊界V800刹车踏板支架断裂原因公布](https://finance.sina.com.cn/jjxw/2026-12-19/doc-inkerrvq5493911.shtml)
+9. [特朗普召集贝森特和卢特尼克开会化解纷争 称会议成果是“团结”](https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerffy0382888.shtml)
+10. [12月19日隔夜要闻：美股三连涨 油价震荡 特朗普召集贝森特和卢特尼克开会化解纷争](https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerffu5650493.shtml)
+11. [大反转: 一批“重资产”为何突然从美国涌回中国?](https://finance.sina.com.cn/roll/2026-12-19/doc-inkerfhw8946318.shtml)
+12. [谷歌推出更快、更便宜的Gemini模型，AI竞赛转向价格竞争](https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkequsz2366324.shtml)
+13. [报告即将出炉 特朗普再度批评美联储理事库克](https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkermqu8838881.shtml)
+14. [特朗普：我们不生产芯片，芯片是中国制造的，确切来说是中国台湾](https://finance.sina.com.cn/7x24/2026-12-19/doc-inkerrvp0905271.shtml)
+15. [ST华谊股价跌破1元后，华人文化拟不低于1亿元增持，价格不超1.8元/股](https://finance.sina.com.cn/jjxw/2026-12-19/doc-inkermpr0869052.shtml)
+16. [美国股市：AI利好提振大盘 纳斯达克100指数创11月末以来最佳单周表现](https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerffu5631112.shtml)
+17. [劲牌明年周休2.5天并全员涨薪 踩中AI时代职场焦虑](https://finance.sina.com.cn/roll/2026-12-19/doc-inkerffy0380949.shtml)
+18. [美国国会预算办公室上调增长和通胀预期 料明年二季度利率升至4.5%](https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkequta9102215.shtml)
+19. [英伟达披露黄仁勋复职前美国财长曾与董事会讨论安全问题](https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerffy0366747.shtml)
+20. [谷歌推出Gemini Helium AI模型，可降低编程成本](https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkeqqiz1200285.shtml)
