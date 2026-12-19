@@ -1,16 +1,16 @@
 # V2EX热榜
 
-> 更新时间：2026-12-19 13:13:58
+> 更新时间：2026-12-19 18:49:04
 
 ## 热门主题
 
-1. [没想到过去一年多老婆一直在和闺蜜蛐蛐我，想离婚了。](https://www.v2ex.com/t/1265743)
-2. [每天看那么多人吹 vibecoding，是无脑吹还是真的很厉害？](https://www.v2ex.com/t/1265810)
-3. [野心勃勃的计划，我要做一个全新的移动端操作系统，做华为也没做到的事。](https://www.v2ex.com/t/1265693)
-4. [普通人 vibe 和码农 vibe 的区别](https://www.v2ex.com/t/1265746)
-5. [求助帖：如果最大化利用 codex 和 antigravity 来提高高中生的成绩？](https://www.v2ex.com/t/1265710)
-6. [今天发现一段提示词，AI 嘲讽自己的，挺耐人寻味的。](https://www.v2ex.com/t/1265697)
-7. [周年送女朋友什么礼物啊](https://www.v2ex.com/t/1265713)
-8. [[送码] iOS 长截图工具 AnyStitch：100 枚永久 + 100 枚年度兑换码](https://www.v2ex.com/t/1265780)
-9. [独立开大坑之上架](https://www.v2ex.com/t/1265728)
-10. [喜欢刷 X 的兄弟有福了：TweeTok 安卓也正式上架，送 40 个 Pro 买断兑换码，iOS 再给 V 友打折](https://www.v2ex.com/t/1265825)
+1. [每天看那么多人吹 vibecoding，是无脑吹还是真的很厉害？](https://www.v2ex.com/t/1265810)
+2. [[求助] 先接受保底 Offer，还是继续等机会](https://www.v2ex.com/t/1265894)
+3. [工作困境，该何去何从(二)](https://www.v2ex.com/t/1265869)
+4. [喜欢刷 X 的兄弟有福了：TweeTok 安卓也正式上架，送 40 个 Pro 买断兑换码，iOS 再给 V 友打折](https://www.v2ex.com/t/1265825)
+5. [@88.com 完美邮箱即将停止运营](https://www.v2ex.com/t/1265888)
+6. [NativeWarden，一个开源的跨平台 Bitwarden 原生桌面客户端](https://www.v2ex.com/t/1265858)
+7. [参考 https://edge.v2ex.com/t/1259198 规范做了个 ios 的液态玻璃](https://www.v2ex.com/t/1265867)
+8. [你们的 Claude 日常够用嘛](https://www.v2ex.com/t/1265863)
+9. [购买美区礼品卡不用的时候不要兑换在 apple 账号中，因为账号被封，钱就没了](https://www.v2ex.com/t/1265865)
+10. [agent 开发就跟最开始的提示词工程一样搞笑](https://www.v2ex.com/t/1265837)

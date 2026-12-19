@@ -1,6 +1,6 @@
 # 新浪热榜
 
-> 更新时间：2026-12-19 13:13:55
+> 更新时间：2026-12-19 18:48:58
 
 ## 新闻热榜
 
@@ -27,23 +27,23 @@
 
 ## 财经热榜
 
-1. [英伟达董事会首次回应：不得不请回黄仁勋](https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkequry5784142.shtml)
-2. [黄仁勋之女黄敏珊缓和行事风格 助力重塑父亲声誉](https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkermpw0290224.shtml)
-3. [12月19日收盘：三大指数均涨超1% Anthropic大涨超12%连续六日走高 即将纳入纳指100指数](https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerffu5608847.shtml)
-4. [八国外长发表联合声明，伊朗回应→](https://finance.sina.com.cn/world/2026-12-19/doc-inkermpr0937986.shtml)
-5. [日银年内三次加息，为何还救不了日元？](https://finance.sina.com.cn/roll/2026-12-19/doc-inkerfhw8955900.shtml)
-6. [12月19日美股成交额前20：Anthropic大涨逾12%，美光放量重挫](https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerfft0978972.shtml)
-7. [尊界汽车发布召回补偿方案：赠送20000App积分、制动系统终身质保、2年整车零部件包修期延长](https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkerrvu0267659.shtml)
-8. [三部门通报！尊界V800刹车踏板支架断裂原因公布](https://finance.sina.com.cn/jjxw/2026-12-19/doc-inkerrvq5493911.shtml)
-9. [特朗普召集贝森特和卢特尼克开会化解纷争 称会议成果是“团结”](https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerffy0382888.shtml)
-10. [12月19日隔夜要闻：美股三连涨 油价震荡 特朗普召集贝森特和卢特尼克开会化解纷争](https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerffu5650493.shtml)
-11. [大反转: 一批“重资产”为何突然从美国涌回中国?](https://finance.sina.com.cn/roll/2026-12-19/doc-inkerfhw8946318.shtml)
-12. [谷歌推出更快、更便宜的Gemini模型，AI竞赛转向价格竞争](https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkequsz2366324.shtml)
-13. [报告即将出炉 特朗普再度批评美联储理事库克](https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkermqu8838881.shtml)
-14. [特朗普：我们不生产芯片，芯片是中国制造的，确切来说是中国台湾](https://finance.sina.com.cn/7x24/2026-12-19/doc-inkerrvp0905271.shtml)
-15. [ST华谊股价跌破1元后，华人文化拟不低于1亿元增持，价格不超1.8元/股](https://finance.sina.com.cn/jjxw/2026-12-19/doc-inkermpr0869052.shtml)
-16. [美国股市：AI利好提振大盘 纳斯达克100指数创11月末以来最佳单周表现](https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerffu5631112.shtml)
-17. [劲牌明年周休2.5天并全员涨薪 踩中AI时代职场焦虑](https://finance.sina.com.cn/roll/2026-12-19/doc-inkerffy0380949.shtml)
-18. [美国国会预算办公室上调增长和通胀预期 料明年二季度利率升至4.5%](https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkequta9102215.shtml)
-19. [英伟达披露黄仁勋复职前美国财长曾与董事会讨论安全问题](https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerffy0366747.shtml)
-20. [谷歌推出Gemini Helium AI模型，可降低编程成本](https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkeqqiz1200285.shtml)
+1. [哈尔滨市政府主要负责人，今天被四部门约谈！人民日报：对濒死猪肉事件必须一查到底](https://finance.sina.com.cn/china/2026-12-19/doc-inkerwcs0275358.shtml)
+2. [结束对伊朗战事、废除特朗普关税...美国民主党公布新国会“100小时议程”](https://finance.sina.com.cn/stock/2026-12-19/doc-inkerwcs0211376.shtml)
+3. [A股跨年行情在轮动中蓄势！这些行业2027年有望走出上涨行情！](https://finance.sina.com.cn/stock/marketresearch/2026-12-19/doc-inkerrwx8937893.shtml)
+4. [尊界V800调查结果公布，江淮汽车道歉！召回25321辆尊界汽车，车主补偿方案公布](https://finance.sina.com.cn/stock/t/2026-12-19/doc-inkerrvq5554501.shtml)
+5. [证监会召开专家企业家座谈会指出：坚定信心 共同促进资本市场平稳健康发展](https://finance.sina.com.cn/jjxw/2026-12-19/doc-inkequry5799074.shtml)
+6. [英伟达董事会首次回应：不得不请回黄仁勋](https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkequry5784142.shtml)
+7. [黄仁勋之女黄敏珊缓和行事风格 助力重塑父亲声誉](https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkermpw0290224.shtml)
+8. [尊界汽车发布召回补偿方案：赠送20000App积分、制动系统终身质保、2年整车零部件包修期延长](https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkerrvu0267659.shtml)
+9. [八国外长发表联合声明，伊朗回应→](https://finance.sina.com.cn/world/2026-12-19/doc-inkermpr0937986.shtml)
+10. [又一亿吨级油田，诞生！](https://finance.sina.com.cn/jjxw/2026-12-19/doc-inkerwcn5455353.shtml)
+11. [中央密集部署稳市机制后，吴清召开座谈会：与会者提了五条建议](https://finance.sina.com.cn/roll/2026-12-19/doc-inkerrvp0880744.shtml)
+12. [特朗普：我们不生产芯片，芯片是中国制造的，确切来说是中国台湾](https://finance.sina.com.cn/7x24/2026-12-19/doc-inkerrvp0905271.shtml)
+13. [江淮汽车：经初步评估，召回车辆对公司当期经营业绩不产生重大影响](https://finance.sina.com.cn/jjxw/2026-12-19/doc-inkerrwx8911219.shtml)
+14. [12月19日收盘：三大指数均涨超1% Anthropic大涨超12%连续六日走高 即将纳入纳指100指数](https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerffu5608847.shtml)
+15. [江淮汽车道歉！召回25321辆尊界汽车，车主补偿方案公布](https://finance.sina.com.cn/roll/2026-12-19/doc-inkerrvq5513017.shtml)
+16. [大反转: 一批“重资产”为何突然从美国涌回中国?](https://finance.sina.com.cn/roll/2026-12-19/doc-inkerfhw8946318.shtml)
+17. [日银年内三次加息，为何还救不了日元？](https://finance.sina.com.cn/roll/2026-12-19/doc-inkerfhw8955900.shtml)
+18. [日本发生8级或8级以上大地震概率提高，我领馆紧急提醒！](https://finance.sina.com.cn/wm/2026-12-19/doc-inkerwcs0243789.shtml)
+19. [特朗普召集贝森特和卢特尼克开会化解纷争 称会议成果是“团结”](https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerffy0382888.shtml)
+20. [又一亿吨级油田诞生，位于重庆市境内](https://finance.sina.com.cn/wm/2026-12-19/doc-inkesant8823635.shtml)
