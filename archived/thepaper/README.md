@@ -1,6 +1,6 @@
 # 澎湃新闻热榜
 
-> 更新时间：2026-12-21 02:52:29
+> 更新时间：2026-12-21 06:24:30
 
 ## 热新闻
 
@@ -20,7 +20,7 @@
 14. [异域采风录｜20多年前韩国人觉得一个人吃饭很尴尬，为什么现在不“尬”了？](https://www.thepaper.cn/newsDetail_forward_34740995)
 15. [张水华夺得莆田马拉松女子组冠军，已连续十周参赛获七冠三亚](https://www.thepaper.cn/newsDetail_forward_34746945)
 16. [上海书评周刊](https://www.thepaper.cn/newsDetail_forward_2006977)
-17. [专家学者谈素质教育3.0：应重视价值判断力、跨文化对话能力培养](https://www.thepaper.cn/newsDetail_forward_34748412)
-18. [茅台集团：2027年代售模式实施“赛马”机制，配套“超额累进激励”佣金制度](https://www.thepaper.cn/newsDetail_forward_34747240)
+17. [胡冰被查，国家文物局党组：坚决拥护党中央决定](https://www.thepaper.cn/newsDetail_forward_34749342)
+18. [专家学者谈素质教育3.0：应重视价值判断力、跨文化对话能力培养](https://www.thepaper.cn/newsDetail_forward_34748412)
 19. [莎拉被弹劾，但杜特尔特家族尚未在菲律宾权力竞争中出局](https://www.thepaper.cn/newsDetail_forward_34744029)
-20. [胡冰被查，国家文物局党组：坚决拥护党中央决定](https://www.thepaper.cn/newsDetail_forward_34749342)
+20. [记者凌晨探访上海虹桥枢纽：出租汽车新规落地，乘客司机感受如何？](https://www.thepaper.cn/newsDetail_forward_34748574)

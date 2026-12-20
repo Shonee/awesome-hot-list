@@ -1,29 +1,29 @@
 # 新浪热榜
 
-> 更新时间：2026-12-21 02:52:32
+> 更新时间：2026-12-21 06:24:32
 
 ## 新闻热榜
 
 1. [特朗普称“芯片在中国台湾制造”，震动岛内](https://news.sina.com.cn/c/2026-12-20/doc-inkeurzu3522394.shtml)
 2. [变了！中国品牌开始“被山寨”](https://mil.news.sina.com.cn/2026-12-20/doc-inkeuwim8085808.shtml)
-3. [空军“试飞英雄”黄炳新首飞“飞豹”前遗书公开](https://mil.news.sina.com.cn/zonghe/2026-12-10/doc-inkcrskp8845987.shtml)
-4. [打虎！胡冰被查](https://news.sina.com.cn/o/2026-12-20/doc-inkeumsm9673893.shtml)
-5. [10秒延时，看中国抗震救灾速度](https://news.sina.com.cn/xw/2026-12-17/doc-inkenfcw6817446.shtml)
-6. [87版《红楼梦》晴雯扮演者安雯去世，终年58岁](https://news.sina.com.cn/c/2026-12-20/doc-inkevari8018930.shtml)
-7. [黑龙江省委、省政府对哈尔滨市有关企业宰销濒死病猪问题提级调查](https://news.sina.com.cn/c/2026-12-20/doc-inkeumsm9695162.shtml)
+3. [打虎！胡冰被查](https://news.sina.com.cn/o/2026-12-20/doc-inkeumsm9673893.shtml)
+4. [87版《红楼梦》晴雯扮演者安雯去世，终年58岁](https://news.sina.com.cn/c/2026-12-20/doc-inkevari8018930.shtml)
+5. [黑龙江省委、省政府对哈尔滨市有关企业宰销濒死病猪问题提级调查](https://news.sina.com.cn/c/2026-12-20/doc-inkeumsm9695162.shtml)
+6. [空军“试飞英雄”黄炳新首飞“飞豹”前遗书公开](https://mil.news.sina.com.cn/zonghe/2026-12-10/doc-inkcrskp8845987.shtml)
+7. [10秒延时，看中国抗震救灾速度](https://news.sina.com.cn/xw/2026-12-17/doc-inkenfcw6817446.shtml)
 8. [联合国秘书长人选，为何悬而未决](https://news.sina.com.cn/zx/2026-12-20/doc-inkeuwis3444744.shtml)
 9. [[新浪彩票]足彩第26188期任九：水晶宫建议舍弃](https://sports.sina.com.cn/l/2026-12-20/doc-inketqqe9256548.shtml)
 10. [派奖第19期！双色球5注1000万 奖池余额13.36亿](https://sports.sina.com.cn/l/2026-12-20/doc-inkevarq3377531.shtml)
 11. [美联储加息，最新消息！重磅数据将出炉！这些信息，或影响一周市场](https://finance.sina.com.cn/jjxw/2026-12-20/doc-inkeurzs9021089.shtml)
-12. [维塔尔·海宁不再担任中国男排主教练](https://news.sina.com.cn/o/2026-12-20/doc-inkeuwiq8918308.shtml)
-13. [3年暴亏超2000亿：我们的“世界第一”，意义何在？](https://finance.sina.com.cn/stock/bxjj/2026-12-20/doc-inketqpz8395893.shtml)
-14. [订单转了四手，谁在分走网约车司机的钱？](https://news.sina.com.cn/s/2026-12-20/doc-inkeumsm9708217.shtml)
-15. [黑龙江提级调查哈尔滨有关企业宰销濒死病猪案：已有60人被采取刑事强制措施、15人被批捕、5人被留置](https://finance.sina.com.cn/jjxw/2026-12-20/doc-inkeurzu3478795.shtml)
-16. [甘肃会宁震区搭建完成2200套板房](https://news.sina.com.cn/c/2026-12-20/doc-inkevars1544215.shtml)
-17. [美联储加息，突传大消息！](https://finance.sina.com.cn/stock/marketresearch/2026-12-20/doc-inketzar9805939.shtml)
-18. [上海出租车新政今日实施！首次将网约车并入“出租汽车”，拒载甩客、臭车、平台未按规定报送数据等将被罚](https://finance.sina.com.cn/wm/2026-12-20/doc-inkeurzs9023078.shtml)
-19. [广西一“黑老大”，获刑24年！](https://news.sina.com.cn/c/2026-12-20/doc-inkeuwis3424714.shtml)
-20. [Alphabet欧洲销售额1000亿美元 在爱尔兰以外欧盟地区仅缴纳3.62亿美元税款](https://finance.sina.com.cn/stock/usstock/c/2026-12-20/doc-inkevars1517449.shtml)
+12. [中期选举已经落幕，但特朗普的政治风暴才刚刚开始](https://finance.sina.com.cn/stock/usstock/c/2026-12-20/doc-inkeuwis3432248.shtml)
+13. [上海出租车新政今日实施！首次将网约车并入“出租汽车”，拒载甩客、臭车、平台未按规定报送数据等将被罚](https://finance.sina.com.cn/wm/2026-12-20/doc-inkeurzs9023078.shtml)
+14. [3年暴亏超2000亿：我们的“世界第一”，意义何在？](https://finance.sina.com.cn/stock/bxjj/2026-12-20/doc-inketqpz8395893.shtml)
+15. [甘肃会宁震区搭建完成2200套板房](https://news.sina.com.cn/c/2026-12-20/doc-inkevars1544215.shtml)
+16. [刘德华14岁女儿正面照曝光，系首次完整展现在公众视野中 此前他曾在歌迷会展示女儿照片，只允许看3秒](https://news.sina.com.cn/c/2026-12-20/doc-inketzea3682152.shtml)
+17. [订单转了四手，谁在分走网约车司机的钱？](https://news.sina.com.cn/s/2026-12-20/doc-inkeumsm9708217.shtml)
+18. [Alphabet欧洲销售额1000亿美元 在爱尔兰以外欧盟地区仅缴纳3.62亿美元税款](https://finance.sina.com.cn/stock/usstock/c/2026-12-20/doc-inkevars1517449.shtml)
+19. [泽连斯基最忌惮的那个人，杀回来了](https://news.sina.com.cn/w/2026-12-20/doc-inketqpz8404834.shtml)
+20. [维塔尔·海宁不再担任中国男排主教练](https://news.sina.com.cn/o/2026-12-20/doc-inkeuwiq8918308.shtml)
 
 ## 财经热榜
 
