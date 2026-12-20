@@ -1,0 +1,36 @@
+# 微信文章热榜
+
+> 更新时间：2026-12-21 02:52:27
+
+## 24h 热文榜
+
+1. [“新型啃老”正在全国蔓延：孩子不上班、也不伸手要钱，3000块能活一年，既轻松又滋润](https://mp.weixin.qq.com/s?__biz=Mzk3NTQ2MTA4OA==&mid=2247727678&idx=1&sn=51acac3fd6fbe98697afa67bab1b6772#rd)
+2. [当蜘蛛侠对死侍说自己已经50岁时，眼泪就流了下来…](https://mp.weixin.qq.com/s?__biz=Mzk0NjY0MjY3MQ==&mid=2247508674&idx=1&sn=297bcf088986e377b0f6a9740c83aed0#rd)
+3. [女生的快乐，原来都是这些细碎的小事](https://mp.weixin.qq.com/s?__biz=MzI0ODE5MjcyNA==&mid=2651409941&idx=1&sn=bd4b24d95fdf3330c51e13fe47ad6d6c#rd)
+4. [床上最脏的地方，很多人却从来没洗过！](https://mp.weixin.qq.com/s?__biz=MzA4MTg0MjA5OQ==&mid=2655385016&idx=1&sn=70ea10839d44a41f12cbf3df9456b909#rd)
+5. [悄悄帮你抵抗长胖的食物，建议减肥人常吃！](https://mp.weixin.qq.com/s?__biz=MjA1ODMxMDQwMQ==&mid=2658100636&idx=1&sn=01daa1df9f5ceb5fc99f2d8ff6b7526e#rd)
+6. [博主举报货车闯红灯遮挡号牌，交警竟反问：你以为很正义吗？](https://mp.weixin.qq.com/s?__biz=MzAxMzk5MDc2OQ==&mid=2247752210&idx=1&sn=9f3e2397000e1ad0a0617389ecc2bc1f#rd)
+7. [爸妈有哪些迷信说法，其实是有科学依据的？！](https://mp.weixin.qq.com/s?__biz=MzA4MzMxNTk3Ng==&mid=2651513974&idx=1&sn=f93d2ce29844b25e329317dba4817bb3#rd)
+8. [原创丨尊界V800召回，这四点必须说清楚！](https://mp.weixin.qq.com/s?__biz=MzUxNjUxMTg3OA==&mid=2247687341&idx=1&sn=8e96c496795ff79881ad80c3a443f0db#rd)
+9. [当传奇相逢](https://mp.weixin.qq.com/s?__biz=MzA3NzMwNzUwNg==&mid=2649938221&idx=1&sn=391ad950d8a7c4deda37b988f5af3ec7#rd)
+10. [陕煤集团举办2025-2026年度“最美员工”颁奖晚会](https://mp.weixin.qq.com/s?__biz=MzA4MDk4NzEwMA==&mid=2650788661&idx=1&sn=95dacc2216a0900ec86f65043dfc2187#rd)
+11. [考一科丢一科！](https://mp.weixin.qq.com/s?__biz=MzA4Mjg3MzE2Ng==&mid=2247494813&idx=1&sn=9105f432c31d96c0219e3ee59c663d3a#rd)
+12. [俄军总参谋长最新透露：共有1.8万余人赴乌充当雇佣兵，近8000人已被打死；今年乌军减员超过44.3万人，其中永久性减员22.2万人](https://mp.weixin.qq.com/s?__biz=MzA4NDkxNzU1OA==&mid=2247722951&idx=2&sn=f103dbce53bc4ced0fab8944cdd19295#rd)
+13. [美股收盘：三大指数集体涨超1%；存储概念股大跌，美光科技跌超6%，闪迪跌超4%；Anthropic大涨近13%，市值破2万亿美元；金银下跌](https://mp.weixin.qq.com/s?__biz=MzI0NDU5OTAzMA==&mid=2247639483&idx=1&sn=255fa03f52f22dd50989c546d9588dc7#rd)
+14. [金饰克价跌至1106元，年内已暴跌超600元](https://mp.weixin.qq.com/s?__biz=MzI0NDU5OTAzMA==&mid=2247639563&idx=1&sn=29e49cbed947b74b221b2405656e46d0#rd)
+15. [奥利奥斜了 25 年的 logo 被扶正，网友：像](https://mp.weixin.qq.com/s?__biz=MzI5MTY5NjgyMg==&mid=2247492183&idx=1&sn=c011d4821b1a51f31b38b8a40144845a#rd)
+16. [秦岚 46 岁了，我能接受，王阳 44 岁了，我也能接受，但是我真的接受不了，他俩拍戏的时候还有亲密对手戏！](https://mp.weixin.qq.com/s?__biz=MzY5MjAyNDA3MQ==&mid=2247487201&idx=1&sn=9724b6f5e92a03b8528990e7987bd7e3#rd)
+17. [一男子养出“龙角”黄鳝，敲鱼缸能叫出来喂食，有人出3万求购不卖](https://mp.weixin.qq.com/s?__biz=Mzk0MjY2MDgzMQ==&mid=2247484359&idx=1&sn=20cacd46de344f0322be65c9e6ba2fac#rd)
+18. [现在没人这样穿了，太土了吧！](https://mp.weixin.qq.com/s?__biz=MzYzMjEzNDg2OA==&mid=2247491051&idx=1&sn=f492fd9153b9351e288b1bee7be831d0#rd)
+19. [歼-35订单黄了：珠海航展刚结束，沙特宣布2](https://mp.weixin.qq.com/s?__biz=MzcwOTUxOTM4Ng==&mid=2247484935&idx=1&sn=7d2885b357632b389c4ff20738cf4560#rd)
+20. [马琳也没想到！国乒突然官宣，继梁靖崑之后又一女队主力离队开启留洋时代](https://mp.weixin.qq.com/s?__biz=Mzg4OTU2MTMxMA==&mid=2247489168&idx=1&sn=e0a5185fbe31ccc6bda5580e66cda688#rd)
+21. [这才是宋美龄的真实样貌，不是电视剧演员扮演的！](https://mp.weixin.qq.com/s?__biz=MzYzNDA2MTI0Ng==&mid=2247490073&idx=1&sn=c5a7693e986632a300bfdd83a60d19a5#rd)
+22. [这才是成年人该看的爽剧！](https://mp.weixin.qq.com/s?__biz=Mzk0Mzc1OTEyNA==&mid=2247485809&idx=1&sn=5bca229d4dd5e43f97338fa4fe473e4c#rd)
+23. [从奶茶代步到姐姐气场，女生买车越买越清醒](https://mp.weixin.qq.com/s?__biz=MzY5NzA0NTc0OA==&mid=2247485733&idx=1&sn=acccf5ef575812d85225a25575c625cf#rd)
+24. [各地吃一碗面的价格🍜：](https://mp.weixin.qq.com/s?__biz=MzcwMTUxNDEyMw==&mid=2247484747&idx=1&sn=ed2310ac8f6e215256a1a0b1c1d687bf#rd)
+25. [47岁高圆圆：真实的岁月感，才最耐看](https://mp.weixin.qq.com/s?__biz=MzYzNjY0MDAzNg==&mid=2247486252&idx=1&sn=3406026d9e9fdccdab5a97c9464e87cf#rd)
+26. [南京军区历任司令员的最高军衔](https://mp.weixin.qq.com/s?__biz=MzE5MTg2Mzc1Mw==&mid=2247501917&idx=1&sn=2e956892f75ac372fc5c67996faad655#rd)
+27. [女性快感排行榜：第一名不是钱💰，也非男人](https://mp.weixin.qq.com/s?__biz=MzA4Nzg3Mjc3Nw==&mid=2651696675&idx=1&sn=443cc3ae8ba6b95dbc02b9dd9382f591#rd)
+28. [好轻蔑的春晚，让我感受到文化窘迫](https://mp.weixin.qq.com/s?__biz=MzcwNjM5MjY5Mg==&mid=2247487356&idx=1&sn=7e9f48ef9fcb179e0ab9caba10de5db8#rd)
+29. [冬至快到了，大家最爱吃什么馅的饺子！](https://mp.weixin.qq.com/s?__biz=Mzk2NDgwMzMwNw==&mid=2247490175&idx=1&sn=7c4b4187cd26010ca025f1e58af6e7de#rd)
+30. [谈谈，今早的考试。](https://mp.weixin.qq.com/s?__biz=Mzg4ODk4NDMxMg==&mid=2247522259&idx=1&sn=1f7ca77b89d08013c169e13e6bd0daa1#rd)
