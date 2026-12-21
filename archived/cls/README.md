@@ -1,19 +1,19 @@
 # 财联社热榜
 
-> 更新时间：2026-12-21 09:34:26
+> 更新时间：2026-12-21 15:56:06
 
 ## 热门文章
 
-1. [拟10派31.25元，A股大手笔分红下周落地](https://www.cls.cn/detail/2566915)
-2. [【早报】事关养老金，明年将适当提高；美股重要调整，今起生效；商务部：推动消费扩容提质，优化消费品以旧换新政策](https://www.cls.cn/detail/2567155)
-3. [如何看待A股跨年行情？投资主线有哪些？十大券商策略来了](https://www.cls.cn/detail/2567057)
-4. [周末要闻汇总：证监会召开座谈会，吴清发声；“尊界V800事件”调查结果公布](https://www.cls.cn/detail/2567016)
-5. [订单转了四手，谁在分走网约车司机的钱？｜调查](https://www.cls.cn/detail/2567023)
-6. [商务部：推动消费扩容提质，优化消费品以旧换新政策](https://www.cls.cn/detail/2567091)
-7. [单抗国采正式规则发布：价格竞争边界收紧，适应症与产能影响采购量](https://www.cls.cn/detail/2566846)
-8. [【早报】Anthropic将限制下一代Opus模型参与大模型预训练研究](https://www.cls.cn/detail/2566897)
-9. [胖东来发布闭店公告](https://www.cls.cn/detail/2567011)
-10. [环球下周看点：美股节前迎通胀考验 华尔街期待“圣诞行情”回归](https://www.cls.cn/detail/2566881)
-11. [AI放大网络攻击威胁 金融行业警铃大作！加央行官员直呼囤现金](https://www.cls.cn/detail/2566935)
-12. [AI炒股迈向自动化：美券商允许Grok下单免去逐笔确认](https://www.cls.cn/detail/2566886)
-13. [人民日报望海楼：“四看”中国经济有底气](https://www.cls.cn/detail/2567156)
+1. [人民日报望海楼：“四看”中国经济有底气](https://www.cls.cn/detail/2567156)
+2. [英伟达、马斯克下场炮轰！Anthropic限研犯众怒 “弃用Claude”运动席卷全网](https://www.cls.cn/detail/2567373)
+3. [12月LPR报价出炉：5年期和1年期利率均维持不变](https://www.cls.cn/detail/2567245)
+4. [12月21日投资避雷针：证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件](https://www.cls.cn/detail/2567191)
+5. [50克大金镯，暴跌3万多元](https://www.cls.cn/detail/2567215)
+6. [台积电代工版图大动作？或响应客户布局3D DRAM 深度整合存储与逻辑芯片](https://www.cls.cn/detail/2567399)
+7. [机构上调明年DRAM价格预期 料市场规模破万亿美元](https://www.cls.cn/detail/2567503)
+8. [“AI领头羊”光环也不顶用？OpenAI面临更严苛借贷条件 市场愈发担忧其偿债能力](https://www.cls.cn/detail/2567228)
+9. [特朗普再催美联储：降息3个百分点 十年可带来20万亿美元收益](https://www.cls.cn/detail/2567184)
+10. [网络安全板块掀涨停潮，背后原因有哪些？](https://www.cls.cn/detail/2567606)
+11. [OpenAI紧急叫停！AI智能体竟不再听话 反而自主办婚礼、生女儿？](https://www.cls.cn/detail/2567436)
+12. [港股回暖为何难挡沽空 联想集团本月被卖空股数独降2成](https://www.cls.cn/detail/2567485)
+13. [广东提醒：非必要尽量不要驾车北上](https://www.cls.cn/detail/2567467)

@@ -1,29 +1,29 @@
 # 新浪热榜
 
-> 更新时间：2026-12-21 09:34:26
+> 更新时间：2026-12-21 15:56:06
 
 ## 新闻热榜
 
-1. [特朗普称“芯片在中国台湾制造”，震动岛内](https://news.sina.com.cn/c/2026-12-20/doc-inkeurzu3522394.shtml)
-2. [打虎！胡冰被查](https://news.sina.com.cn/o/2026-12-20/doc-inkeumsm9673893.shtml)
-3. [变了！中国品牌开始“被山寨”](https://mil.news.sina.com.cn/2026-12-20/doc-inkeuwim8085808.shtml)
-4. [黑龙江省委、省政府对哈尔滨市有关企业宰销濒死病猪问题提级调查](https://news.sina.com.cn/c/2026-12-20/doc-inkeumsm9695162.shtml)
-5. [87版《红楼梦》晴雯扮演者安雯去世，终年58岁](https://news.sina.com.cn/c/2026-12-20/doc-inkevari8018930.shtml)
-6. [联合国秘书长人选，为何悬而未决](https://news.sina.com.cn/zx/2026-12-20/doc-inkeuwis3444744.shtml)
-7. [87版《红楼梦》又一位演员去世，终年58岁，最后一条微博停留在今年5月](https://news.sina.com.cn/c/2026-12-21/doc-inkevhxk8802511.shtml)
-8. [派奖第19期！双色球5注1000万 奖池余额13.36亿](https://sports.sina.com.cn/l/2026-12-20/doc-inkevarq3377531.shtml)
-9. [空军“试飞英雄”黄炳新首飞“飞豹”前遗书公开](https://mil.news.sina.com.cn/zonghe/2026-12-10/doc-inkcrskp8845987.shtml)
-10. [10秒延时，看中国抗震救灾速度](https://news.sina.com.cn/xw/2026-12-17/doc-inkenfcw6817446.shtml)
-11. [美联储加息，最新消息！重磅数据将出炉！这些信息，或影响一周市场](https://finance.sina.com.cn/jjxw/2026-12-20/doc-inkeurzs9021089.shtml)
+1. [这些西方人，又要干坏事了](https://news.sina.com.cn/w/2026-12-21/doc-inkevxve3076865.shtml)
+2. [特朗普强调“中国台湾”，民进党再成“惊弓之鸟”，“台独”又挨了美国当头一棍](https://news.sina.com.cn/c/2026-12-21/doc-inkevtnz7792453.shtml)
+3. [特朗普称“芯片在中国台湾制造”，震动岛内](https://news.sina.com.cn/c/2026-12-20/doc-inkeurzu3522394.shtml)
+4. [打虎！胡冰被查](https://news.sina.com.cn/o/2026-12-20/doc-inkeumsm9673893.shtml)
+5. [87版《红楼梦》又一位演员去世，终年58岁，最后一条微博停留在今年5月](https://news.sina.com.cn/c/2026-12-21/doc-inkevhxk8802511.shtml)
+6. [变了！中国品牌开始“被山寨”](https://mil.news.sina.com.cn/2026-12-20/doc-inkeuwim8085808.shtml)
+7. [黑龙江省委、省政府对哈尔滨市有关企业宰销濒死病猪问题提级调查](https://news.sina.com.cn/c/2026-12-20/doc-inkeumsm9695162.shtml)
+8. [“80后死亡超千万”刷屏，背后推手是谁？](https://news.sina.com.cn/c/2026-12-21/doc-inkevtpe8695989.shtml)
+9. [广东交警提醒：非必要尽量不要驾车北上](https://news.sina.com.cn/c/2026-12-21/doc-inkevtpe8698015.shtml)
+10. [美国第一夫人梅拉尼娅怒斥：请你自重，为把我当成幼稚政治把戏里的棋子而道歉](https://news.sina.com.cn/w/2026-12-21/doc-inkewkkt7704927.shtml)
+11. [以色列上演罕见一幕](https://news.sina.com.cn/w/2026-12-21/doc-inkevxux7689419.shtml)
 12. [3年暴亏超2000亿：我们的“世界第一”，意义何在？](https://finance.sina.com.cn/stock/bxjj/2026-12-20/doc-inketqpz8395893.shtml)
-13. [泽连斯基最忌惮的那个人，杀回来了](https://news.sina.com.cn/w/2026-12-20/doc-inketqpz8404834.shtml)
-14. [甘肃会宁震区搭建完成2200套板房](https://news.sina.com.cn/c/2026-12-20/doc-inkevars1544215.shtml)
-15. [刘德华14岁女儿正面照曝光，系首次完整展现在公众视野中 此前他曾在歌迷会展示女儿照片，只允许看3秒](https://news.sina.com.cn/c/2026-12-20/doc-inketzea3682152.shtml)
-16. [濒死病猪事件6道关口全部失守，病猪肉流向餐桌必须追查责任人](https://news.sina.com.cn/c/2026-12-20/doc-inkeuwhf9587880.shtml)
-17. [广西一“黑老大”，获刑24年！](https://news.sina.com.cn/c/2026-12-20/doc-inkeuwis3424714.shtml)
-18. [热解读 | G20谋发展：中国方案回应全球南方共同关切](https://news.sina.com.cn/xw/2026-12-20/doc-inkeuwis3435037.shtml)
-19. [上海出租车新政今日实施！首次将网约车并入“出租汽车”，拒载甩客、臭车、平台未按规定报送数据等将被罚](https://finance.sina.com.cn/wm/2026-12-20/doc-inkeurzs9023078.shtml)
-20. [中期选举已经落幕，但特朗普的政治风暴才刚刚开始](https://finance.sina.com.cn/stock/usstock/c/2026-12-20/doc-inkeuwis3432248.shtml)
+13. [对台湾广播主持人徐曼逝世 送别！](https://news.sina.com.cn/c/2026-12-21/doc-inkewece1329755.shtml)
+14. [转发祝贺！我国成功发射卫星互联网低轨32组卫星](https://news.sina.com.cn/c/2026-12-21/doc-inkeweay8638337.shtml)
+15. [特朗普：已把共和党内的反对者打入“特朗普坟场”](https://news.sina.com.cn/w/2026-12-21/doc-inkeweay8610027.shtml)
+16. [黑龙江提级调查濒死病猪问题 60人被采取刑事强制措施](https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkevarn8923218.shtml)
+17. [证券时报：“国家队”稳市如何加力才能事半功倍？](https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkevhxq1474096.shtml)
+18. [订单转了四手，谁在分走网约车司机的钱？](https://news.sina.com.cn/s/2026-12-20/doc-inkeumsm9708217.shtml)
+19. [人民日报望海楼：“四看”中国经济有底气](https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkevtph3171098.shtml)
+20. [阿森纳3-2曼联 足彩头奖开25注32万余元](https://sports.sina.com.cn/l/2026-12-21/doc-inkevxvh1238518.shtml)
 
 ## 财经热榜
 

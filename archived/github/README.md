@@ -1,6 +1,6 @@
 # GitHub热榜
 
-> 更新时间：2026-12-21 06:24:33
+> 更新时间：2026-12-21 15:56:08
 
 ## 每日趋势
 
@@ -16,8 +16,7 @@
 10. [anarlog](https://github.com/fastrepl/anarlog)
 11. [immich](https://github.com/immich-app/immich)
 12. [OpenHack](https://github.com/openhackai/OpenHack)
-13. [V14.00-v14.23-Research](https://github.com/ZigZagBoi1/V14.00-v14.23-Research)
-14. [VoiceStudio](https://github.com/debpalash/VoiceStudio)
+13. [VoiceStudio](https://github.com/debpalash/VoiceStudio)
 
 ## 每周趋势
 
