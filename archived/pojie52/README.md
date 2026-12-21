@@ -1,23 +1,23 @@
 # 吾爱破解热榜
 
-> 更新时间：2026-12-21 06:24:29
+> 更新时间：2026-12-21 09:34:29
 
 ## 人气热门
 
-1. [PDF 密码移除工具 v1.3.0](https://www.52pojie.cn/thread-2143003-1-1.html)
-2. [全能下载工具Motrix v2.6.1](https://www.52pojie.cn/thread-2143167-1-1.html)
-3. [A4台历生成器V1.0 - 全年导出,一键打印](https://www.52pojie.cn/thread-2143356-1-1.html)
-4. [青蛙截图OCR v1.2.0 - 截图/标注/OCR/翻译/长截图/录屏，700KB 单文件](https://www.52pojie.cn/thread-2142529-1-1.html)
-5. [VMware Workstation Pro 26H2 25993741 简体中文汉化版&简体中文语言包](https://www.52pojie.cn/thread-2143353-1-1.html)
-6. [DDMusic 音乐播放器去广告版 v2.12.2](https://www.52pojie.cn/thread-2142970-1-1.html)
-7. [图片PDF扫描件批量矫正倾斜工具](https://www.52pojie.cn/thread-2143148-1-1.html)
+1. [柠檬刷题 — 本地离线题库软件](https://www.52pojie.cn/thread-2142863-1-1.html)
+2. [A4台历生成器V1.0 - 全年导出,一键打印](https://www.52pojie.cn/thread-2143356-1-1.html)
+3. [DDMusic 音乐播放器去广告版 v2.12.2](https://www.52pojie.cn/thread-2142970-1-1.html)
+4. [局域网IP扫描V1.30，跨网段扫描_端口扫描_系统端口查看_修改本地IP_WIFI密码查看](https://www.52pojie.cn/thread-2141980-1-1.html)
+5. [PDF 密码移除工具 v1.3.0](https://www.52pojie.cn/thread-2143003-1-1.html)
+6. [图片PDF扫描件批量矫正倾斜工具](https://www.52pojie.cn/thread-2143148-1-1.html)
+7. [全能下载工具Motrix v2.6.1](https://www.52pojie.cn/thread-2143167-1-1.html)
 8. [视频号下载器V1.03](https://www.52pojie.cn/thread-2142992-1-1.html)
-9. [Windows更新暂停工具](https://www.52pojie.cn/thread-2142100-1-1.html)
-10. [局域网IP扫描V1.30，跨网段扫描_端口扫描_系统端口查看_修改本地IP_WIFI密码查看](https://www.52pojie.cn/thread-2141980-1-1.html)
-11. [红果短剧谷歌版，版本号：7.4.7.68](https://www.52pojie.cn/thread-2142224-1-1.html)
-12. [柠檬刷题 — 本地离线题库软件](https://www.52pojie.cn/thread-2142863-1-1.html)
-13. [背单词APP V1.6 翻卡、跟读、听写、标记错词本](https://www.52pojie.cn/thread-2142050-1-1.html)
-14. [2000积分写的英语单词学习软件](https://www.52pojie.cn/thread-2143228-1-1.html)
+9. [VMware Workstation Pro 26H2 25993741 简体中文汉化版&简体中文语言包](https://www.52pojie.cn/thread-2143353-1-1.html)
+10. [2000积分写的英语单词学习软件](https://www.52pojie.cn/thread-2143228-1-1.html)
+11. [青蛙截图OCR v1.2.0 - 截图/标注/OCR/翻译/长截图/录屏，700KB 单文件](https://www.52pojie.cn/thread-2142529-1-1.html)
+12. [Windows更新暂停工具](https://www.52pojie.cn/thread-2142100-1-1.html)
+13. [红果短剧谷歌版，版本号：7.4.7.68](https://www.52pojie.cn/thread-2142224-1-1.html)
+14. [背单词APP V1.6 翻卡、跟读、听写、标记错词本](https://www.52pojie.cn/thread-2142050-1-1.html)
 15. [手机自动点击器 v2.2](https://www.52pojie.cn/thread-2142640-1-1.html)
 16. [千千静听 TTPlayer 5.7.9 社区绿色典藏版(2026.11.28)](https://www.52pojie.cn/thread-2142340-1-1.html)
 17. [电视TV软件TVBee助手 v1.0.0](https://www.52pojie.cn/thread-2142748-1-1.html)
