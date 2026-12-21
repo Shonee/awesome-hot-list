@@ -1,9 +1,10 @@
 # 第一财经热榜
 
-> 更新时间：2026-12-21 15:56:07
+> 更新时间：2026-12-22 01:56:04
 
 ## 首页头条
 
-1. [LPR平稳收官！2026全年“原地不动”，2027年会降吗？](https://www.yicai.com/news/103499161.html)
-2. [事关地方债、房地产、就业增收，韩文秀最新发声](https://www.yicai.com/news/103498300.html)
-3. [音乐剧《梦断花都》首度来华，演绎70余首流行金曲](https://www.yicai.com/news/103499160.html)
+1. [用户和DeepSeek聊天要花钱了？](https://www.yicai.com/news/103500267.html)
+2. [打破"上市即降价"，创新药首发价最高可稳6年](https://www.yicai.com/news/103500189.html)
+3. [从745只到46只： 2026年科技股翻倍行情的潮起潮落](https://www.yicai.com/news/103500092.html)
+4. [印度一口气拿下三大贸易协议，莫迪要拼出口了？](https://www.yicai.com/news/103500185.html)

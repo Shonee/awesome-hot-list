@@ -1,29 +1,29 @@
 # 博客园热榜
 
-> 更新时间：2026-12-21 15:55:59
+> 更新时间：2026-12-22 01:55:58
 
 ## 最新帖子
 
-1. [查资料、写代码、拍视频，这一套下来只花了 2 毛 5？](https://www.cnblogs.com/guoxiaoyu/p/24035864)
-2. [第7篇 验收试产：用数据说话](https://www.cnblogs.com/amone/p/24035862)
-3. [第十二章 Wokwi 仿真 ESP32 SPI SD 卡完整教程](https://www.cnblogs.com/phj007/p/24004106)
-4. [用 GPT-6.3 和 MiniMax H3 拍动画，离一个人的动画工作室还有多远？](https://www.cnblogs.com/mengrennwpu/p/24035099)
-5. [设计模式之组合模式（三分钟学会一个设计模式）](https://www.cnblogs.com/jilodream/p/24035048)
-6. [线缆选型与走线经验（0.5m breakout 实测可用）](https://www.cnblogs.com/kexxxfeng/p/24034680)
-7. [.NET 11 + C# 15 桌面端极限实测：抛弃 Avalonia 换用自研 AwAUI，包体 -58%、8 路 AI 并行内存 -82%、流式 CPU 腰斩！](https://www.cnblogs.com/token-ai/p/24034511)
-8. [CogniviumDB 架构设计概览](https://www.cnblogs.com/doiito/p/24034410)
-9. [专访 DSH Desktop & Agents Anywhere 作者王博升：休学创业，两款 AI 工具收获 4 万+ Star、200 万+ 次下载](https://www.cnblogs.com/Qiniu-developer/p/24034352)
-10. [[深度学习] 大模型学习12-Agent Skills入门与进阶.md](https://www.cnblogs.com/luohenyueji/p/24034165)
-11. [用两开两闭继电器实现 12 V 双电源自动切换](https://www.cnblogs.com/shine511/p/24033866)
-12. [524 条里只有 54 条写明了失效时间：剩下 470 条不能当没坏](https://www.cnblogs.com/choicesages/p/24033685)
-13. [构建开放式 Personal Agent：CowAgent 的开源架构实践](https://www.cnblogs.com/zhayujie/p/24033501/open-personal-agent)
-14. [Mac环境下ollama部署和体验](https://www.cnblogs.com/bolingcavalry/p/24031054)
-15. [uni-app 鸿蒙端手机号一键登录无卡挂死的定位与零权限前置判定方案](https://www.cnblogs.com/xyyt/p/24032922)
-16. [MQTT 订阅体系 | 共享订阅机制：一条消息最后落在谁手里](https://www.cnblogs.com/hugogoos/p/23988080)
-17. [索引的本质：让数据库少翻几页](https://www.cnblogs.com/codigger/p/24032343)
-18. [ARTS 1220：排序加双指针解三数之和、验证过的解析器仍有 bug 与 AI 基准分数不可轻信](https://www.cnblogs.com/leikooo/p/24032274)
-19. [【高阶语法篇10-面向对象与魔法方法】对象实例化全链路：`__new__` 与 `__init__` 的底层执行顺序](https://www.cnblogs.com/yinjia/p/24026769)
-20. [百度地图加载 GeoJSON 数据：GeoJSONLayer 一次显示点、线、面（JSAPI 4.0）](https://www.cnblogs.com/map-3d-vis/p/24031807)
+1. [表间联动：管理信息系统跨表数据变动的统一模型](https://www.cnblogs.com/rrooyy/p/24039798)
+2. [如何使用three.js/WebGL实现3D水处理数字孪生 之 工艺状态与管线流动效果](https://www.cnblogs.com/yeyunfei/p/23647059/threejs-webgl-3d-water-02)
+3. [大模型应用常见的问题和解决方案](https://www.cnblogs.com/iris-water/p/24039039)
+4. [引脚不够时别硬挤：从引脚冲突到选型、PCB、结构和联调](https://www.cnblogs.com/zw-awa/p/24028178)
+5. [C# .NET 周刊 ｜2026 年 10 月 1 期](https://www.cnblogs.com/InCerry/p/-/dotnet_week_26_10_1)
+6. [Agent 上下文优化千万别用 Observation Masking！](https://www.cnblogs.com/Ray-liang/p/24028052)
+7. [打开ELF：二进制程序从磁盘到内存之旅](https://www.cnblogs.com/zhaoweiwei/p/23933034/ParseELF)
+8. [C++ Concurrency In Action 学习笔记（中）](https://www.cnblogs.com/WBluuue/p/-/Cpp_Concurrency_In_Action_02)
+9. [Redis 实操与使用分析（十二）：故障排查手册（上）——慢、卡、超时](https://www.cnblogs.com/luo12828-foxmail/p/23940659)
+10. [查资料、写代码、拍视频，这一套下来只花了 2 毛 5？](https://www.cnblogs.com/guoxiaoyu/p/24035864)
+11. [第7篇 验收试产：用数据说话](https://www.cnblogs.com/amone/p/24035862)
+12. [第十二章 Wokwi 仿真 ESP32 SPI SD 卡完整教程](https://www.cnblogs.com/phj007/p/24004106)
+13. [用 GPT-6.3 和 MiniMax H3 拍动画，离一个人的动画工作室还有多远？](https://www.cnblogs.com/mengrennwpu/p/24035099)
+14. [设计模式之组合模式（三分钟学会一个设计模式）](https://www.cnblogs.com/jilodream/p/24035048)
+15. [线缆选型与走线经验（0.5m breakout 实测可用）](https://www.cnblogs.com/kexxxfeng/p/24034680)
+16. [.NET 11 + C# 15 桌面端极限实测：抛弃 Avalonia 换用自研 AwAUI，包体 -58%、8 路 AI 并行内存 -82%、流式 CPU 腰斩！](https://www.cnblogs.com/token-ai/p/24034511)
+17. [CogniviumDB 架构设计概览](https://www.cnblogs.com/doiito/p/24034410)
+18. [专访 DSH Desktop & Agents Anywhere 作者王博升：休学创业，两款 AI 工具收获 4 万+ Star、200 万+ 次下载](https://www.cnblogs.com/Qiniu-developer/p/24034352)
+19. [[深度学习] 大模型学习12-Agent Skills入门与进阶.md](https://www.cnblogs.com/luohenyueji/p/24034165)
+20. [用两开两闭继电器实现 12 V 双电源自动切换](https://www.cnblogs.com/shine511/p/24033866)
 
 ## 精华帖子
 
@@ -52,7 +52,7 @@
 
 1. [将 C# 纳入比较：Rattle 重造 Rust 之后，第三条路线的价值几何](https://www.cnblogs.com/shanyou/p/24026566)
 2. [为什么越来越多人用Orca？](https://www.cnblogs.com/12lisu/p/24028220)
-3. [【开源分享】DaenEnv：一站式管理开发环境，Java、MySQL/PostgreSQL/Redis、FTP/WebDAV、Nginx 建站及 HOST、Git 身份等](https://www.cnblogs.com/daen/p/24022770)
+3. [.NET 11 + C# 15 桌面端极限实测：抛弃 Avalonia 换用自研 AwAUI，包体 -58%、8 路 AI 并行内存 -82%、流式 CPU 腰斩！](https://www.cnblogs.com/token-ai/p/24034511)
 4. [一个开源免费的AI工具，让AI Agent 能访问全网 15+主流平台的数据！](https://www.cnblogs.com/jinjiangongzuoshi/p/24031727)
-5. [如何有效把控工作流引擎在AI落地时的功能可靠性](https://www.cnblogs.com/sleveen/p/24021924)
-6. [机器学习的第三课——Transformer架构](https://www.cnblogs.com/iris-water/p/24028569)
+5. [用 GPT-6.3 和 MiniMax H3 拍动画，离一个人的动画工作室还有多远？](https://www.cnblogs.com/mengrennwpu/p/24035099)
+6. [从零构建 MAUI 通用 H5 壳 (十)  认识 ESC/POS 和小票打印](https://www.cnblogs.com/densen2014/p/23922060)
