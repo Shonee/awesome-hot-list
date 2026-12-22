@@ -1,29 +1,29 @@
 # 博客园热榜
 
-> 更新时间：2026-12-22 01:55:58
+> 更新时间：2026-12-22 08:36:57
 
 ## 最新帖子
 
-1. [表间联动：管理信息系统跨表数据变动的统一模型](https://www.cnblogs.com/rrooyy/p/24039798)
-2. [如何使用three.js/WebGL实现3D水处理数字孪生 之 工艺状态与管线流动效果](https://www.cnblogs.com/yeyunfei/p/23647059/threejs-webgl-3d-water-02)
-3. [大模型应用常见的问题和解决方案](https://www.cnblogs.com/iris-water/p/24039039)
-4. [引脚不够时别硬挤：从引脚冲突到选型、PCB、结构和联调](https://www.cnblogs.com/zw-awa/p/24028178)
-5. [C# .NET 周刊 ｜2026 年 10 月 1 期](https://www.cnblogs.com/InCerry/p/-/dotnet_week_26_10_1)
-6. [Agent 上下文优化千万别用 Observation Masking！](https://www.cnblogs.com/Ray-liang/p/24028052)
-7. [打开ELF：二进制程序从磁盘到内存之旅](https://www.cnblogs.com/zhaoweiwei/p/23933034/ParseELF)
-8. [C++ Concurrency In Action 学习笔记（中）](https://www.cnblogs.com/WBluuue/p/-/Cpp_Concurrency_In_Action_02)
-9. [Redis 实操与使用分析（十二）：故障排查手册（上）——慢、卡、超时](https://www.cnblogs.com/luo12828-foxmail/p/23940659)
-10. [查资料、写代码、拍视频，这一套下来只花了 2 毛 5？](https://www.cnblogs.com/guoxiaoyu/p/24035864)
-11. [第7篇 验收试产：用数据说话](https://www.cnblogs.com/amone/p/24035862)
-12. [第十二章 Wokwi 仿真 ESP32 SPI SD 卡完整教程](https://www.cnblogs.com/phj007/p/24004106)
-13. [用 GPT-6.3 和 MiniMax H3 拍动画，离一个人的动画工作室还有多远？](https://www.cnblogs.com/mengrennwpu/p/24035099)
-14. [设计模式之组合模式（三分钟学会一个设计模式）](https://www.cnblogs.com/jilodream/p/24035048)
-15. [线缆选型与走线经验（0.5m breakout 实测可用）](https://www.cnblogs.com/kexxxfeng/p/24034680)
-16. [.NET 11 + C# 15 桌面端极限实测：抛弃 Avalonia 换用自研 AwAUI，包体 -58%、8 路 AI 并行内存 -82%、流式 CPU 腰斩！](https://www.cnblogs.com/token-ai/p/24034511)
-17. [CogniviumDB 架构设计概览](https://www.cnblogs.com/doiito/p/24034410)
-18. [专访 DSH Desktop & Agents Anywhere 作者王博升：休学创业，两款 AI 工具收获 4 万+ Star、200 万+ 次下载](https://www.cnblogs.com/Qiniu-developer/p/24034352)
-19. [[深度学习] 大模型学习12-Agent Skills入门与进阶.md](https://www.cnblogs.com/luohenyueji/p/24034165)
-20. [用两开两闭继电器实现 12 V 双电源自动切换](https://www.cnblogs.com/shine511/p/24033866)
+1. [RanScheduler：开箱即用 .NET 开源分布式定时任务调度引擎](https://www.cnblogs.com/xzion/p/24041743)
+2. [表间联动：管理信息系统跨表数据变动的统一模型](https://www.cnblogs.com/rrooyy/p/24039798)
+3. [如何使用three.js/WebGL实现3D水处理数字孪生 之 工艺状态与管线流动效果](https://www.cnblogs.com/yeyunfei/p/23647059/threejs-webgl-3d-water-02)
+4. [大模型应用常见的问题和解决方案](https://www.cnblogs.com/iris-water/p/24039039)
+5. [引脚不够时别硬挤：从引脚冲突到选型、PCB、结构和联调](https://www.cnblogs.com/zw-awa/p/24028178)
+6. [C# .NET 周刊 ｜2026 年 10 月 1 期](https://www.cnblogs.com/InCerry/p/-/dotnet_week_26_10_1)
+7. [Agent 上下文优化千万别用 Observation Masking！](https://www.cnblogs.com/Ray-liang/p/24028052)
+8. [打开ELF：二进制程序从磁盘到内存之旅](https://www.cnblogs.com/zhaoweiwei/p/23933034/ParseELF)
+9. [C++ Concurrency In Action 学习笔记（中）](https://www.cnblogs.com/WBluuue/p/-/Cpp_Concurrency_In_Action_02)
+10. [Redis 实操与使用分析（十二）：故障排查手册（上）——慢、卡、超时](https://www.cnblogs.com/luo12828-foxmail/p/23940659)
+11. [查资料、写代码、拍视频，这一套下来只花了 2 毛 5？](https://www.cnblogs.com/guoxiaoyu/p/24035864)
+12. [第7篇 验收试产：用数据说话](https://www.cnblogs.com/amone/p/24035862)
+13. [第十二章 Wokwi 仿真 ESP32 SPI SD 卡完整教程](https://www.cnblogs.com/phj007/p/24004106)
+14. [用 GPT-6.3 和 MiniMax H3 拍动画，离一个人的动画工作室还有多远？](https://www.cnblogs.com/mengrennwpu/p/24035099)
+15. [设计模式之组合模式（三分钟学会一个设计模式）](https://www.cnblogs.com/jilodream/p/24035048)
+16. [线缆选型与走线经验（0.5m breakout 实测可用）](https://www.cnblogs.com/kexxxfeng/p/24034680)
+17. [.NET 11 + C# 15 桌面端极限实测：抛弃 Avalonia 换用自研 AwAUI，包体 -58%、8 路 AI 并行内存 -82%、流式 CPU 腰斩！](https://www.cnblogs.com/token-ai/p/24034511)
+18. [CogniviumDB 架构设计概览](https://www.cnblogs.com/doiito/p/24034410)
+19. [专访 DSH Desktop & Agents Anywhere 作者王博升：休学创业，两款 AI 工具收获 4 万+ Star、200 万+ 次下载](https://www.cnblogs.com/Qiniu-developer/p/24034352)
+20. [[深度学习] 大模型学习12-Agent Skills入门与进阶.md](https://www.cnblogs.com/luohenyueji/p/24034165)
 
 ## 精华帖子
 

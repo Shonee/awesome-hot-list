@@ -1,6 +1,6 @@
 # 新浪热榜
 
-> 更新时间：2026-12-22 01:56:04
+> 更新时间：2026-12-22 08:37:04
 
 ## 新闻热榜
 
@@ -27,23 +27,23 @@
 
 ## 财经热榜
 
-1. [黄仁勋之女黄敏珊缓和行事风格 助力重塑父亲声誉](https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkermpw0290224.shtml)
-2. [尊界汽车发布召回补偿方案：赠送20000App积分、制动系统终身质保、2年整车零部件包修期延长](https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkerrvu0267659.shtml)
-3. [八国外长发表联合声明，伊朗回应→](https://finance.sina.com.cn/world/2026-12-19/doc-inkermpr0937986.shtml)
-4. [谷歌发布GeminiHelium，GeminiHelium高性能低成本](https://finance.sina.com.cn/stock/wbstock/2026-12-19/doc-inkermqu8853679.shtml)
-5. [江淮汽车道歉！召回25321辆尊界汽车，车主补偿方案公布](https://finance.sina.com.cn/roll/2026-12-19/doc-inkerrvq5513017.shtml)
-6. [人民日报：让尊界事件成为中国汽车向上的一个“支点”](https://finance.sina.com.cn/roll/2026-12-19/doc-inkerrwx8934154.shtml)
-7. [又一亿吨级油田，诞生！](https://finance.sina.com.cn/jjxw/2026-12-19/doc-inkerwcn5455353.shtml)
-8. [江淮汽车：经初步评估，召回车辆对公司当期经营业绩不产生重大影响](https://finance.sina.com.cn/jjxw/2026-12-19/doc-inkerrwx8911219.shtml)
-9. [特朗普：我们不生产芯片，芯片是中国制造的，确切来说是中国台湾](https://finance.sina.com.cn/7x24/2026-12-19/doc-inkerrvp0905271.shtml)
-10. [12月19日隔夜要闻：美股三连涨 油价震荡 特朗普召集贝森特和卢特尼克开会化解纷争](https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerffu5650493.shtml)
-11. [3根踏板支架断裂，25321辆尊界被召回，超150亿市值蒸发，江淮汽车昂贵的72天](https://finance.sina.com.cn/chanjing/2026-12-19/doc-inkesant8790684.shtml)
-12. [大反转: 一批“重资产”为何突然从美国涌回中国?](https://finance.sina.com.cn/roll/2026-12-19/doc-inkerfhw8946318.shtml)
-13. [机构大动作调仓！超500亿资金借ETF进场扫货，这个板块却逆势被抛售，ETF份额竟创近一年新低](https://finance.sina.com.cn/roll/2026-12-19/doc-inkerwcn5475196.shtml)
-14. [超强厄尔尼诺来袭，万亿美元损失谁“买单”](https://finance.sina.com.cn/money/future/fmnews/2026-12-19/doc-inkeshtf0815339.shtml)
-15. [12月19日收盘：三大指数均涨超1% Anthropic大涨超12%连续六日走高 即将纳入纳指100指数](https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerffu5608847.shtml)
-16. [三部门联合调查组发布“尊界V800事件”调查结果](https://finance.sina.com.cn/china/2026-12-19/doc-inkermps5600961.shtml)
-17. [证监会召开专家企业家座谈会，吴清：希望大家坚定发展信心](https://finance.sina.com.cn/wm/2026-12-19/doc-inkermpr0970217.shtml)
-18. [特朗普召集贝森特和卢特尼克开会化解纷争 称会议成果是“团结”](https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerffy0382888.shtml)
-19. [又一亿吨级油田诞生，位于重庆市境内](https://finance.sina.com.cn/wm/2026-12-19/doc-inkesant8823635.shtml)
-20. [日本发生8级或8级以上大地震概率提高，我领馆紧急提醒！](https://finance.sina.com.cn/wm/2026-12-19/doc-inkerwcs0243789.shtml)
+1. [全球基金押注“新印度” 寻找AI之外的增长机会](https://finance.sina.com.cn/world/2026-12-19/doc-inkermps5605406.shtml)
+2. [尊界V800刹车踏板支架断裂调查结果发布后，懂车帝测试负责人发声](https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkesami0794976.shtml)
+3. [甲骨文与OpenAI合作数据中心配套天然气管道延期三个月](https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkermpr0868213.shtml)
+4. [12月19日外盘头条：美国AI企业大幅削减股票回购 Anthropic总市值突破2万亿美元 美国CBO上调增长和通胀预期](https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerffu5620759.shtml)
+5. [北京人形正式推出“共生计划”，未来五年将投入30亿生态资源](https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkerrww2153522.shtml)
+6. [12月22日收盘：美股收高 三大指数四连涨 科技股延续涨势](https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkexwnk1020786.shtml)
+7. [劲牌明年周休2.5天并全员涨薪 踩中AI时代职场焦虑](https://finance.sina.com.cn/roll/2026-12-19/doc-inkerffy0380949.shtml)
+8. [美国国会预算办公室上调增长和通胀预期 料明年二季度利率升至4.5%](https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkequta9102215.shtml)
+9. [资本老手李厚文，“举牌”300096](https://finance.sina.com.cn/jjxw/2026-12-19/doc-inkerwcm0874920.shtml)
+10. [视频丨妄图为军国主义招魂 日本通过新版“安保三文件”引多方谴责](https://finance.sina.com.cn/world/2026-12-19/doc-inkermps5543049.shtml)
+11. [9天5板 ，龙头股暴涨！10万亿板块，迎多重利好](https://finance.sina.com.cn/stock/relnews/cn/2026-12-19/doc-inkermpw0290648.shtml)
+12. [美股网络安全ETF创下历史新高](https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkexmwf7494644.shtml)
+13. [亚马逊拟投资Vistra宾州核电项目](https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkermpr0923743.shtml)
+14. [谷歌推出Gemini Helium AI模型，可降低编程成本](https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkeqqiz1200285.shtml)
+15. [97岁李嘉诚突发大消息！巴拿马终收回港口，长和被割1778亿韭菜？](https://finance.sina.com.cn/roll/2026-12-19/doc-inkesami0822024.shtml)
+16. [特朗普：若美韩不能达成贸易协议 将撤出驻韩美军](https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerffy0367281.shtml)
+17. [SpaceX股票提前到账“特朗普账户”，马斯克承诺等额配捐且按月持续发放](https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkexmwf7523874.shtml)
+18. [美股“圣诞行情”越猛，美联储越可能在1月加息？高盛警告：1月初四大上涨支撑将同时退场](https://finance.sina.com.cn/world/2026-12-19/doc-inkesamk5438169.shtml)
+19. [年内90家企业终止A股IPO，央企也撤单](https://finance.sina.com.cn/wm/2026-12-19/doc-inkermps5555006.shtml)
+20. [从资金涌入到大举撤离 美国比特币现货ETF迈向首个净流出之年](https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkexmwn2919407.shtml)

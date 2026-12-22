@@ -1,6 +1,6 @@
 # GitHub热榜
 
-> 更新时间：2026-12-22 01:56:06
+> 更新时间：2026-12-22 08:37:06
 
 ## 每日趋势
 
@@ -50,11 +50,12 @@
 10. [plugins](https://github.com/cursor/plugins)
 11. [stitch-skills](https://github.com/google-labs-code/stitch-skills)
 12. [context-mode](https://github.com/mksglu/context-mode)
-13. [skills](https://github.com/anthropics/skills)
-14. [Skills](https://github.com/MengTo/Skills)
-15. [superpowers](https://github.com/obra/superpowers)
-16. [ladybird](https://github.com/LadybirdBrowser/ladybird)
-17. [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)
+13. [lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar)
+14. [skills](https://github.com/anthropics/skills)
+15. [Skills](https://github.com/MengTo/Skills)
+16. [superpowers](https://github.com/obra/superpowers)
+17. [ladybird](https://github.com/LadybirdBrowser/ladybird)
+18. [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)
 
 ## Java
 
