@@ -1,29 +1,29 @@
 # 博客园热榜
 
-> 更新时间：2026-12-22 23:00:08
+> 更新时间：2026-12-23 04:51:48
 
 ## 最新帖子
 
-1. [自己给自己升级：双分区、向量表搬家，和从 Bootloader 跳进 App](https://www.cnblogs.com/zw-awa/p/24049862)
-2. [基于 STM32F411 的智能手表](https://www.cnblogs.com/syhnf/p/23972075)
-3. [如何使用three.js/WebGL实现3D智慧水务 之 泵组阀门与管段定位](https://www.cnblogs.com/yeyunfei/p/23647058/threejs-webgl-3d-water-01)
-4. [看懂 PCA 降维：把三维点云压成一条线](https://www.cnblogs.com/wang_yb/p/24049171)
-5. [20261222_DAY22_01_Redis 入门](https://www.cnblogs.com/SRE-0316-lph/p/24048234)
-6. [Redis进阶学习（五）—— 集群 Cluster](https://www.cnblogs.com/mengyingblog/p/24046715)
-7. [十几行代码跑起第一张百度地图：JSAPI 4.0 上手记录](https://www.cnblogs.com/beyondma/p/24046265)
-8. [设计模式之迭代器模式（三分钟学会一个设计模式）](https://www.cnblogs.com/jilodream/p/24045872)
-9. [达梦实时主备：DML 提交链路的正常机理与瓶颈全景](https://www.cnblogs.com/wang-xiaohui/p/24045689)
-10. [AI 会写代码之后，程序员该学什么？](https://www.cnblogs.com/codigger/p/24045116)
-11. [Precision as a Scaling Axis: What 1,536-Step Decodes on Qwen2.5 Actually Show](https://www.cnblogs.com/zhixingr/p/24045046)
-12. [client-go初级篇，从操作kubernetes到编写单元测试](https://www.cnblogs.com/bolingcavalry/p/24039441)
-13. [【高阶语法篇11-面向对象与魔法方法】动态属性拦截：`__getattr__` 与 `__setattr__` 的巧妙应用](https://www.cnblogs.com/yinjia/p/24032091)
-14. [统计学习方法 第一部分](https://www.cnblogs.com/kingreatwill/p/24044123)
-15. [RK3568 U-Boot 保存环境变量出现 Saving Environment to nowhere 问题](https://www.cnblogs.com/wpure/p/24044058)
-16. [MQTT 订阅体系 | 订阅选项四维与标识符：订阅成功，消息却不对](https://www.cnblogs.com/hugogoos/p/24001337)
-17. [轻量化纯Go Agent引擎-开发原生AI应用的利器](https://www.cnblogs.com/Ray-liang/p/24028072)
-18. [2026年 AI Coding最佳实践](https://www.cnblogs.com/12lisu/p/24043152)
-19. [AI 智能体开发从零到企业实战（第 06 篇）：Transformer 与 Attention：大语言模型是如何理解一句话的？](https://www.cnblogs.com/sun-10387834/p/24006362)
-20. [0.3 Linux 命令行急救包](https://www.cnblogs.com/lddzwxy/p/24042795)
+1. [.NET WebAssembly 应用程序没有后端，要怎么接 OAuth2？](https://www.cnblogs.com/jeff-tsai/p/24051278/polhem-oauth2-wasm)
+2. [自己给自己升级：双分区、向量表搬家，和从 Bootloader 跳进 App](https://www.cnblogs.com/zw-awa/p/24049862)
+3. [基于 STM32F411 的智能手表](https://www.cnblogs.com/syhnf/p/23972075)
+4. [如何使用three.js/WebGL实现3D智慧水务 之 泵组阀门与管段定位](https://www.cnblogs.com/yeyunfei/p/23647058/threejs-webgl-3d-water-01)
+5. [看懂 PCA 降维：把三维点云压成一条线](https://www.cnblogs.com/wang_yb/p/24049171)
+6. [20261222_DAY22_01_Redis 入门](https://www.cnblogs.com/SRE-0316-lph/p/24048234)
+7. [Redis进阶学习（五）—— 集群 Cluster](https://www.cnblogs.com/mengyingblog/p/24046715)
+8. [十几行代码跑起第一张百度地图：JSAPI 4.0 上手记录](https://www.cnblogs.com/beyondma/p/24046265)
+9. [设计模式之迭代器模式（三分钟学会一个设计模式）](https://www.cnblogs.com/jilodream/p/24045872)
+10. [达梦实时主备：DML 提交链路的正常机理与瓶颈全景](https://www.cnblogs.com/wang-xiaohui/p/24045689)
+11. [AI 会写代码之后，程序员该学什么？](https://www.cnblogs.com/codigger/p/24045116)
+12. [Precision as a Scaling Axis: What 1,536-Step Decodes on Qwen2.5 Actually Show](https://www.cnblogs.com/zhixingr/p/24045046)
+13. [client-go初级篇，从操作kubernetes到编写单元测试](https://www.cnblogs.com/bolingcavalry/p/24039441)
+14. [【高阶语法篇11-面向对象与魔法方法】动态属性拦截：`__getattr__` 与 `__setattr__` 的巧妙应用](https://www.cnblogs.com/yinjia/p/24032091)
+15. [统计学习方法 第一部分](https://www.cnblogs.com/kingreatwill/p/24044123)
+16. [RK3568 U-Boot 保存环境变量出现 Saving Environment to nowhere 问题](https://www.cnblogs.com/wpure/p/24044058)
+17. [MQTT 订阅体系 | 订阅选项四维与标识符：订阅成功，消息却不对](https://www.cnblogs.com/hugogoos/p/24001337)
+18. [轻量化纯Go Agent引擎-开发原生AI应用的利器](https://www.cnblogs.com/Ray-liang/p/24028072)
+19. [2026年 AI Coding最佳实践](https://www.cnblogs.com/12lisu/p/24043152)
+20. [AI 智能体开发从零到企业实战（第 06 篇）：Transformer 与 Attention：大语言模型是如何理解一句话的？](https://www.cnblogs.com/sun-10387834/p/24006362)
 
 ## 精华帖子
 

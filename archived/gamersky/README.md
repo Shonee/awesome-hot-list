@@ -1,6 +1,6 @@
 # 游民星空热榜
 
-> 更新时间：2026-12-22 23:00:21
+> 更新时间：2026-12-23 04:51:54
 
 ## 热点资讯排行
 
@@ -13,9 +13,9 @@
 7. [又一国宣布禁售给他爱6！因成人内容遭封禁](https://www.gamersky.com/news/202612/2275341.shtml)
 8. [曝《最终幻想10》正全面重制！采用FF7重生战斗引擎](https://www.gamersky.com/news/202612/2276159.shtml)
 9. [内存价格突然跳水！二手价腰斩 华强北商家忙出货](https://www.gamersky.com/hardware/202612/2275085.shtml)
-10. [《给他爱6》线上模式曝光！付费内容 游戏模式等泄露](https://www.gamersky.com/news/202612/2275354.shtml)
-11. [北京爆火“给他爱6”风加油站招牌被拆 众多玩家打卡](https://www.gamersky.com/news/202612/2276732.shtml)
+10. [北京爆火“给他爱6”风加油站招牌被拆 众多玩家打卡](https://www.gamersky.com/news/202612/2276732.shtml)
+11. [《给他爱6》线上模式曝光！付费内容 游戏模式等泄露](https://www.gamersky.com/news/202612/2275354.shtml)
 12. [《给他爱6》又现服装漏洞！](https://www.gamersky.com/news/202612/2275241.shtml)
-13. [显卡降价有盼头！5090到货量暴增10倍:5070Ti回原价](https://www.gamersky.com/hardware/202612/2275984.shtml)
-14. [PS5液金两年半后现状曝光！拆机发现黑斑和结壳](https://www.gamersky.com/news/202612/2275139.shtml)
-15. [仅花6千多元拿下5090顶配游戏本！售后退款变捡漏](https://www.gamersky.com/hardware/202612/2275106.shtml)
+13. [国产新作官宣定档1月8日！神鬼妖仙 新预告曝光](https://www.gamersky.com/news/202612/2276991.shtml)
+14. [显卡降价有盼头！5090到货量暴增10倍:5070Ti回原价](https://www.gamersky.com/hardware/202612/2275984.shtml)
+15. [PS5液金两年半后现状曝光！拆机发现黑斑和结壳](https://www.gamersky.com/news/202612/2275139.shtml)
