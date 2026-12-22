@@ -1,24 +1,26 @@
 # GitHub热榜
 
-> 更新时间：2026-12-22 08:37:06
+> 更新时间：2026-12-22 15:05:10
 
 ## 每日趋势
 
-1. [cinetic](https://github.com/Leonxlnx/cinetic)
-2. [GNM](https://github.com/google/GNM)
-3. [OpenHack](https://github.com/openhackai/OpenHack)
-4. [VoiceStudio](https://github.com/debpalash/VoiceStudio)
-5. [anarlog](https://github.com/fastrepl/anarlog)
-6. [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
-7. [garak](https://github.com/NVIDIA/garak)
-8. [skills](https://github.com/scenario-labs/skills)
-9. [ECC](https://github.com/affaan-m/ECC)
-10. [jcode](https://github.com/1jehuang/jcode)
-11. [techo5](https://github.com/HuskerMinion/techo5)
-12. [knolo-core](https://github.com/HiveForensics-AI/knolo-core)
-13. [3FS](https://github.com/deepseek-ai/3FS)
-14. [daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis)
-15. [Skills](https://github.com/MengTo/Skills)
+1. [agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
+2. [cinetic](https://github.com/Leonxlnx/cinetic)
+3. [GNM](https://github.com/google/GNM)
+4. [OpenHack](https://github.com/openhackai/OpenHack)
+5. [VoiceStudio](https://github.com/debpalash/VoiceStudio)
+6. [anarlog](https://github.com/fastrepl/anarlog)
+7. [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
+8. [garak](https://github.com/NVIDIA/garak)
+9. [skills](https://github.com/scenario-labs/skills)
+10. [ECC](https://github.com/affaan-m/ECC)
+11. [jcode](https://github.com/1jehuang/jcode)
+12. [techo5](https://github.com/HuskerMinion/techo5)
+13. [knolo-core](https://github.com/HiveForensics-AI/knolo-core)
+14. [rune](https://github.com/anomalyco/rune)
+15. [3FS](https://github.com/deepseek-ai/3FS)
+16. [daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis)
+17. [Skills](https://github.com/MengTo/Skills)
 
 ## 每周趋势
 
@@ -88,16 +90,17 @@
 4. [Kronos](https://github.com/shiyu-coder/Kronos)
 5. [hexstrike-ai](https://github.com/0x4m4/hexstrike-ai)
 6. [openpilot](https://github.com/commaai/openpilot)
-7. [future-agi](https://github.com/future-agi/future-agi)
-8. [reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)
-9. [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
-10. [Wan2.2](https://github.com/Wan-Video/Wan2.2)
-11. [LangBot](https://github.com/langbot-app/LangBot)
-12. [agents](https://github.com/wshobson/agents)
-13. [experiential](https://github.com/experientiallabs/experiential)
-14. [icm-architect](https://github.com/RinDig/icm-architect)
-15. [skills](https://github.com/openai/skills)
-16. [harness2](https://github.com/google-research/harness2)
+7. [agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
+8. [future-agi](https://github.com/future-agi/future-agi)
+9. [reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)
+10. [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
+11. [Wan2.2](https://github.com/Wan-Video/Wan2.2)
+12. [LangBot](https://github.com/langbot-app/LangBot)
+13. [agents](https://github.com/wshobson/agents)
+14. [experiential](https://github.com/experientiallabs/experiential)
+15. [icm-architect](https://github.com/RinDig/icm-architect)
+16. [skills](https://github.com/openai/skills)
+17. [harness2](https://github.com/google-research/harness2)
 
 ## Go
 

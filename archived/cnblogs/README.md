@@ -1,29 +1,29 @@
 # 博客园热榜
 
-> 更新时间：2026-12-22 08:36:57
+> 更新时间：2026-12-22 15:05:05
 
 ## 最新帖子
 
-1. [RanScheduler：开箱即用 .NET 开源分布式定时任务调度引擎](https://www.cnblogs.com/xzion/p/24041743)
-2. [表间联动：管理信息系统跨表数据变动的统一模型](https://www.cnblogs.com/rrooyy/p/24039798)
-3. [如何使用three.js/WebGL实现3D水处理数字孪生 之 工艺状态与管线流动效果](https://www.cnblogs.com/yeyunfei/p/23647059/threejs-webgl-3d-water-02)
-4. [大模型应用常见的问题和解决方案](https://www.cnblogs.com/iris-water/p/24039039)
-5. [引脚不够时别硬挤：从引脚冲突到选型、PCB、结构和联调](https://www.cnblogs.com/zw-awa/p/24028178)
-6. [C# .NET 周刊 ｜2026 年 10 月 1 期](https://www.cnblogs.com/InCerry/p/-/dotnet_week_26_10_1)
-7. [Agent 上下文优化千万别用 Observation Masking！](https://www.cnblogs.com/Ray-liang/p/24028052)
-8. [打开ELF：二进制程序从磁盘到内存之旅](https://www.cnblogs.com/zhaoweiwei/p/23933034/ParseELF)
-9. [C++ Concurrency In Action 学习笔记（中）](https://www.cnblogs.com/WBluuue/p/-/Cpp_Concurrency_In_Action_02)
-10. [Redis 实操与使用分析（十二）：故障排查手册（上）——慢、卡、超时](https://www.cnblogs.com/luo12828-foxmail/p/23940659)
-11. [查资料、写代码、拍视频，这一套下来只花了 2 毛 5？](https://www.cnblogs.com/guoxiaoyu/p/24035864)
-12. [第7篇 验收试产：用数据说话](https://www.cnblogs.com/amone/p/24035862)
-13. [第十二章 Wokwi 仿真 ESP32 SPI SD 卡完整教程](https://www.cnblogs.com/phj007/p/24004106)
-14. [用 GPT-6.3 和 MiniMax H3 拍动画，离一个人的动画工作室还有多远？](https://www.cnblogs.com/mengrennwpu/p/24035099)
-15. [设计模式之组合模式（三分钟学会一个设计模式）](https://www.cnblogs.com/jilodream/p/24035048)
-16. [线缆选型与走线经验（0.5m breakout 实测可用）](https://www.cnblogs.com/kexxxfeng/p/24034680)
-17. [.NET 11 + C# 15 桌面端极限实测：抛弃 Avalonia 换用自研 AwAUI，包体 -58%、8 路 AI 并行内存 -82%、流式 CPU 腰斩！](https://www.cnblogs.com/token-ai/p/24034511)
-18. [CogniviumDB 架构设计概览](https://www.cnblogs.com/doiito/p/24034410)
-19. [专访 DSH Desktop & Agents Anywhere 作者王博升：休学创业，两款 AI 工具收获 4 万+ Star、200 万+ 次下载](https://www.cnblogs.com/Qiniu-developer/p/24034352)
-20. [[深度学习] 大模型学习12-Agent Skills入门与进阶.md](https://www.cnblogs.com/luohenyueji/p/24034165)
+1. [设计模式之迭代器模式（三分钟学会一个设计模式）](https://www.cnblogs.com/jilodream/p/24045872)
+2. [达梦实时主备：DML 提交链路的正常机理与瓶颈全景](https://www.cnblogs.com/wang-xiaohui/p/24045689)
+3. [开关霍尔和线性霍尔的区别](https://www.cnblogs.com/shine511/p/24045424)
+4. [AI 会写代码之后，程序员该学什么？](https://www.cnblogs.com/codigger/p/24045116)
+5. [Precision as a Scaling Axis: What 1,536-Step Decodes on Qwen2.5 Actually Show](https://www.cnblogs.com/zhixingr/p/24045046)
+6. [client-go初级篇，从操作kubernetes到编写单元测试](https://www.cnblogs.com/bolingcavalry/p/24039441)
+7. [【高阶语法篇11-面向对象与魔法方法】动态属性拦截：`__getattr__` 与 `__setattr__` 的巧妙应用](https://www.cnblogs.com/yinjia/p/24032091)
+8. [统计学习方法 第一部分](https://www.cnblogs.com/kingreatwill/p/24044123)
+9. [RK3568 U-Boot 保存环境变量出现 Saving Environment to nowhere 问题](https://www.cnblogs.com/wpure/p/24044058)
+10. [MQTT 订阅体系 | 订阅选项四维与标识符：订阅成功，消息却不对](https://www.cnblogs.com/hugogoos/p/24001337)
+11. [轻量化纯Go Agent引擎-开发原生AI应用的利器](https://www.cnblogs.com/Ray-liang/p/24028072)
+12. [2026年 AI Coding最佳实践](https://www.cnblogs.com/12lisu/p/24043152)
+13. [AI 智能体开发从零到企业实战（第 06 篇）：Transformer 与 Attention：大语言模型是如何理解一句话的？](https://www.cnblogs.com/sun-10387834/p/24006362)
+14. [0.3 Linux 命令行急救包](https://www.cnblogs.com/lddzwxy/p/24042795)
+15. [Python 实现 Word 邮件合并，批量生成文档](https://www.cnblogs.com/jazz-z/p/24042696)
+16. [Uncle Bob 谈 AI 时代的软件工程：虽然不再逐行看代码，但基本功没过时](https://www.cnblogs.com/leikooo/p/24042528)
+17. [百度地图加载自己的瓦片：XYZ、TMS、WMS、WMTS 图层（JSAPI 4.0）](https://www.cnblogs.com/map-3d-vis/p/24042326)
+18. [还在手点鼠标？PyAutoGUI 让 Python 替你干活，PC端自动化一篇跑通！](https://www.cnblogs.com/jinjiangongzuoshi/p/24042316)
+19. [RanScheduler：开箱即用 .NET 开源分布式定时任务调度引擎](https://www.cnblogs.com/xzion/p/24041743)
+20. [表间联动：管理信息系统跨表数据变动的统一模型](https://www.cnblogs.com/rrooyy/p/24039798)
 
 ## 精华帖子
 
@@ -50,9 +50,9 @@
 
 ## 48 小时阅读排行
 
-1. [将 C# 纳入比较：Rattle 重造 Rust 之后，第三条路线的价值几何](https://www.cnblogs.com/shanyou/p/24026566)
-2. [为什么越来越多人用Orca？](https://www.cnblogs.com/12lisu/p/24028220)
-3. [.NET 11 + C# 15 桌面端极限实测：抛弃 Avalonia 换用自研 AwAUI，包体 -58%、8 路 AI 并行内存 -82%、流式 CPU 腰斩！](https://www.cnblogs.com/token-ai/p/24034511)
-4. [一个开源免费的AI工具，让AI Agent 能访问全网 15+主流平台的数据！](https://www.cnblogs.com/jinjiangongzuoshi/p/24031727)
-5. [用 GPT-6.3 和 MiniMax H3 拍动画，离一个人的动画工作室还有多远？](https://www.cnblogs.com/mengrennwpu/p/24035099)
-6. [从零构建 MAUI 通用 H5 壳 (十)  认识 ESC/POS 和小票打印](https://www.cnblogs.com/densen2014/p/23922060)
+1. [为什么越来越多人用Orca？](https://www.cnblogs.com/12lisu/p/24028220)
+2. [.NET 11 + C# 15 桌面端极限实测：抛弃 Avalonia 换用自研 AwAUI，包体 -58%、8 路 AI 并行内存 -82%、流式 CPU 腰斩！](https://www.cnblogs.com/token-ai/p/24034511)
+3. [一个开源免费的AI工具，让AI Agent 能访问全网 15+主流平台的数据！](https://www.cnblogs.com/jinjiangongzuoshi/p/24031727)
+4. [用 GPT-6.3 和 MiniMax H3 拍动画，离一个人的动画工作室还有多远？](https://www.cnblogs.com/mengrennwpu/p/24035099)
+5. [C# .NET 周刊 ｜2026 年 10 月 1 期](https://www.cnblogs.com/InCerry/p/-/dotnet_week_26_10_1)
+6. [查资料、写代码、拍视频，这一套下来只花了 2 毛 5？](https://www.cnblogs.com/guoxiaoyu/p/24035864)

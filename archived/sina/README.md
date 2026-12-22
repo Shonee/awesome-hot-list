@@ -1,6 +1,6 @@
 # 新浪热榜
 
-> 更新时间：2026-12-22 08:37:04
+> 更新时间：2026-12-22 15:05:09
 
 ## 新闻热榜
 
@@ -27,23 +27,23 @@
 
 ## 财经热榜
 
-1. [全球基金押注“新印度” 寻找AI之外的增长机会](https://finance.sina.com.cn/world/2026-12-19/doc-inkermps5605406.shtml)
-2. [尊界V800刹车踏板支架断裂调查结果发布后，懂车帝测试负责人发声](https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkesami0794976.shtml)
-3. [甲骨文与OpenAI合作数据中心配套天然气管道延期三个月](https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkermpr0868213.shtml)
-4. [12月19日外盘头条：美国AI企业大幅削减股票回购 Anthropic总市值突破2万亿美元 美国CBO上调增长和通胀预期](https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerffu5620759.shtml)
-5. [北京人形正式推出“共生计划”，未来五年将投入30亿生态资源](https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkerrww2153522.shtml)
-6. [12月22日收盘：美股收高 三大指数四连涨 科技股延续涨势](https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkexwnk1020786.shtml)
-7. [劲牌明年周休2.5天并全员涨薪 踩中AI时代职场焦虑](https://finance.sina.com.cn/roll/2026-12-19/doc-inkerffy0380949.shtml)
-8. [美国国会预算办公室上调增长和通胀预期 料明年二季度利率升至4.5%](https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkequta9102215.shtml)
-9. [资本老手李厚文，“举牌”300096](https://finance.sina.com.cn/jjxw/2026-12-19/doc-inkerwcm0874920.shtml)
-10. [视频丨妄图为军国主义招魂 日本通过新版“安保三文件”引多方谴责](https://finance.sina.com.cn/world/2026-12-19/doc-inkermps5543049.shtml)
-11. [9天5板 ，龙头股暴涨！10万亿板块，迎多重利好](https://finance.sina.com.cn/stock/relnews/cn/2026-12-19/doc-inkermpw0290648.shtml)
-12. [美股网络安全ETF创下历史新高](https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkexmwf7494644.shtml)
-13. [亚马逊拟投资Vistra宾州核电项目](https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkermpr0923743.shtml)
-14. [谷歌推出Gemini Helium AI模型，可降低编程成本](https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkeqqiz1200285.shtml)
-15. [97岁李嘉诚突发大消息！巴拿马终收回港口，长和被割1778亿韭菜？](https://finance.sina.com.cn/roll/2026-12-19/doc-inkesami0822024.shtml)
-16. [特朗普：若美韩不能达成贸易协议 将撤出驻韩美军](https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerffy0367281.shtml)
-17. [SpaceX股票提前到账“特朗普账户”，马斯克承诺等额配捐且按月持续发放](https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkexmwf7523874.shtml)
-18. [美股“圣诞行情”越猛，美联储越可能在1月加息？高盛警告：1月初四大上涨支撑将同时退场](https://finance.sina.com.cn/world/2026-12-19/doc-inkesamk5438169.shtml)
-19. [年内90家企业终止A股IPO，央企也撤单](https://finance.sina.com.cn/wm/2026-12-19/doc-inkermps5555006.shtml)
-20. [从资金涌入到大举撤离 美国比特币现货ETF迈向首个净流出之年](https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkexmwn2919407.shtml)
+1. [比亚迪拿下丰田！王传福再开一枪，杀入日本汽车腹地](https://finance.sina.com.cn/stock/auto/2026-12-22/doc-inkeyaue2691818.shtml)
+2. [中签率较高！又一龙头，今日申购](https://finance.sina.com.cn/roll/2026-12-22/doc-inkeyatx7320980.shtml)
+3. [操盘必读：影响股市利好或利空消息_2026年12月22日_财经新闻](https://finance.sina.com.cn/stock/cpbd/2026-12-22/doc-inkeyaue2701319.shtml)
+4. [“史上最严对华禁令”是纸老虎](https://finance.sina.com.cn/roll/2026-12-22/doc-inkeyauh0939497.shtml)
+5. [如何看待LPR连续19个月“按兵不动”](https://finance.sina.com.cn/roll/2026-12-22/doc-inkexsen1089680.shtml)
+6. [副局级高管姜某，泄露内幕消息“当女儿嫁妆”，准女婿花470万突击买股票赚10万……二人已入狱](https://finance.sina.com.cn/jjxw/2026-12-22/doc-inkeyaue2707017.shtml)
+7. [清晨！黄仁勋突然发声！就公司动荡道歉 承诺重新赢回员工信任](https://finance.sina.com.cn/stock/roll/2026-12-22/doc-inkeyatx7313556.shtml)
+8. [2027年宏观政策如何发力？专家建言加力扩内需、稳就业](https://finance.sina.com.cn/roll/2026-12-22/doc-inkeyatx7291279.shtml)
+9. [英伟达CEO黄仁勋发布年末致员工信：确保人工智能的开放与安全](https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkeyaue2701782.shtml)
+10. [财经早报丨证监会：依法严打利用AI非法荐股！多家券商疑遭黑客入侵，香港证监会紧急发函丨2026年12月22日](https://finance.sina.com.cn/stock/y/2026-12-22/doc-inkeyaue2701355.shtml)
+11. [中信建投：跨年行情，会如期而至吗？](https://finance.sina.com.cn/stock/marketresearch/2026-12-22/doc-inkeyaua8394080.shtml)
+12. [澳大利亚高官开中国电动汽车，有人找茬](https://finance.sina.com.cn/roll/2026-12-22/doc-inkeyatx7282998.shtml)
+13. [塞尔维亚，山雨欲来风满楼](https://finance.sina.com.cn/wm/2026-12-22/doc-inkeyaue2702639.shtml)
+14. [OpenAI发布GPT-Ada：能设计芯片、写软件，还能控制机器人](https://finance.sina.com.cn/roll/2026-12-22/doc-inkeyatx7270788.shtml)
+15. [四大证券报头版头条内容精华摘要_2026年12月22日_财经新闻](https://finance.sina.com.cn/stock/y/2026-12-22/doc-inkeyauh0985465.shtml)
+16. [股海导航_2026年12月22日_沪深股市公告与交易提示](https://finance.sina.com.cn/stock/s/2026-12-22/doc-inkeyaua8364565.shtml)
+17. [A股昔日地产一哥，面临退市风险](https://finance.sina.com.cn/roll/2026-12-22/doc-inkeyauh1001441.shtml)
+18. [多家*ST公司触发交易类退市](https://finance.sina.com.cn/stock/relnews/cn/2026-12-22/doc-inkexsec7432722.shtml)
+19. [首提“稳市机制”：如何通过制度创新稳住市场预期？｜落实会议部署 问答中国经济](https://finance.sina.com.cn/roll/2026-12-22/doc-inkeyaua8369268.shtml)
+20. [一批重要国家标准发布 涉及高新技术、百姓生活等领域](https://finance.sina.com.cn/stock/roll/2026-12-22/doc-inkeyatx7320075.shtml)
