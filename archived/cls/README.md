@@ -1,19 +1,19 @@
 # 财联社热榜
 
-> 更新时间：2026-12-22 15:05:09
+> 更新时间：2026-12-22 23:00:21
 
 ## 热门文章
 
-1. [【早报】马斯克送股到账，920万儿童账户获SpaceX股票；Anthropic入指首日重挫；佰维存储被科创50ETF华夏举牌](https://www.cls.cn/detail/2568332)
-2. [就在AI安全争议风口？OpenAI与 Anthropic同日密集发布新模型！](https://www.cls.cn/detail/2568356)
-3. [ETF连续举牌创造历史，又8家上市公司被动增持到举牌](https://www.cls.cn/detail/2568445)
-4. [OpenAI攻破英伟达“软件护城河”，GPU竞争逻辑变了？](https://www.cls.cn/detail/2568608)
-5. [商务部回应美国会审议通过《2026年出口管制现代化法案》：如美方一意孤行 中方必将坚决采取措施予以反制](https://www.cls.cn/detail/2568695)
-6. [机器人“脑力”再加强！OpenAI推出GPT-Ada  多项测试跑赢旗舰模型Astra](https://www.cls.cn/detail/2568489)
-7. [全球1/4经济增长系于AI！安联拉响警报：“明斯基时钟”已临近午夜？](https://www.cls.cn/detail/2568555)
-8. [12月22日投资避雷针：10天5板人气股因年报虚假记载 股票将被实施ST](https://www.cls.cn/detail/2568367)
-9. [【数读IPO】国内显示用智能控制卡龙头，今日申购](https://www.cls.cn/detail/2568331)
-10. [SpaceX星舰尝试一塔双捕 美国堪萨斯州因网络攻击进入紧急状态 | 环球市场](https://www.cls.cn/detail/2568334)
-11. [官宣一年后终落地！小鹏Robotaxi面向公众开放 行业2028年或迎盈亏平衡窗口](https://www.cls.cn/detail/2568747)
-12. [AI交易明年崩盘？策略师：三重风险“压顶”，标普500恐暴跌30%、科技股50%！](https://www.cls.cn/detail/2568546)
-13. [回望2026美股震撼时刻：AI牛市迎大考 标普头号牛股花落生物医药赛道](https://www.cls.cn/detail/2568335)
+1. [美芯片出口管制是否影响中美贸易“休战”协议？外交部回应](https://www.cls.cn/detail/2568921)
+2. [AI需求降温？英伟达基板核心供应商：2035年的产能都快订满了](https://www.cls.cn/detail/2569213)
+3. [“国模国芯”协同又添一例 EDA要从工具进化为智能体？](https://www.cls.cn/detail/2568927)
+4. [【焦点复盘】科创50四连阴创月内新低，全市场超4400股飘绿，网络安全概念大面积退潮](https://www.cls.cn/detail/2569104)
+5. [美股连涨势头被强行打断 AI产业链个股领跌 | 今夜看点](https://www.cls.cn/detail/2569423)
+6. [美国会通过芯片管制法案后 阿斯麦：暂不影响公司运营 恐加剧全球芯片短缺](https://www.cls.cn/detail/2569039)
+7. [【每日收评】双创指数均放量跌超3%，大消费、银行等防御板块逆势活跃，算力硬件股集体重挫](https://www.cls.cn/detail/2569034)
+8. [一图看懂｜近20只超低价股，生死倒计时](https://www.cls.cn/detail/2569181)
+9. [AI拉大券商差距，证券业IT建设迎来十大变化](https://www.cls.cn/detail/2569172)
+10. [港股年度盘点｜超4000亿港元IPO盛宴 藏两大结构性变化](https://www.cls.cn/detail/2568804)
+11. [郑钦文家办，出手投资AI](https://www.cls.cn/detail/2569238)
+12. [东京房价创21年来最大跌幅](https://www.cls.cn/detail/2569038)
+13. [京东注资追觅为其纾困 海外业务或成关键看点](https://www.cls.cn/detail/2569353)
