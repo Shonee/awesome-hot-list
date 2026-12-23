@@ -1,6 +1,6 @@
 # GitHub热榜
 
-> 更新时间：2026-12-23 15:52:32
+> 更新时间：2026-12-23 23:48:56
 
 ## 每日趋势
 
@@ -121,16 +121,15 @@
 9. [dagu](https://github.com/dagucloud/dagu)
 10. [ttt](https://github.com/eugenioenko/ttt)
 11. [helix-foundry](https://github.com/HelixDB/helix-foundry)
-12. [workbuddy2api-panel](https://github.com/misakano7545/workbuddy2api-panel)
-13. [Pentest-Swarm-AI](https://github.com/Armur-Ai/Pentest-Swarm-AI)
-14. [meshery](https://github.com/meshery/meshery)
-15. [pocket-id](https://github.com/pocket-id/pocket-id)
-16. [milvus](https://github.com/milvus-io/milvus)
-17. [traefik](https://github.com/traefik/traefik)
-18. [semantic-router](https://github.com/vllm-project/semantic-router)
-19. [Ydisks-Xianyu-Helper](https://github.com/Christ9038/Ydisks-Xianyu-Helper)
-20. [external-secrets](https://github.com/external-secrets/external-secrets)
-21. [libredesk](https://github.com/abhinavxd/libredesk)
+12. [Pentest-Swarm-AI](https://github.com/Armur-Ai/Pentest-Swarm-AI)
+13. [meshery](https://github.com/meshery/meshery)
+14. [pocket-id](https://github.com/pocket-id/pocket-id)
+15. [milvus](https://github.com/milvus-io/milvus)
+16. [traefik](https://github.com/traefik/traefik)
+17. [semantic-router](https://github.com/vllm-project/semantic-router)
+18. [Ydisks-Xianyu-Helper](https://github.com/Christ9038/Ydisks-Xianyu-Helper)
+19. [external-secrets](https://github.com/external-secrets/external-secrets)
+20. [libredesk](https://github.com/abhinavxd/libredesk)
 
 ## HTML
 

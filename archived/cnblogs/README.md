@@ -1,29 +1,29 @@
 # 博客园热榜
 
-> 更新时间：2026-12-23 15:52:25
+> 更新时间：2026-12-23 23:48:50
 
 ## 最新帖子
 
-1. [【高阶语法篇12-面向对象与魔法方法】`__slots__` 内存优化：一个类的对象从 200 字节砍到 64 字节，代价是什么](https://www.cnblogs.com/yinjia/p/24026813)
-2. [极简拼音输入法 开发纪实之一 了解 TSF API](https://www.cnblogs.com/hyb1/p/24057362)
-3. [第8篇 运维优化：让产线持续赚钱](https://www.cnblogs.com/amone/p/24057189)
-4. [综述的筛选规则，应该写成可执行的判定条件](https://www.cnblogs.com/ai-research-notes/p/24055995)
-5. [附：Python 基础语法（附配套练习题含答案）](https://www.cnblogs.com/lddzwxy/p/24055785)
-6. [2026 LLM 年终复盘：OpenAI、Anthropic、Google、DeepSeek 等七大厂商模型发布全景图](https://www.cnblogs.com/aifrontiers/p/24023678)
-7. [分布式数据库的时间从哪来：一次跨机房写入的延迟拆解](https://www.cnblogs.com/dicengwanjialaozhang/p/24055242)
-8. [20261222_DAY22_01_Docker从零入门_镜像,容器与命令行实战从Android Zygote理解镜像复用](https://www.cnblogs.com/SRE-0316-lph/p/24055147)
-9. [keycloak~AuthenticationSession堆内存增长与清理机制](https://www.cnblogs.com/lori/p/24055016)
-10. [client-go的Indexer三部曲之一：基本功能](https://www.cnblogs.com/bolingcavalry/p/24049924)
-11. [表间联动之一：数值偏移联动模型](https://www.cnblogs.com/rrooyy/p/24054125)
-12. [Redis进阶学习（六）—— 缓存 Cache](https://www.cnblogs.com/mengyingblog/p/24049794)
-13. [后端到底要学多少东西？](https://www.cnblogs.com/codigger/p/24053736)
-14. [MQTT 订阅体系 | 订阅风暴与路由表膨胀：订阅涨到 101 万，P99 一点没动](https://www.cnblogs.com/hugogoos/p/24003581)
-15. [百度地图 ThreejsLayer：用 three.js 在地图上加载 3D 模型（JSAPI 4.0）](https://www.cnblogs.com/map-3d-vis/p/24052614)
-16. [分享一套能直接抄的 Agent 项目评测方案（附实操手册）](https://www.cnblogs.com/jinjiangongzuoshi/p/24052531)
-17. [AI 智能体开发从零到企业实战（第 07 篇）：大语言模型的训练与推理机制：AI 是如何学会回答问题的？](https://www.cnblogs.com/sun-10387834/p/24021851)
-18. [k8s集群"幽灵证书"故障排查复盘](https://www.cnblogs.com/zhangs1986/p/23388246)
-19. [.NET WebAssembly 应用程序没有后端，要怎么接 OAuth2？](https://www.cnblogs.com/jeff-tsai/p/24051278/polhem-oauth2-wasm)
-20. [自己给自己升级：双分区、向量表搬家，和从 Bootloader 跳进 App](https://www.cnblogs.com/zw-awa/p/24049862)
+1. [学完单片机下一步学什么？嵌入式能力分层地图与换层判据](https://www.cnblogs.com/zw-awa/p/24060344)
+2. [算一笔 KV Cache 账：对智能体 Live-Compact 上下文压缩的合理怀疑](https://www.cnblogs.com/learnhow/p/24060238)
+3. [01-认识Known-不用学一堆前端框架也能做管理系统](https://www.cnblogs.com/known/p/24060256)
+4. [把模型驱动应用加进解决方案，事情才刚开始](https://www.cnblogs.com/shanyou/p/24060243)
+5. [github-readme-stats 为什么把统计做成一张卡片](https://www.cnblogs.com/codernavcom/p/24059544)
+6. [用 jieba 做文本统计：分词口径、词库隔离与词频聚合](https://www.cnblogs.com/yellow3gold/p/24059857)
+7. [C# 15 的三个实用特性：联合类型、集合表达式参数与带标签的 break](https://www.cnblogs.com/shenchuanchao/p/24059136/csharp-15-three-awesome-features)
+8. [阿里云智能-技术服务工程师-Salesforce 一面面经](https://www.cnblogs.com/paynev/p/24058173)
+9. [CogniviumDB Engine 深度解析：一个把“事实真相“与“派生索引“严格分开的嵌入式数据库引擎](https://www.cnblogs.com/doiito/p/24057584)
+10. [为什么越来越多人用 Rerank？](https://www.cnblogs.com/12lisu/p/24057648)
+11. [【高阶语法篇12-面向对象与魔法方法】`__slots__` 内存优化：一个类的对象从 200 字节砍到 64 字节，代价是什么](https://www.cnblogs.com/yinjia/p/24026813)
+12. [极简拼音输入法 开发纪实之一 了解 TSF API](https://www.cnblogs.com/hyb1/p/24057362)
+13. [第8篇 运维优化：让产线持续赚钱](https://www.cnblogs.com/amone/p/24057189)
+14. [综述的筛选规则，应该写成可执行的判定条件](https://www.cnblogs.com/ai-research-notes/p/24055995)
+15. [附：Python 基础语法（附配套练习题含答案）](https://www.cnblogs.com/lddzwxy/p/24055785)
+16. [2026 LLM 年终复盘：OpenAI、Anthropic、Google、DeepSeek 等七大厂商模型发布全景图](https://www.cnblogs.com/aifrontiers/p/24023678)
+17. [分布式数据库的时间从哪来：一次跨机房写入的延迟拆解](https://www.cnblogs.com/dicengwanjialaozhang/p/24055242)
+18. [20261222_DAY22_01_Docker从零入门_镜像,容器与命令行实战从Android Zygote理解镜像复用](https://www.cnblogs.com/SRE-0316-lph/p/24055147)
+19. [keycloak~AuthenticationSession堆内存增长与清理机制](https://www.cnblogs.com/lori/p/24055016)
+20. [client-go的Indexer三部曲之一：基本功能](https://www.cnblogs.com/bolingcavalry/p/24049924)
 
 ## 精华帖子
 
@@ -51,8 +51,8 @@
 ## 48 小时阅读排行
 
 1. [AI 会写代码之后，程序员该学什么？](https://www.cnblogs.com/codigger/p/24045116)
-2. [C# .NET 周刊 ｜2026 年 10 月 1 期](https://www.cnblogs.com/InCerry/p/-/dotnet_week_26_10_1)
-3. [查资料、写代码、拍视频，这一套下来只花了 2 毛 5？](https://www.cnblogs.com/guoxiaoyu/p/24035864)
-4. [2026年 AI Coding最佳实践](https://www.cnblogs.com/12lisu/p/24043152)
-5. [RanScheduler：开箱即用 .NET 开源分布式定时任务调度引擎](https://www.cnblogs.com/xzion/p/24041743)
-6. [如何使用three.js/WebGL实现3D水处理数字孪生 之 工艺状态与管线流动效果](https://www.cnblogs.com/yeyunfei/p/23647059/threejs-webgl-3d-water-02)
+2. [2026年 AI Coding最佳实践](https://www.cnblogs.com/12lisu/p/24043152)
+3. [RanScheduler：开箱即用 .NET 开源分布式定时任务调度引擎](https://www.cnblogs.com/xzion/p/24041743)
+4. [2026 LLM 年终复盘：OpenAI、Anthropic、Google、DeepSeek 等七大厂商模型发布全景图](https://www.cnblogs.com/aifrontiers/p/24023678)
+5. [后端到底要学多少东西？](https://www.cnblogs.com/codigger/p/24053736)
+6. [.NET WebAssembly 应用程序没有后端，要怎么接 OAuth2？](https://www.cnblogs.com/jeff-tsai/p/24051278/polhem-oauth2-wasm)
