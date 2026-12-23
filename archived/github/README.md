@@ -1,6 +1,6 @@
 # GitHub热榜
 
-> 更新时间：2026-12-22 23:00:18
+> 更新时间：2026-12-23 09:25:15
 
 ## 每日趋势
 
@@ -108,8 +108,7 @@
 14. [experiential](https://github.com/experientiallabs/experiential)
 15. [agents](https://github.com/wshobson/agents)
 16. [agents](https://github.com/livekit/agents)
-17. [VoiceStudio](https://github.com/debpalash/VoiceStudio)
-18. [harness2](https://github.com/google-research/harness2)
+17. [harness2](https://github.com/google-research/harness2)
 
 ## Go
 
@@ -131,8 +130,9 @@
 16. [milvus](https://github.com/milvus-io/milvus)
 17. [traefik](https://github.com/traefik/traefik)
 18. [semantic-router](https://github.com/vllm-project/semantic-router)
-19. [external-secrets](https://github.com/external-secrets/external-secrets)
-20. [libredesk](https://github.com/abhinavxd/libredesk)
+19. [Ydisks-Xianyu-Helper](https://github.com/Christ9038/Ydisks-Xianyu-Helper)
+20. [external-secrets](https://github.com/external-secrets/external-secrets)
+21. [libredesk](https://github.com/abhinavxd/libredesk)
 
 ## HTML
 

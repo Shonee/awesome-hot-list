@@ -1,6 +1,6 @@
 # 游民星空热榜
 
-> 更新时间：2026-12-23 04:51:54
+> 更新时间：2026-12-23 09:25:16
 
 ## 热点资讯排行
 
@@ -15,7 +15,7 @@
 9. [内存价格突然跳水！二手价腰斩 华强北商家忙出货](https://www.gamersky.com/hardware/202612/2275085.shtml)
 10. [北京爆火“给他爱6”风加油站招牌被拆 众多玩家打卡](https://www.gamersky.com/news/202612/2276732.shtml)
 11. [《给他爱6》线上模式曝光！付费内容 游戏模式等泄露](https://www.gamersky.com/news/202612/2275354.shtml)
-12. [《给他爱6》又现服装漏洞！](https://www.gamersky.com/news/202612/2275241.shtml)
-13. [国产新作官宣定档1月8日！神鬼妖仙 新预告曝光](https://www.gamersky.com/news/202612/2276991.shtml)
+12. [国产新作官宣定档1月8日！神鬼妖仙 新预告曝光](https://www.gamersky.com/news/202612/2276991.shtml)
+13. [《给他爱6》又现服装漏洞！](https://www.gamersky.com/news/202612/2275241.shtml)
 14. [显卡降价有盼头！5090到货量暴增10倍:5070Ti回原价](https://www.gamersky.com/hardware/202612/2275984.shtml)
 15. [PS5液金两年半后现状曝光！拆机发现黑斑和结壳](https://www.gamersky.com/news/202612/2275139.shtml)
