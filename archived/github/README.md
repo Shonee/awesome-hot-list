@@ -1,30 +1,29 @@
 # GitHub热榜
 
-> 更新时间：2026-12-23 09:25:15
+> 更新时间：2026-12-23 15:52:32
 
 ## 每日趋势
 
 1. [NOCA](https://github.com/NVIDIA/NOCA)
 2. [GNM](https://github.com/google/GNM)
 3. [3FS](https://github.com/deepseek-ai/3FS)
-4. [reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)
-5. [skills](https://github.com/google/skills)
-6. [agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
-7. [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
-8. [garak](https://github.com/NVIDIA/garak)
-9. [harness2](https://github.com/google-research/harness2)
-10. [open-code-review](https://github.com/alibaba/open-code-review)
-11. [OpenHack](https://github.com/openhackai/OpenHack)
-12. [Skills](https://github.com/MengTo/Skills)
-13. [jcode](https://github.com/1jehuang/jcode)
-14. [bootstrap](https://github.com/twbs/bootstrap)
-15. [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
-16. [anarlog](https://github.com/fastrepl/anarlog)
-17. [pi](https://github.com/earendil-works/pi)
-18. [transitions.dev](https://github.com/Jakubantalik/transitions.dev)
-19. [vite](https://github.com/vitejs/vite)
-20. [cinetic](https://github.com/Leonxlnx/cinetic)
-21. [Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam)
+4. [skills](https://github.com/google/skills)
+5. [agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
+6. [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
+7. [garak](https://github.com/NVIDIA/garak)
+8. [harness2](https://github.com/google-research/harness2)
+9. [open-code-review](https://github.com/alibaba/open-code-review)
+10. [OpenHack](https://github.com/openhackai/OpenHack)
+11. [Skills](https://github.com/MengTo/Skills)
+12. [jcode](https://github.com/1jehuang/jcode)
+13. [bootstrap](https://github.com/twbs/bootstrap)
+14. [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
+15. [anarlog](https://github.com/fastrepl/anarlog)
+16. [pi](https://github.com/earendil-works/pi)
+17. [transitions.dev](https://github.com/Jakubantalik/transitions.dev)
+18. [vite](https://github.com/vitejs/vite)
+19. [cinetic](https://github.com/Leonxlnx/cinetic)
+20. [Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam)
 
 ## 每周趋势
 
@@ -99,16 +98,15 @@
 5. [hexstrike-ai](https://github.com/0x4m4/hexstrike-ai)
 6. [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
 7. [hermes-agent](https://github.com/NousResearch/hermes-agent)
-8. [reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)
-9. [Wan2.2](https://github.com/Wan-Video/Wan2.2)
-10. [localthings](https://github.com/mbillow/localthings)
-11. [garak](https://github.com/NVIDIA/garak)
-12. [future-agi](https://github.com/future-agi/future-agi)
-13. [Kronos](https://github.com/shiyu-coder/Kronos)
-14. [experiential](https://github.com/experientiallabs/experiential)
-15. [agents](https://github.com/wshobson/agents)
-16. [agents](https://github.com/livekit/agents)
-17. [harness2](https://github.com/google-research/harness2)
+8. [Wan2.2](https://github.com/Wan-Video/Wan2.2)
+9. [localthings](https://github.com/mbillow/localthings)
+10. [garak](https://github.com/NVIDIA/garak)
+11. [future-agi](https://github.com/future-agi/future-agi)
+12. [Kronos](https://github.com/shiyu-coder/Kronos)
+13. [experiential](https://github.com/experientiallabs/experiential)
+14. [agents](https://github.com/wshobson/agents)
+15. [agents](https://github.com/livekit/agents)
+16. [harness2](https://github.com/google-research/harness2)
 
 ## Go
 
