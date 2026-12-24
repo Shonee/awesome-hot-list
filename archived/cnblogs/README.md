@@ -1,29 +1,29 @@
 # 博客园热榜
 
-> 更新时间：2026-12-24 05:20:38
+> 更新时间：2026-12-24 09:56:56
 
 ## 最新帖子
 
-1. [学完单片机下一步学什么？嵌入式能力分层地图与换层判据](https://www.cnblogs.com/zw-awa/p/24060344)
-2. [算一笔 KV Cache 账：对智能体 Live-Compact 上下文压缩的合理怀疑](https://www.cnblogs.com/learnhow/p/24060238)
-3. [01-认识Known-不用学一堆前端框架也能做管理系统](https://www.cnblogs.com/known/p/24060256)
-4. [把模型驱动应用加进解决方案，事情才刚开始](https://www.cnblogs.com/shanyou/p/24060243)
-5. [一个 3.0 老页面升到 JSAPI 4.0：我边改边记的升级日志](https://www.cnblogs.com/beyondma/p/24060180)
-6. [github-readme-stats 为什么把统计做成一张卡片](https://www.cnblogs.com/codernavcom/p/24059544)
-7. [用 jieba 做文本统计：分词口径、词库隔离与词频聚合](https://www.cnblogs.com/yellow3gold/p/24059857)
-8. [C# 15 的三个实用特性：联合类型、集合表达式参数与带标签的 break](https://www.cnblogs.com/shenchuanchao/p/24059136/csharp-15-three-awesome-features)
-9. [阿里云智能-技术服务工程师-Salesforce 一面面经](https://www.cnblogs.com/paynev/p/24058173)
-10. [CogniviumDB Engine 深度解析：一个把“事实真相“与“派生索引“严格分开的嵌入式数据库引擎](https://www.cnblogs.com/doiito/p/24057584)
-11. [为什么越来越多人用 Rerank？](https://www.cnblogs.com/12lisu/p/24057648)
-12. [【高阶语法篇12-面向对象与魔法方法】`__slots__` 内存优化：一个类的对象从 200 字节砍到 64 字节，代价是什么](https://www.cnblogs.com/yinjia/p/24026813)
-13. [极简拼音输入法 开发纪实之一 了解 TSF API](https://www.cnblogs.com/hyb1/p/24057362)
-14. [第8篇 运维优化：让产线持续赚钱](https://www.cnblogs.com/amone/p/24057189)
-15. [综述的筛选规则，应该写成可执行的判定条件](https://www.cnblogs.com/ai-research-notes/p/24055995)
-16. [附：Python 基础语法（附配套练习题含答案）](https://www.cnblogs.com/lddzwxy/p/24055785)
-17. [2026 LLM 年终复盘：OpenAI、Anthropic、Google、DeepSeek 等七大厂商模型发布全景图](https://www.cnblogs.com/aifrontiers/p/24023678)
-18. [分布式数据库的时间从哪来：一次跨机房写入的延迟拆解](https://www.cnblogs.com/dicengwanjialaozhang/p/24055242)
-19. [20261222_DAY22_01_Docker从零入门_镜像,容器与命令行实战从Android Zygote理解镜像复用](https://www.cnblogs.com/SRE-0316-lph/p/24055147)
-20. [keycloak~AuthenticationSession堆内存增长与清理机制](https://www.cnblogs.com/lori/p/24055016)
+1. [Conflua 开发历程之一：每天盯着一打终端看进度，我给自己搭了个聊天室](https://www.cnblogs.com/leoninew/p/24063309)
+2. [Redis进阶学习（七）—— 分布式锁的应用](https://www.cnblogs.com/mengyingblog/p/24058424)
+3. [百度地图个性化样式：setMapStyle 使用 styleId 和 styleJson（JSAPI 4.0）](https://www.cnblogs.com/map-3d-vis/p/24063121)
+4. [Windows 桌面自动化怎么做？pywinauto 控件级操作从装到跑通一篇讲完！](https://www.cnblogs.com/jinjiangongzuoshi/p/24062839)
+5. [深入 exec：为什么往命名空间里塞一个 print，就能截获用户脚本的所有输出](https://www.cnblogs.com/yellow3gold/p/24062803)
+6. [从零构建 MAUI 通用 H5 壳 (十一)  连接网络打印机](https://www.cnblogs.com/densen2014/p/23922062)
+7. [学完单片机下一步学什么？嵌入式能力分层地图与换层判据](https://www.cnblogs.com/zw-awa/p/24060344)
+8. [算一笔 KV Cache 账：对智能体 Live-Compact 上下文压缩的合理怀疑](https://www.cnblogs.com/learnhow/p/24060238)
+9. [01-认识Known-不用学一堆前端框架也能做管理系统](https://www.cnblogs.com/known/p/24060256)
+10. [把模型驱动应用加进解决方案，事情才刚开始](https://www.cnblogs.com/shanyou/p/24060243)
+11. [一个 3.0 老页面升到 JSAPI 4.0：我边改边记的升级日志](https://www.cnblogs.com/beyondma/p/24060180)
+12. [github-readme-stats 为什么把统计做成一张卡片](https://www.cnblogs.com/codernavcom/p/24059544)
+13. [用 jieba 做文本统计：分词口径、词库隔离与词频聚合](https://www.cnblogs.com/yellow3gold/p/24059857)
+14. [C# 15 的三个实用特性：联合类型、集合表达式参数与带标签的 break](https://www.cnblogs.com/shenchuanchao/p/24059136/csharp-15-three-awesome-features)
+15. [阿里云智能-技术服务工程师-Salesforce 一面面经](https://www.cnblogs.com/paynev/p/24058173)
+16. [CogniviumDB Engine 深度解析：一个把“事实真相“与“派生索引“严格分开的嵌入式数据库引擎](https://www.cnblogs.com/doiito/p/24057584)
+17. [为什么越来越多人用 Rerank？](https://www.cnblogs.com/12lisu/p/24057648)
+18. [【高阶语法篇12-面向对象与魔法方法】`__slots__` 内存优化：一个类的对象从 200 字节砍到 64 字节，代价是什么](https://www.cnblogs.com/yinjia/p/24026813)
+19. [极简拼音输入法 开发纪实之一 了解 TSF API](https://www.cnblogs.com/hyb1/p/24057362)
+20. [第8篇 运维优化：让产线持续赚钱](https://www.cnblogs.com/amone/p/24057189)
 
 ## 精华帖子
 

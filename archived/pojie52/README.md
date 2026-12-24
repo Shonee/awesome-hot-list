@@ -1,19 +1,19 @@
 # 吾爱破解热榜
 
-> 更新时间：2026-12-24 05:20:39
+> 更新时间：2026-12-24 09:57:00
 
 ## 人气热门
 
-1. [进程卫士 v1.4单文件](https://www.52pojie.cn/thread-2143818-1-1.html)
-2. [视频播放器 MyPurePlayer 1.1.5](https://www.52pojie.cn/thread-2143961-1-1.html)
+1. [视频播放器 MyPurePlayer 1.1.5](https://www.52pojie.cn/thread-2143961-1-1.html)
+2. [墨潮安卓版 v1.2.16 &电脑版 v1.2.0](https://www.52pojie.cn/thread-2143828-1-1.html)
 3. [中医大全 v1.11.35](https://www.52pojie.cn/thread-2144090-1-1.html)
-4. [台历生成器-V1.4.7重构版本（12月23日更新）](https://www.52pojie.cn/thread-2143681-1-1.html)
-5. [跨平台全能下载工具Motrix v2.71](https://www.52pojie.cn/thread-2143167-1-1.html)
-6. [A4台历生成器V1.0 - 全年导出,一键打印](https://www.52pojie.cn/thread-2143356-1-1.html)
-7. [俄罗斯的Yandex Browser浏览器谷歌版V26.12.1.124](https://www.52pojie.cn/thread-2143568-1-1.html)
-8. [PDF全能工具箱_v0.3.0](https://www.52pojie.cn/thread-2143824-1-1.html)
-9. [Office专业增强版2024x64 v16.0.17932.2122212月版](https://www.52pojie.cn/thread-2143763-1-1.html)
-10. [墨潮安卓版 v1.2.16 &电脑版 v1.2.0](https://www.52pojie.cn/thread-2143828-1-1.html)
+4. [进程卫士 v1.4单文件](https://www.52pojie.cn/thread-2143818-1-1.html)
+5. [台历生成器-V1.4.7重构版本（12月23日更新）](https://www.52pojie.cn/thread-2143681-1-1.html)
+6. [跨平台全能下载工具Motrix v2.71](https://www.52pojie.cn/thread-2143167-1-1.html)
+7. [A4台历生成器V1.0 - 全年导出,一键打印](https://www.52pojie.cn/thread-2143356-1-1.html)
+8. [俄罗斯的Yandex Browser浏览器谷歌版V26.12.1.124](https://www.52pojie.cn/thread-2143568-1-1.html)
+9. [PDF全能工具箱_v0.3.0](https://www.52pojie.cn/thread-2143824-1-1.html)
+10. [Office专业增强版2024x64 v16.0.17932.2122212月版](https://www.52pojie.cn/thread-2143763-1-1.html)
 11. [WinRAR 7.30_x64 简体中文商业无广告版](https://www.52pojie.cn/thread-2143838-1-1.html)
 12. [电视投屏接收器 LiteCast v0.3.7](https://www.52pojie.cn/thread-2144007-1-1.html)
 13. [C盘清理助手v4](https://www.52pojie.cn/thread-2142551-1-1.html)
@@ -40,7 +40,7 @@
 34. [2000积分写的英语单词学习软件](https://www.52pojie.cn/thread-2143228-1-1.html)
 35. [吾爱电脑减肥器-图片-软件-重复-查找-删除 v261213](https://www.52pojie.cn/thread-2142430-1-1.html)
 36. [百度网盘 8.11.2.101 绿色版](https://www.52pojie.cn/thread-2142344-1-1.html)
-37. [DDMusic 音乐播放器去广告版 v2.12.2](https://www.52pojie.cn/thread-2142970-1-1.html)
+37. [DDMusic 音乐播放器瘦身版 v2.12.2](https://www.52pojie.cn/thread-2142970-1-1.html)
 38. [【2026-12-15更新】【免越狱】iOS任意版本号APP下载v8.5](https://www.52pojie.cn/thread-2142806-1-1.html)
 39. [图片PDF扫描件批量矫正倾斜工具](https://www.52pojie.cn/thread-2143148-1-1.html)
 40. [Word Formatter Pro（Word文档智能排版工具）v2.7.9 （本地打包）](https://www.52pojie.cn/thread-2142033-1-1.html)

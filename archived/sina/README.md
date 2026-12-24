@@ -1,29 +1,29 @@
 # 新浪热榜
 
-> 更新时间：2026-12-24 05:20:44
+> 更新时间：2026-12-24 09:57:03
 
 ## 新闻热榜
 
-1. [远走美国之后，潘石屹、张欣夫妇传来最新消息，张欣拒接国内税务部门补税电话，二人合计拿走134亿元分红，或需补税26.8亿元-70亿元](https://news.sina.com.cn/zx/2026-12-23/doc-inkfcppf7451720.shtml)
-2. [重庆市委：坚决拥护党中央决定](https://news.sina.com.cn/c/2026-12-23/doc-inkfctuf6633621.shtml)
-3. [中国数学家王虹再获国际大奖](https://news.sina.com.cn/zx/2026-12-23/doc-inkfcppf7475732.shtml)
-4. [上交所、深交所、北交所，同日公告](https://news.sina.com.cn/o/2026-12-23/doc-inkfcifh0859857.shtml)
-5. [西安市委书记调整](https://news.sina.com.cn/o/2026-12-23/doc-inkfcpni6678843.shtml)
+1. [重庆市委：坚决拥护党中央决定](https://news.sina.com.cn/c/2026-12-23/doc-inkfctuf6633621.shtml)
+2. [外媒：特朗普对欧洲发出残酷的最后通牒](https://news.sina.com.cn/w/2026-12-24/doc-inkfctvc7395821.shtml)
+3. [远走美国之后，潘石屹、张欣夫妇传来最新消息，张欣拒接国内税务部门补税电话，二人合计拿走134亿元分红，或需补税26.8亿元-70亿元](https://news.sina.com.cn/zx/2026-12-23/doc-inkfcppf7451720.shtml)
+4. [山西一化工厂突发爆炸 已致2人死亡](https://news.sina.com.cn/s/2026-12-24/doc-inkfcyac6614801.shtml)
+5. [中欧日罕见一致反对，美舆论担心“中国反制”，一部恶法让美国国会成众“怒”之的](https://finance.sina.com.cn/roll/2026-12-24/doc-inkfeqye1269764.shtml)
 6. [郭二娃，今日被执行死刑](https://news.sina.com.cn/c/2026-12-23/doc-inkfcppe0764361.shtml)
-7. [2026年最后一场寒潮来袭 这里将有-40℃以下极寒天气](https://news.sina.com.cn/zx/2026-12-23/doc-inkfcifa7804794.shtml)
-8. [空军“试飞英雄”黄炳新首飞“飞豹”前遗书公开](https://mil.news.sina.com.cn/zonghe/2026-12-10/doc-inkcrskp8845987.shtml)
-9. [欧盟重罚TikTok 19.1亿欧元，学者：抬高别人的成本并不能让自己变强](https://news.sina.com.cn/o/2026-12-23/doc-inkfcpni6724924.shtml)
-10. [返回地球后，3位航天员首次公开亮相！](https://news.sina.com.cn/zx/2026-12-23/doc-inkfcifh0829569.shtml)
-11. [美国有多少家庭没有信用卡债务？](https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfcyau7638323.shtml)
-12. [华尔街震荡：大型科技股下跌，防御股上涨，加息预期不变](https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfcyac6599742.shtml)
-13. [上海市交通部门回应近期网约车运营情况：春节前计划新增约1万辆出租运力](https://news.sina.com.cn/o/2026-12-23/doc-inkfcpni6691910.shtml)
-14. [美国芯片出口管制法案获两院通过，国产替代逻辑再获强化](https://finance.sina.com.cn/tech/roll/2026-12-23/doc-inkfawrk4320095.shtml)
-15. [SpaceX盘中涨幅明显 分析师上调其评级和目标价](https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfcyaz7331462.shtml)
-16. [全世界都气坏了](https://news.sina.com.cn/w/2026-12-23/doc-inkfamze1569954.shtml)
-17. [12月23日增减持汇总：北方稀土等4股拟增持，当日暂无A股上市公司拟减持（表）](https://finance.sina.com.cn/jjxw/2026-12-23/doc-inkfctvc7402918.shtml)
-18. [Anthropic股价在两日累计下跌11%后大幅反弹](https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfcyau7627594.shtml)
-19. [乌克兰总统泽连斯基签署2027年国家预算案](https://news.sina.com.cn/w/2026-12-23/doc-inkfcppf7437971.shtml)
-20. [大乐透头奖开6注770万无追加 奖池余额7.71亿](https://sports.sina.com.cn/l/2026-12-23/doc-inkfctuq1528771.shtml)
+7. [跨境空袭，巴基斯坦与阿富汗各执一词](https://news.sina.com.cn/w/2026-12-24/doc-inkfeqye1275974.shtml)
+8. [回到地球24天后，三位航天员讲述奇妙“太空之旅”](https://news.sina.com.cn/o/2026-12-24/doc-inkfcyac6611062.shtml)
+9. [邢善萍已任北京市政协党组书记](https://news.sina.com.cn/c/2026-12-24/doc-inkfeqyn7478432.shtml)
+10. [欧盟重罚TikTok 19.1亿欧元，学者：抬高别人的成本并不能让自己变强](https://news.sina.com.cn/o/2026-12-23/doc-inkfcpni6724924.shtml)
+11. [中国数学家王虹再获国际大奖](https://news.sina.com.cn/zx/2026-12-23/doc-inkfcppf7475732.shtml)
+12. [首位外籍航天员返回地球后第一次公开亮相，现背了一句中国古训](https://news.sina.com.cn/zx/2026-12-23/doc-inkfcieu1622632.shtml)
+13. [上海警方通报有人在市区放烟花](https://news.sina.com.cn/zx/2026-12-23/doc-inkfctuf6654777.shtml)
+14. [操盘必读：影响股市利好或利空消息_2026年12月24日_财经新闻](https://finance.sina.com.cn/stock/cpbd/2026-12-24/doc-inkfeqyt7154841.shtml)
+15. [西安市委书记调整](https://news.sina.com.cn/o/2026-12-23/doc-inkfcpni6678843.shtml)
+16. [误把油门当刹车？印媒：印度一公交车连续撞上多辆车致8死超30伤，莫迪发声](https://news.sina.com.cn/zx/2026-12-23/doc-inkfctvc7408459.shtml)
+17. [人民日报发文：所谓“经济寒冬论”是流感病毒](https://finance.sina.com.cn/stock/stockptd/2026-12-24/doc-inkfeqxv6419571.shtml)
+18. [中共中央批准，汤勇任重庆市委常委](https://news.sina.com.cn/c/2026-12-23/doc-inkfciem6678507.shtml)
+19. [一见·加强全球能源合作，从中国主张到中国贡献](https://news.sina.com.cn/xw/2026-12-23/doc-inkfctvc7358853.shtml)
+20. [12月24日收盘：美股三大指数收涨 道指重回50000点上方 英伟达反弹4%](https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfeksh1343471.shtml)
 
 ## 财经热榜
 
