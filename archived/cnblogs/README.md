@@ -1,29 +1,29 @@
 # 博客园热榜
 
-> 更新时间：2026-12-24 09:56:56
+> 更新时间：2026-12-24 16:52:55
 
 ## 最新帖子
 
-1. [Conflua 开发历程之一：每天盯着一打终端看进度，我给自己搭了个聊天室](https://www.cnblogs.com/leoninew/p/24063309)
-2. [Redis进阶学习（七）—— 分布式锁的应用](https://www.cnblogs.com/mengyingblog/p/24058424)
-3. [百度地图个性化样式：setMapStyle 使用 styleId 和 styleJson（JSAPI 4.0）](https://www.cnblogs.com/map-3d-vis/p/24063121)
-4. [Windows 桌面自动化怎么做？pywinauto 控件级操作从装到跑通一篇讲完！](https://www.cnblogs.com/jinjiangongzuoshi/p/24062839)
-5. [深入 exec：为什么往命名空间里塞一个 print，就能截获用户脚本的所有输出](https://www.cnblogs.com/yellow3gold/p/24062803)
-6. [从零构建 MAUI 通用 H5 壳 (十一)  连接网络打印机](https://www.cnblogs.com/densen2014/p/23922062)
-7. [学完单片机下一步学什么？嵌入式能力分层地图与换层判据](https://www.cnblogs.com/zw-awa/p/24060344)
-8. [算一笔 KV Cache 账：对智能体 Live-Compact 上下文压缩的合理怀疑](https://www.cnblogs.com/learnhow/p/24060238)
-9. [01-认识Known-不用学一堆前端框架也能做管理系统](https://www.cnblogs.com/known/p/24060256)
-10. [把模型驱动应用加进解决方案，事情才刚开始](https://www.cnblogs.com/shanyou/p/24060243)
-11. [一个 3.0 老页面升到 JSAPI 4.0：我边改边记的升级日志](https://www.cnblogs.com/beyondma/p/24060180)
-12. [github-readme-stats 为什么把统计做成一张卡片](https://www.cnblogs.com/codernavcom/p/24059544)
-13. [用 jieba 做文本统计：分词口径、词库隔离与词频聚合](https://www.cnblogs.com/yellow3gold/p/24059857)
-14. [C# 15 的三个实用特性：联合类型、集合表达式参数与带标签的 break](https://www.cnblogs.com/shenchuanchao/p/24059136/csharp-15-three-awesome-features)
-15. [阿里云智能-技术服务工程师-Salesforce 一面面经](https://www.cnblogs.com/paynev/p/24058173)
-16. [CogniviumDB Engine 深度解析：一个把“事实真相“与“派生索引“严格分开的嵌入式数据库引擎](https://www.cnblogs.com/doiito/p/24057584)
-17. [为什么越来越多人用 Rerank？](https://www.cnblogs.com/12lisu/p/24057648)
-18. [【高阶语法篇12-面向对象与魔法方法】`__slots__` 内存优化：一个类的对象从 200 字节砍到 64 字节，代价是什么](https://www.cnblogs.com/yinjia/p/24026813)
-19. [极简拼音输入法 开发纪实之一 了解 TSF API](https://www.cnblogs.com/hyb1/p/24057362)
-20. [第8篇 运维优化：让产线持续赚钱](https://www.cnblogs.com/amone/p/24057189)
+1. [在 Windows 上使用 WSL2 安装 Ubuntu 24.04 完整教程](https://www.cnblogs.com/lddzwxy/p/24068224)
+2. [11:10 那条对账 SQL：计划里多出来的 SubPlan 是怎么删掉的](https://www.cnblogs.com/azhe921/p/24068128)
+3. [client-go的Indexer三部曲之二：性能测试](https://www.cnblogs.com/bolingcavalry/p/24060383)
+4. [给 ijkplayer 续命 4 年后独立演进！开源播放器内核 FSPlayer v1.1.5 发布](https://www.cnblogs.com/debugly/p/24066607)
+5. [AI 智能体开发从零到企业实战（第 08 篇）：大语言模型的微调与模型适配：如何让通用 AI 变成企业专属 AI？](https://www.cnblogs.com/sun-10387834/p/24022737)
+6. [CogniviumDB 检索与图层深度解析：索引只给候选，真相永远回到权威](https://www.cnblogs.com/doiito/p/24065738)
+7. [12万Star的Caveman又火了：为什么让AI少说废话能省钱，缩写你的Prompt却会更贵？](https://www.cnblogs.com/uniqueDong/p/24065709)
+8. [从“人工串联”到“确定性保障”：vivo 活动保障平台建设实践](https://www.cnblogs.com/vivotech/p/24064903)
+9. [把 4 组数合成 3.4%，单看一组 22.9%：合并比例回答不了单个类目](https://www.cnblogs.com/choicesages/p/24064833)
+10. [从 0 开发 AI 排查工作台 Judge Dee](https://www.cnblogs.com/strick/p/24046656)
+11. [Agent 技能供应链投毒源码级复盘：从万级刷榜、扫描失效到五道工程防线](https://www.cnblogs.com/ting1/p/24064597)
+12. [MQTT 订阅体系 | 设备影子与命令-响应的 Topic 体系](https://www.cnblogs.com/hugogoos/p/24006820)
+13. [智能体主机扎堆发布，缺的是一个操作系统](https://www.cnblogs.com/codigger/p/24063945)
+14. [Conflua 开发历程之一：每天盯着一打终端看进度，我给自己搭了个聊天室](https://www.cnblogs.com/leoninew/p/24063309)
+15. [Redis进阶学习（七）—— 分布式锁的应用](https://www.cnblogs.com/mengyingblog/p/24058424)
+16. [百度地图个性化样式：setMapStyle 使用 styleId 和 styleJson（JSAPI 4.0）](https://www.cnblogs.com/map-3d-vis/p/24063121)
+17. [Windows 桌面自动化怎么做？pywinauto 控件级操作从装到跑通一篇讲完！](https://www.cnblogs.com/jinjiangongzuoshi/p/24062839)
+18. [深入 exec：为什么往命名空间里塞一个 print，就能截获用户脚本的所有输出](https://www.cnblogs.com/yellow3gold/p/24062803)
+19. [从零构建 MAUI 通用 H5 壳 (十一)  连接网络打印机](https://www.cnblogs.com/densen2014/p/23922062)
+20. [学完单片机下一步学什么？嵌入式能力分层地图与换层判据](https://www.cnblogs.com/zw-awa/p/24060344)
 
 ## 精华帖子
 
@@ -50,9 +50,9 @@
 
 ## 48 小时阅读排行
 
-1. [AI 会写代码之后，程序员该学什么？](https://www.cnblogs.com/codigger/p/24045116)
-2. [2026年 AI Coding最佳实践](https://www.cnblogs.com/12lisu/p/24043152)
-3. [RanScheduler：开箱即用 .NET 开源分布式定时任务调度引擎](https://www.cnblogs.com/xzion/p/24041743)
-4. [2026 LLM 年终复盘：OpenAI、Anthropic、Google、DeepSeek 等七大厂商模型发布全景图](https://www.cnblogs.com/aifrontiers/p/24023678)
-5. [后端到底要学多少东西？](https://www.cnblogs.com/codigger/p/24053736)
-6. [.NET WebAssembly 应用程序没有后端，要怎么接 OAuth2？](https://www.cnblogs.com/jeff-tsai/p/24051278/polhem-oauth2-wasm)
+1. [2026 LLM 年终复盘：OpenAI、Anthropic、Google、DeepSeek 等七大厂商模型发布全景图](https://www.cnblogs.com/aifrontiers/p/24023678)
+2. [后端到底要学多少东西？](https://www.cnblogs.com/codigger/p/24053736)
+3. [.NET WebAssembly 应用程序没有后端，要怎么接 OAuth2？](https://www.cnblogs.com/jeff-tsai/p/24051278/polhem-oauth2-wasm)
+4. [分享一套能直接抄的 Agent 项目评测方案（附实操手册）](https://www.cnblogs.com/jinjiangongzuoshi/p/24052531)
+5. [如何使用three.js/WebGL实现3D智慧水务 之 泵组阀门与管段定位](https://www.cnblogs.com/yeyunfei/p/23647058/threejs-webgl-3d-water-01)
+6. [极简拼音输入法 开发纪实之一 了解 TSF API](https://www.cnblogs.com/hyb1/p/24057362)

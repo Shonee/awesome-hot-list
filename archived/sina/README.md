@@ -1,29 +1,29 @@
 # 新浪热榜
 
-> 更新时间：2026-12-24 09:57:03
+> 更新时间：2026-12-24 16:53:01
 
 ## 新闻热榜
 
-1. [重庆市委：坚决拥护党中央决定](https://news.sina.com.cn/c/2026-12-23/doc-inkfctuf6633621.shtml)
+1. [中欧日罕见一致反对，美舆论担心“中国反制”，一部恶法让美国国会成众“怒”之的](https://news.sina.com.cn/c/2026-12-24/doc-inkfeqxv6376123.shtml)
 2. [外媒：特朗普对欧洲发出残酷的最后通牒](https://news.sina.com.cn/w/2026-12-24/doc-inkfctvc7395821.shtml)
-3. [远走美国之后，潘石屹、张欣夫妇传来最新消息，张欣拒接国内税务部门补税电话，二人合计拿走134亿元分红，或需补税26.8亿元-70亿元](https://news.sina.com.cn/zx/2026-12-23/doc-inkfcppf7451720.shtml)
-4. [山西一化工厂突发爆炸 已致2人死亡](https://news.sina.com.cn/s/2026-12-24/doc-inkfcyac6614801.shtml)
-5. [中欧日罕见一致反对，美舆论担心“中国反制”，一部恶法让美国国会成众“怒”之的](https://finance.sina.com.cn/roll/2026-12-24/doc-inkfeqye1269764.shtml)
-6. [郭二娃，今日被执行死刑](https://news.sina.com.cn/c/2026-12-23/doc-inkfcppe0764361.shtml)
-7. [跨境空袭，巴基斯坦与阿富汗各执一词](https://news.sina.com.cn/w/2026-12-24/doc-inkfeqye1275974.shtml)
-8. [回到地球24天后，三位航天员讲述奇妙“太空之旅”](https://news.sina.com.cn/o/2026-12-24/doc-inkfcyac6611062.shtml)
-9. [邢善萍已任北京市政协党组书记](https://news.sina.com.cn/c/2026-12-24/doc-inkfeqyn7478432.shtml)
-10. [欧盟重罚TikTok 19.1亿欧元，学者：抬高别人的成本并不能让自己变强](https://news.sina.com.cn/o/2026-12-23/doc-inkfcpni6724924.shtml)
-11. [中国数学家王虹再获国际大奖](https://news.sina.com.cn/zx/2026-12-23/doc-inkfcppf7475732.shtml)
-12. [首位外籍航天员返回地球后第一次公开亮相，现背了一句中国古训](https://news.sina.com.cn/zx/2026-12-23/doc-inkfcieu1622632.shtml)
-13. [上海警方通报有人在市区放烟花](https://news.sina.com.cn/zx/2026-12-23/doc-inkfctuf6654777.shtml)
-14. [操盘必读：影响股市利好或利空消息_2026年12月24日_财经新闻](https://finance.sina.com.cn/stock/cpbd/2026-12-24/doc-inkfeqyt7154841.shtml)
-15. [西安市委书记调整](https://news.sina.com.cn/o/2026-12-23/doc-inkfcpni6678843.shtml)
-16. [误把油门当刹车？印媒：印度一公交车连续撞上多辆车致8死超30伤，莫迪发声](https://news.sina.com.cn/zx/2026-12-23/doc-inkfctvc7408459.shtml)
-17. [人民日报发文：所谓“经济寒冬论”是流感病毒](https://finance.sina.com.cn/stock/stockptd/2026-12-24/doc-inkfeqxv6419571.shtml)
-18. [中共中央批准，汤勇任重庆市委常委](https://news.sina.com.cn/c/2026-12-23/doc-inkfciem6678507.shtml)
-19. [一见·加强全球能源合作，从中国主张到中国贡献](https://news.sina.com.cn/xw/2026-12-23/doc-inkfctvc7358853.shtml)
-20. [12月24日收盘：美股三大指数收涨 道指重回50000点上方 英伟达反弹4%](https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfeksh1343471.shtml)
+3. [多地省委书记把同一件事摆上案头](https://news.sina.com.cn/c/2026-12-24/doc-inkfevhr7087025.shtml)
+4. [山西新绛化工厂爆炸：当地已转移上千人，或发生二次爆炸](https://news.sina.com.cn/zx/2026-12-24/doc-inkfevhr7048515.shtml)
+5. [21亿种可能中找到唯一答案！人类七年解谜被AI用穷举秒了](https://finance.sina.com.cn/tech/roll/2026-12-24/doc-inkfffwm7003550.shtml)
+6. [金与正的老领导，“火箭式”晋升](https://news.sina.com.cn/w/2026-12-24/doc-inkfevft6325839.shtml)
+7. [抹黑大陆手机“脏”，绿营政客当场翻车，被批“戏精上身”](https://news.sina.com.cn/c/2026-12-24/doc-inkfeqye1280444.shtml)
+8. [重庆市委：坚决拥护党中央决定](https://news.sina.com.cn/c/2026-12-23/doc-inkfctuf6633621.shtml)
+9. [大赞中国五年规划，英国首相要“抄作业”](https://news.sina.com.cn/c/2026-12-24/doc-inkfeqyt7124275.shtml)
+10. [人民日报发文：所谓“经济寒冬论”是流感病毒](https://finance.sina.com.cn/stock/stockptd/2026-12-24/doc-inkfeqxv6419571.shtml)
+11. [跨境空袭，巴基斯坦与阿富汗各执一词](https://news.sina.com.cn/w/2026-12-24/doc-inkfeqye1275974.shtml)
+12. [马凯硕：中国明明有力量却不动手，这相当了不起](https://news.sina.com.cn/c/2026-12-24/doc-inkfffwm7048663.shtml)
+13. [郭二娃，今日被执行死刑](https://news.sina.com.cn/c/2026-12-23/doc-inkfcppe0764361.shtml)
+14. [当年硬刚王健林的县长被查，其堕落速度与程度令人警醒](https://news.sina.com.cn/c/2026-12-24/doc-inkfffwp7633919.shtml)
+15. [邢善萍已任北京市政协党组书记](https://news.sina.com.cn/c/2026-12-24/doc-inkfeqyn7478432.shtml)
+16. [攻克百年难题，王虹再获大奖](https://news.sina.com.cn/c/2026-12-24/doc-inkfevft6373844.shtml)
+17. [排名第一，中国基建“实至名归”](https://news.sina.com.cn/c/2026-12-24/doc-inkfeqyn7469021.shtml)
+18. [首位外籍航天员返回地球后第一次公开亮相，现背了一句中国古训](https://news.sina.com.cn/zx/2026-12-23/doc-inkfcieu1622632.shtml)
+19. [特朗普暗示倾向否决芯片管制法案：担心引发“严重贸易战” “芯片市场在崩盘！”](https://finance.sina.com.cn/stock/bxjj/2026-12-24/doc-inkfeqyn7442851.shtml)
+20. [山西一化工厂突发爆炸 已致2人死亡](https://news.sina.com.cn/s/2026-12-24/doc-inkfcyac6614801.shtml)
 
 ## 财经热榜
 

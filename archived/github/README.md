@@ -1,6 +1,6 @@
 # GitHub热榜
 
-> 更新时间：2026-12-24 09:57:03
+> 更新时间：2026-12-24 16:53:01
 
 ## 每日趋势
 
@@ -99,14 +99,15 @@
 5. [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
 6. [agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
 7. [hexstrike-ai](https://github.com/0x4m4/hexstrike-ai)
-8. [garak](https://github.com/NVIDIA/garak)
-9. [harness2](https://github.com/google-research/harness2)
-10. [Wan2.2](https://github.com/Wan-Video/Wan2.2)
-11. [hermes-agent](https://github.com/NousResearch/hermes-agent)
-12. [future-agi](https://github.com/future-agi/future-agi)
-13. [physicsnemo](https://github.com/NVIDIA/physicsnemo)
-14. [openai-agents-python](https://github.com/openai/openai-agents-python)
-15. [experiential](https://github.com/experientiallabs/experiential)
+8. [tstack](https://github.com/t3dotgg/tstack)
+9. [garak](https://github.com/NVIDIA/garak)
+10. [harness2](https://github.com/google-research/harness2)
+11. [Wan2.2](https://github.com/Wan-Video/Wan2.2)
+12. [hermes-agent](https://github.com/NousResearch/hermes-agent)
+13. [future-agi](https://github.com/future-agi/future-agi)
+14. [physicsnemo](https://github.com/NVIDIA/physicsnemo)
+15. [openai-agents-python](https://github.com/openai/openai-agents-python)
+16. [experiential](https://github.com/experientiallabs/experiential)
 
 ## Go
 
