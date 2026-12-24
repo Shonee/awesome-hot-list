@@ -1,29 +1,29 @@
 # 新浪热榜
 
-> 更新时间：2026-12-25 00:30:53
+> 更新时间：2026-12-25 05:35:44
 
 ## 新闻热榜
 
-1. [中欧日罕见一致反对，美舆论担心“中国反制”，一部恶法让美国国会成众“怒”之的](https://news.sina.com.cn/c/2026-12-24/doc-inkfeqxv6376123.shtml)
-2. [外媒：特朗普对欧洲发出残酷的最后通牒](https://news.sina.com.cn/w/2026-12-24/doc-inkfctvc7395821.shtml)
-3. [多地省委书记把同一件事摆上案头](https://news.sina.com.cn/c/2026-12-24/doc-inkfevhr7087025.shtml)
-4. [山西新绛化工厂爆炸：当地已转移上千人，或发生二次爆炸](https://news.sina.com.cn/zx/2026-12-24/doc-inkfevhr7048515.shtml)
-5. [金与正的老领导，“火箭式”晋升](https://news.sina.com.cn/w/2026-12-24/doc-inkfevft6325839.shtml)
-6. [21亿种可能中找到唯一答案！人类七年解谜被AI用穷举秒了](https://finance.sina.com.cn/tech/roll/2026-12-24/doc-inkfffwm7003550.shtml)
-7. [抹黑大陆手机“脏”，绿营政客当场翻车，被批“戏精上身”](https://news.sina.com.cn/c/2026-12-24/doc-inkfeqye1280444.shtml)
-8. [马凯硕：中国明明有力量却不动手，这相当了不起](https://news.sina.com.cn/c/2026-12-24/doc-inkfffwm7048663.shtml)
-9. [大赞中国五年规划，英国首相要“抄作业”](https://news.sina.com.cn/c/2026-12-24/doc-inkfeqyt7124275.shtml)
-10. [跨境空袭，巴基斯坦与阿富汗各执一词](https://news.sina.com.cn/w/2026-12-24/doc-inkfeqye1275974.shtml)
-11. [人民日报发文：所谓“经济寒冬论”是流感病毒](https://finance.sina.com.cn/stock/stockptd/2026-12-24/doc-inkfeqxv6419571.shtml)
-12. [当年硬刚王健林的县长被查，其堕落速度与程度令人警醒](https://news.sina.com.cn/c/2026-12-24/doc-inkfffwp7633919.shtml)
-13. [攻克百年难题，王虹再获大奖](https://news.sina.com.cn/c/2026-12-24/doc-inkfevft6373844.shtml)
-14. [邢善萍已任北京市政协党组书记](https://news.sina.com.cn/c/2026-12-24/doc-inkfeqyn7478432.shtml)
-15. [“全球舆论对华风向，变了”](https://news.sina.com.cn/w/2026-12-24/doc-inkfevha1296978.shtml)
-16. [排名第一，中国基建“实至名归”](https://news.sina.com.cn/c/2026-12-24/doc-inkfeqyn7469021.shtml)
-17. [特朗普暗示倾向否决芯片管制法案：担心引发“严重贸易战” “芯片市场在崩盘！”](https://finance.sina.com.cn/stock/bxjj/2026-12-24/doc-inkfeqyn7442851.shtml)
-18. [李九红表态：完全拥护、坚决服从组织决定](https://news.sina.com.cn/c/2026-12-24/doc-inkfffwm7048164.shtml)
-19. [10派31.25元，A股大手笔分红，就在今天！](https://finance.sina.com.cn/roll/2026-12-24/doc-inkfeqye1300338.shtml)
-20. [山西一化工厂突发爆炸 已致2人死亡](https://news.sina.com.cn/s/2026-12-24/doc-inkfcyac6614801.shtml)
+1. [股海导航_2026年12月24日_沪深股市公告与交易提示](https://finance.sina.com.cn/stock/s/2026-12-24/doc-inkfeqyn7491450.shtml)
+2. [央企原董事长、原总经理同日被查](https://news.sina.com.cn/c/2026-12-24/doc-inkfhazz6857404.shtml)
+3. [致4死6伤，全球最大压缩空气储能项目坍塌事故调查报告公布](https://news.sina.com.cn/c/2026-12-24/doc-inkffsmy7456234.shtml)
+4. [四天四件事，国家发改委密集出招](https://news.sina.com.cn/c/2026-12-24/doc-inkfhazn1157188.shtml)
+5. [空军“试飞英雄”黄炳新首飞“飞豹”前遗书公开](https://mil.news.sina.com.cn/zonghe/2026-12-10/doc-inkcrskp8845987.shtml)
+6. [事关稳市！央行行长潘功胜与证监会主席吴清会谈](https://news.sina.com.cn/c/2026-12-24/doc-inkffsmy7463278.shtml)
+7. [奇瑞汽车发布情况说明](https://news.sina.com.cn/c/2026-12-24/doc-inkffwuc6950375.shtml)
+8. [金与正的老领导，“火箭式”晋升](https://news.sina.com.cn/w/2026-12-24/doc-inkfevft6325839.shtml)
+9. [元旦春节将至，中办、国办印发《通知》](https://news.sina.com.cn/c/2026-12-24/doc-inkffsnf7005020.shtml)
+10. [报道：特朗普虽有保留，仍将签署大规模出口管制法案](https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhiik1133374.shtml)
+11. [2027年度载人航天飞行任务清单来了](https://news.sina.com.cn/o/2026-12-24/doc-inkffnei7061820.shtml)
+12. [派奖第21期！双色球8注767万 奖池余额13.6亿](https://sports.sina.com.cn/l/2026-12-24/doc-inkfhcac7480519.shtml)
+13. [签了！孟加拉国官宣采购歼-10CE](https://news.sina.com.cn/zx/2026-12-24/doc-inkffnei7025373.shtml)
+14. [“老虎”孙绍骋被通报：要求私企设立豪华装修私人会所，并饮用高档酒水](https://finance.sina.com.cn/jjxw/2026-12-24/doc-inkffsnf6947732.shtml)
+15. [羊年春晚吉祥物“善绵绵”遭山寨：成本低至20元，工厂看图打版赶制仿品，有商家称超2万人预订](https://news.sina.com.cn/s/2026-12-24/doc-inkffwuc6931815.shtml)
+16. [特朗普暗示倾向否决芯片管制法案：担心引发“严重贸易战” “芯片市场在崩盘！”](https://finance.sina.com.cn/stock/bxjj/2026-12-24/doc-inkfeqyn7442851.shtml)
+17. [马凯硕：中国明明有力量却不动手，这相当了不起](https://news.sina.com.cn/c/2026-12-24/doc-inkfffwm7048663.shtml)
+18. [“全球舆论对华风向，变了”](https://news.sina.com.cn/w/2026-12-24/doc-inkfevha1296978.shtml)
+19. [散户投资者持续抄底英伟达，专业投资者转向美光](https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfhazn1184332.shtml)
+20. [马斯克售价29990美元的特斯拉Cybercab，或将给投资者敲响警钟](https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhiix6817931.shtml)
 
 ## 财经热榜
 

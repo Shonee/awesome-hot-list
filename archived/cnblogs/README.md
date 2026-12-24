@@ -1,6 +1,6 @@
 # 博客园热榜
 
-> 更新时间：2026-12-25 00:30:44
+> 更新时间：2026-12-25 05:35:40
 
 ## 最新帖子
 
@@ -52,7 +52,7 @@
 
 1. [2026 LLM 年终复盘：OpenAI、Anthropic、Google、DeepSeek 等七大厂商模型发布全景图](https://www.cnblogs.com/aifrontiers/p/24023678)
 2. [后端到底要学多少东西？](https://www.cnblogs.com/codigger/p/24053736)
-3. [.NET WebAssembly 应用程序没有后端，要怎么接 OAuth2？](https://www.cnblogs.com/jeff-tsai/p/24051278/polhem-oauth2-wasm)
-4. [分享一套能直接抄的 Agent 项目评测方案（附实操手册）](https://www.cnblogs.com/jinjiangongzuoshi/p/24052531)
-5. [极简拼音输入法 开发纪实之一 了解 TSF API](https://www.cnblogs.com/hyb1/p/24057362)
-6. [从零构建 MAUI 通用 H5 壳 (十一)  连接网络打印机](https://www.cnblogs.com/densen2014/p/23922062)
+3. [分享一套能直接抄的 Agent 项目评测方案（附实操手册）](https://www.cnblogs.com/jinjiangongzuoshi/p/24052531)
+4. [极简拼音输入法 开发纪实之一 了解 TSF API](https://www.cnblogs.com/hyb1/p/24057362)
+5. [从零构建 MAUI 通用 H5 壳 (十一)  连接网络打印机](https://www.cnblogs.com/densen2014/p/23922062)
+6. [为什么越来越多人用 Rerank？](https://www.cnblogs.com/12lisu/p/24057648)
