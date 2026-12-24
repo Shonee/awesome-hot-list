@@ -1,29 +1,29 @@
 # 博客园热榜
 
-> 更新时间：2026-12-24 16:52:55
+> 更新时间：2026-12-25 00:30:44
 
 ## 最新帖子
 
-1. [在 Windows 上使用 WSL2 安装 Ubuntu 24.04 完整教程](https://www.cnblogs.com/lddzwxy/p/24068224)
-2. [11:10 那条对账 SQL：计划里多出来的 SubPlan 是怎么删掉的](https://www.cnblogs.com/azhe921/p/24068128)
-3. [client-go的Indexer三部曲之二：性能测试](https://www.cnblogs.com/bolingcavalry/p/24060383)
-4. [给 ijkplayer 续命 4 年后独立演进！开源播放器内核 FSPlayer v1.1.5 发布](https://www.cnblogs.com/debugly/p/24066607)
-5. [AI 智能体开发从零到企业实战（第 08 篇）：大语言模型的微调与模型适配：如何让通用 AI 变成企业专属 AI？](https://www.cnblogs.com/sun-10387834/p/24022737)
-6. [CogniviumDB 检索与图层深度解析：索引只给候选，真相永远回到权威](https://www.cnblogs.com/doiito/p/24065738)
-7. [12万Star的Caveman又火了：为什么让AI少说废话能省钱，缩写你的Prompt却会更贵？](https://www.cnblogs.com/uniqueDong/p/24065709)
-8. [从“人工串联”到“确定性保障”：vivo 活动保障平台建设实践](https://www.cnblogs.com/vivotech/p/24064903)
-9. [把 4 组数合成 3.4%，单看一组 22.9%：合并比例回答不了单个类目](https://www.cnblogs.com/choicesages/p/24064833)
-10. [从 0 开发 AI 排查工作台 Judge Dee](https://www.cnblogs.com/strick/p/24046656)
-11. [Agent 技能供应链投毒源码级复盘：从万级刷榜、扫描失效到五道工程防线](https://www.cnblogs.com/ting1/p/24064597)
-12. [MQTT 订阅体系 | 设备影子与命令-响应的 Topic 体系](https://www.cnblogs.com/hugogoos/p/24006820)
-13. [智能体主机扎堆发布，缺的是一个操作系统](https://www.cnblogs.com/codigger/p/24063945)
-14. [Conflua 开发历程之一：每天盯着一打终端看进度，我给自己搭了个聊天室](https://www.cnblogs.com/leoninew/p/24063309)
-15. [Redis进阶学习（七）—— 分布式锁的应用](https://www.cnblogs.com/mengyingblog/p/24058424)
-16. [百度地图个性化样式：setMapStyle 使用 styleId 和 styleJson（JSAPI 4.0）](https://www.cnblogs.com/map-3d-vis/p/24063121)
-17. [Windows 桌面自动化怎么做？pywinauto 控件级操作从装到跑通一篇讲完！](https://www.cnblogs.com/jinjiangongzuoshi/p/24062839)
-18. [深入 exec：为什么往命名空间里塞一个 print，就能截获用户脚本的所有输出](https://www.cnblogs.com/yellow3gold/p/24062803)
-19. [从零构建 MAUI 通用 H5 壳 (十一)  连接网络打印机](https://www.cnblogs.com/densen2014/p/23922062)
-20. [学完单片机下一步学什么？嵌入式能力分层地图与换层判据](https://www.cnblogs.com/zw-awa/p/24060344)
+1. [如何使用three.js/WebGL实现3D车辆检修库 之 作业位置与检查回执](https://www.cnblogs.com/yeyunfei/p/23647057/threejs-webgl-3d-transit-03)
+2. [一百篇之后：下一站想听什么，这次你说了算](https://www.cnblogs.com/zw-awa/p/24070725)
+3. [利用wxspark实现微信自动回复](https://www.cnblogs.com/I-will-be-different/p/24070698)
+4. [【高阶语法篇11-面向对象与魔法方法】动态属性拦截：`__getattr__` 与 `__setattr__` 的巧妙应用](https://www.cnblogs.com/yinjia/p/24026799)
+5. [L40S 服务器共享 Micromamba 环境配置](https://www.cnblogs.com/wuhaoliu/p/24070659)
+6. [Win11 右键菜单清理与精简工具推荐：OpenShellMenu（开源免费、零注入、支持一级菜单与打开方式分组管理）](https://www.cnblogs.com/pandajs163/p/24070520)
+7. [202612_DAY24_01_CPU的平均负载](https://www.cnblogs.com/SRE-0316-lph/p/24070474)
+8. [02-10分钟跑起第一个Known项目](https://www.cnblogs.com/known/p/24070422)
+9. [“编程语言不重要了”是 AI 时代最大的误区](https://www.cnblogs.com/shanyou/p/24070374)
+10. [【Azure 服务】什么是 Azure Bicep？](https://www.cnblogs.com/lulight/p/24070368)
+11. [老旧办公电脑安装Linux系统（3）——安装错误排查与更新仓库设置笔记](https://www.cnblogs.com/zwj365589/p/24070112)
+12. [写代码快 100 倍，项目为什么只快 1.66 倍？](https://www.cnblogs.com/leikooo/p/24069938)
+13. [AICon 大会实录｜宿度：从 Demo 到规模化交付——Agent 时代的 AI 基础设施演进](https://www.cnblogs.com/Qiniu-developer/p/24069787)
+14. [张高兴的 Raspberry Pi AI 开发指南：（四）使用 YOLO 和视觉语言模型识别图像](https://www.cnblogs.com/zhanggaoxing/p/24069378)
+15. [26软件技术基础/第四次作业/12.24/廖原、沈叙含](https://www.cnblogs.com/KomeijiMu/p/24069162)
+16. [在 Windows 上使用 WSL2 安装 Ubuntu 24.04 完整教程](https://www.cnblogs.com/lddzwxy/p/24068224)
+17. [11:10 那条对账 SQL：计划里多出来的 SubPlan 是怎么删掉的](https://www.cnblogs.com/azhe921/p/24068128)
+18. [client-go的Indexer三部曲之二：性能测试](https://www.cnblogs.com/bolingcavalry/p/24060383)
+19. [给 ijkplayer 续命 4 年后独立演进！开源播放器内核 FSPlayer v1.1.5 发布](https://www.cnblogs.com/debugly/p/24066607)
+20. [AI 智能体开发从零到企业实战（第 08 篇）：大语言模型的微调与模型适配：如何让通用 AI 变成企业专属 AI？](https://www.cnblogs.com/sun-10387834/p/24022737)
 
 ## 精华帖子
 
@@ -54,5 +54,5 @@
 2. [后端到底要学多少东西？](https://www.cnblogs.com/codigger/p/24053736)
 3. [.NET WebAssembly 应用程序没有后端，要怎么接 OAuth2？](https://www.cnblogs.com/jeff-tsai/p/24051278/polhem-oauth2-wasm)
 4. [分享一套能直接抄的 Agent 项目评测方案（附实操手册）](https://www.cnblogs.com/jinjiangongzuoshi/p/24052531)
-5. [如何使用three.js/WebGL实现3D智慧水务 之 泵组阀门与管段定位](https://www.cnblogs.com/yeyunfei/p/23647058/threejs-webgl-3d-water-01)
-6. [极简拼音输入法 开发纪实之一 了解 TSF API](https://www.cnblogs.com/hyb1/p/24057362)
+5. [极简拼音输入法 开发纪实之一 了解 TSF API](https://www.cnblogs.com/hyb1/p/24057362)
+6. [从零构建 MAUI 通用 H5 壳 (十一)  连接网络打印机](https://www.cnblogs.com/densen2014/p/23922062)
