@@ -1,6 +1,6 @@
 # 澎湃新闻热榜
 
-> 更新时间：2026-12-25 09:52:38
+> 更新时间：2026-12-25 17:00:57
 
 ## 热新闻
 
@@ -8,19 +8,19 @@
 2. [一牧场女工的慢性布病之困：不能劳动，却无法认定劳动能力障碍等级](https://www.thepaper.cn/newsDetail_forward_34778310)
 3. [实测7款国产大模型写年终总结，AI能读懂你的工作吗](https://www.thepaper.cn/newsDetail_forward_34592399)
 4. [大江东｜上海出租车新政：如何答好市民、司机的期待？](https://www.thepaper.cn/newsDetail_forward_34780316)
-5. [山西新绛县一化工厂爆炸5人失联，今年市县两级领导都曾到厂调研安全生产](https://www.thepaper.cn/newsDetail_forward_34774249)
-6. [青海省人大常委会原副主任鸟成云被查，长期在青海工作](https://www.thepaper.cn/newsDetail_forward_34778499)
-7. [日本前自卫官被判18个月监禁，自称受“神明”指引持刀闯中国使馆](https://www.thepaper.cn/newsDetail_forward_34774596)
-8. [马上评｜“李乃文在暗示谁”不该是个问题](https://www.thepaper.cn/newsDetail_forward_34776763)
-9. [马上评｜冬天穿短袖工装，魏家凉皮别对员工太“凉”](https://www.thepaper.cn/newsDetail_forward_34775262)
-10. [树兰（博鳌）医院：部分机构擅自使用院士团队名义进行商业背书，误导患者](https://www.thepaper.cn/newsDetail_forward_34775557)
-11. [直播丨“大音希声：八大山人诞辰四百周年书画艺术大展”线上专家导赏](https://www.thepaper.cn/newsDetail_forward_34761198)
-12. [美军演习逼近古巴，哈瓦那战备：“准备好用牛群运输武器补给”](https://www.thepaper.cn/newsDetail_forward_34774452)
-13. [郑州三名高中生因栏杆断裂坠楼一人高位截瘫，事故调查八年仍无定论](https://www.thepaper.cn/newsDetail_forward_34766373)
-14. [经济日报：人均GDP超10万元意味什么](https://www.thepaper.cn/newsDetail_forward_34782030)
-15. [新国标充电宝卖到400元，贵在哪、值不值](https://www.thepaper.cn/newsDetail_forward_34753987)
-16. [住建部部署明年房地产工作重点：推动基础制度平稳落地，“一项目一策”处置库存](https://www.thepaper.cn/newsDetail_forward_34779584)
-17. [巴西就1964年军政府时期迫害9名中国公民正式道歉](https://www.thepaper.cn/newsDetail_forward_34779019)
-18. [中央纪委国家监委公开通报六起违反中央八项规定精神典型问题](https://www.thepaper.cn/newsDetail_forward_34777987)
-19. [中国海警在黄岩岛附近海域紧急救援4名马来西亚籍船员](https://www.thepaper.cn/newsDetail_forward_34780148)
-20. [上交所优化REITs发行交易机制：强化审慎估值，改善长期资金参与条件](https://www.thepaper.cn/newsDetail_forward_34779192)
+5. [中央纪委国家监委公开通报六起违反中央八项规定精神典型问题](https://www.thepaper.cn/newsDetail_forward_34777987)
+6. [研究生考试后窗口期举办招聘会，多所高校呼吁学生不要“一条路走到黑”](https://www.thepaper.cn/newsDetail_forward_34779579)
+7. [青海省人大常委会原副主任鸟成云被查，长期在青海工作](https://www.thepaper.cn/newsDetail_forward_34778499)
+8. [言短意长｜“马车专业刚毕业，汽车已来了”作文题有新意](https://www.thepaper.cn/newsDetail_forward_34783540)
+9. [硕博培养新模式！“学位+急需高层次人才培养专项”管理办法来了](https://www.thepaper.cn/newsDetail_forward_34783298)
+10. [新国标充电宝卖到400元，贵在哪、值不值](https://www.thepaper.cn/newsDetail_forward_34753987)
+11. [经济日报：人均GDP超10万元意味什么](https://www.thepaper.cn/newsDetail_forward_34782030)
+12. [“中兴通讯ICT学院”十年账：一所山区高校的2445万元仲裁](https://www.thepaper.cn/newsDetail_forward_34769788)
+13. [人民锐评：美国的出口管制，中国的突破阶梯](https://www.thepaper.cn/newsDetail_forward_34783709)
+14. [休憩的不平等：AI短剧，还是纯过日子？](https://www.thepaper.cn/newsDetail_forward_34695129)
+15. [郑州三名高中生因栏杆断裂坠楼一人高位截瘫，事故调查八年仍无定论](https://www.thepaper.cn/newsDetail_forward_34766373)
+16. [有数·统计年鉴里的中国｜19省份交通事故死亡人数下降，全国非机动车死亡却接近翻倍](https://www.thepaper.cn/newsDetail_forward_34719205)
+17. [柯洁发文谈AI时代的思考：围棋比赛未因AI的出现而变得更加精彩](https://www.thepaper.cn/newsDetail_forward_34783972)
+18. [人民日报谈“网友心疼打工人”：每一份劳动都应被尊重和善待](https://www.thepaper.cn/newsDetail_forward_34779055)
+19. [江苏男子称卖手机所得款涉诈被陕西警方划扣，“对价真实合理却钱货两空”](https://www.thepaper.cn/newsDetail_forward_34668535)
+20. [河南一教师被举报吃空饷并在新疆直播卖玉，新野县纪委：收到举报正在核查](https://www.thepaper.cn/newsDetail_forward_34778174)

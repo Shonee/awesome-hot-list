@@ -1,6 +1,6 @@
 # GitHub热榜
 
-> 更新时间：2026-12-25 09:52:39
+> 更新时间：2026-12-25 17:01:00
 
 ## 每日趋势
 
@@ -55,12 +55,13 @@
 10. [Skills](https://github.com/MengTo/Skills)
 11. [context-mode](https://github.com/mksglu/context-mode)
 12. [plugins](https://github.com/cursor/plugins)
-13. [openui](https://github.com/thesysdev/openui)
-14. [skills](https://github.com/wondelai/skills)
-15. [t3code](https://github.com/pingdotgg/t3code)
-16. [stitch-skills](https://github.com/google-labs-code/stitch-skills)
-17. [skills](https://github.com/anthropics/skills)
-18. [lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar)
+13. [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)
+14. [openui](https://github.com/thesysdev/openui)
+15. [skills](https://github.com/wondelai/skills)
+16. [t3code](https://github.com/pingdotgg/t3code)
+17. [stitch-skills](https://github.com/google-labs-code/stitch-skills)
+18. [skills](https://github.com/anthropics/skills)
+19. [lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar)
 
 ## Java
 
@@ -103,9 +104,10 @@
 12. [Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam)
 13. [localthings](https://github.com/mbillow/localthings)
 14. [Wan2.2](https://github.com/Wan-Video/Wan2.2)
-15. [skills](https://github.com/google/skills)
-16. [openai-python](https://github.com/openai/openai-python)
-17. [agnes-video-generator](https://github.com/lcy362/agnes-video-generator)
+15. [VoiceStudio](https://github.com/debpalash/VoiceStudio)
+16. [skills](https://github.com/google/skills)
+17. [openai-python](https://github.com/openai/openai-python)
+18. [agnes-video-generator](https://github.com/lcy362/agnes-video-generator)
 
 ## Go
 
