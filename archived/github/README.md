@@ -1,6 +1,6 @@
 # GitHub热榜
 
-> 更新时间：2026-12-25 00:30:53
+> 更新时间：2026-12-25 09:52:39
 
 ## 每日趋势
 
@@ -34,11 +34,12 @@
 7. [plugins](https://github.com/openai/plugins)
 8. [Argus](https://github.com/Ray-lea/Argus)
 9. [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
-10. [hexstrike-ai](https://github.com/0x4m4/hexstrike-ai)
-11. [rune](https://github.com/anomalyco/rune)
-12. [openpilot](https://github.com/commaai/openpilot)
-13. [immich](https://github.com/immich-app/immich)
-14. [garak](https://github.com/NVIDIA/garak)
+10. [agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
+11. [hexstrike-ai](https://github.com/0x4m4/hexstrike-ai)
+12. [rune](https://github.com/anomalyco/rune)
+13. [openpilot](https://github.com/commaai/openpilot)
+14. [immich](https://github.com/immich-app/immich)
+15. [garak](https://github.com/NVIDIA/garak)
 
 ## 每月趋势
 
@@ -91,19 +92,20 @@
 1. [reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)
 2. [gemini-skills](https://github.com/google-gemini/gemini-skills)
 3. [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
-4. [hexstrike-ai](https://github.com/0x4m4/hexstrike-ai)
-5. [openpilot](https://github.com/commaai/openpilot)
-6. [garak](https://github.com/NVIDIA/garak)
-7. [Decepticon](https://github.com/BitterSecurity/Decepticon)
-8. [harness2](https://github.com/google-research/harness2)
-9. [DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks](https://github.com/MiaAI-Lab/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks)
-10. [tstack](https://github.com/t3dotgg/tstack)
-11. [Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam)
-12. [localthings](https://github.com/mbillow/localthings)
-13. [Wan2.2](https://github.com/Wan-Video/Wan2.2)
-14. [skills](https://github.com/google/skills)
-15. [openai-python](https://github.com/openai/openai-python)
-16. [agnes-video-generator](https://github.com/lcy362/agnes-video-generator)
+4. [agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
+5. [hexstrike-ai](https://github.com/0x4m4/hexstrike-ai)
+6. [openpilot](https://github.com/commaai/openpilot)
+7. [garak](https://github.com/NVIDIA/garak)
+8. [Decepticon](https://github.com/BitterSecurity/Decepticon)
+9. [harness2](https://github.com/google-research/harness2)
+10. [DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks](https://github.com/MiaAI-Lab/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks)
+11. [tstack](https://github.com/t3dotgg/tstack)
+12. [Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam)
+13. [localthings](https://github.com/mbillow/localthings)
+14. [Wan2.2](https://github.com/Wan-Video/Wan2.2)
+15. [skills](https://github.com/google/skills)
+16. [openai-python](https://github.com/openai/openai-python)
+17. [agnes-video-generator](https://github.com/lcy362/agnes-video-generator)
 
 ## Go
 

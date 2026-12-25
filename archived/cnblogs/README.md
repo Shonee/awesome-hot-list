@@ -1,29 +1,29 @@
 # 博客园热榜
 
-> 更新时间：2026-12-25 05:35:40
+> 更新时间：2026-12-25 09:52:33
 
 ## 最新帖子
 
-1. [如何使用three.js/WebGL实现3D车辆检修库 之 作业位置与检查回执](https://www.cnblogs.com/yeyunfei/p/23647057/threejs-webgl-3d-transit-03)
-2. [一百篇之后：下一站想听什么，这次你说了算](https://www.cnblogs.com/zw-awa/p/24070725)
-3. [利用wxspark实现微信自动回复](https://www.cnblogs.com/I-will-be-different/p/24070698)
-4. [【高阶语法篇11-面向对象与魔法方法】动态属性拦截：`__getattr__` 与 `__setattr__` 的巧妙应用](https://www.cnblogs.com/yinjia/p/24026799)
-5. [L40S 服务器共享 Micromamba 环境配置](https://www.cnblogs.com/wuhaoliu/p/24070659)
-6. [Win11 右键菜单清理与精简工具推荐：OpenShellMenu（开源免费、零注入、支持一级菜单与打开方式分组管理）](https://www.cnblogs.com/pandajs163/p/24070520)
-7. [202612_DAY24_01_CPU的平均负载](https://www.cnblogs.com/SRE-0316-lph/p/24070474)
-8. [02-10分钟跑起第一个Known项目](https://www.cnblogs.com/known/p/24070422)
-9. [“编程语言不重要了”是 AI 时代最大的误区](https://www.cnblogs.com/shanyou/p/24070374)
-10. [【Azure 服务】什么是 Azure Bicep？](https://www.cnblogs.com/lulight/p/24070368)
-11. [老旧办公电脑安装Linux系统（3）——安装错误排查与更新仓库设置笔记](https://www.cnblogs.com/zwj365589/p/24070112)
-12. [写代码快 100 倍，项目为什么只快 1.66 倍？](https://www.cnblogs.com/leikooo/p/24069938)
-13. [AICon 大会实录｜宿度：从 Demo 到规模化交付——Agent 时代的 AI 基础设施演进](https://www.cnblogs.com/Qiniu-developer/p/24069787)
-14. [张高兴的 Raspberry Pi AI 开发指南：（四）使用 YOLO 和视觉语言模型识别图像](https://www.cnblogs.com/zhanggaoxing/p/24069378)
-15. [26软件技术基础/第四次作业/12.24/廖原、沈叙含](https://www.cnblogs.com/KomeijiMu/p/24069162)
-16. [在 Windows 上使用 WSL2 安装 Ubuntu 24.04 完整教程](https://www.cnblogs.com/lddzwxy/p/24068224)
-17. [11:10 那条对账 SQL：计划里多出来的 SubPlan 是怎么删掉的](https://www.cnblogs.com/azhe921/p/24068128)
-18. [client-go的Indexer三部曲之二：性能测试](https://www.cnblogs.com/bolingcavalry/p/24060383)
-19. [给 ijkplayer 续命 4 年后独立演进！开源播放器内核 FSPlayer v1.1.5 发布](https://www.cnblogs.com/debugly/p/24066607)
-20. [AI 智能体开发从零到企业实战（第 08 篇）：大语言模型的微调与模型适配：如何让通用 AI 变成企业专属 AI？](https://www.cnblogs.com/sun-10387834/p/24022737)
+1. [CogniviumDB 语义与治理层深度解析：证据优先、代际化、失败关闭的可审计知识引擎](https://www.cnblogs.com/doiito/p/24073514)
+2. [从 GL 迁到 JSAPI 4.0，apiVersion 和 uiVersion 各管什么](https://www.cnblogs.com/beyondma/p/24073449)
+3. [echarts 图表标线 markLine的详细讲解](https://www.cnblogs.com/IwishIcould/p/24049840)
+4. [给用户开放正则后，10 秒超时为什么救不了场](https://www.cnblogs.com/yellow3gold/p/24073242)
+5. [从零构建 MAUI 通用 H5 壳 (十三)  整理 H5 SDK 和演示页面](https://www.cnblogs.com/densen2014/p/23922076)
+6. [Conflua 开发历程之二：不劫持终端，聊天室怎么和本地 Agent 双向对话](https://www.cnblogs.com/leoninew/p/24065426)
+7. [如何使用three.js/WebGL实现3D车辆检修库 之 作业位置与检查回执](https://www.cnblogs.com/yeyunfei/p/23647057/threejs-webgl-3d-transit-03)
+8. [一百篇之后：下一站想听什么，这次你说了算](https://www.cnblogs.com/zw-awa/p/24070725)
+9. [利用wxspark实现微信自动回复](https://www.cnblogs.com/I-will-be-different/p/24070698)
+10. [【高阶语法篇11-面向对象与魔法方法】动态属性拦截：`__getattr__` 与 `__setattr__` 的巧妙应用](https://www.cnblogs.com/yinjia/p/24026799)
+11. [L40S 服务器共享 Micromamba 环境配置](https://www.cnblogs.com/wuhaoliu/p/24070659)
+12. [Win11 右键菜单清理与精简工具推荐：OpenShellMenu（开源免费、零注入、支持一级菜单与打开方式分组管理）](https://www.cnblogs.com/pandajs163/p/24070520)
+13. [202612_DAY24_01_CPU的平均负载](https://www.cnblogs.com/SRE-0316-lph/p/24070474)
+14. [02-10分钟跑起第一个Known项目](https://www.cnblogs.com/known/p/24070422)
+15. [“编程语言不重要了”是 AI 时代最大的误区](https://www.cnblogs.com/shanyou/p/24070374)
+16. [【Azure 服务】什么是 Azure Bicep？](https://www.cnblogs.com/lulight/p/24070368)
+17. [老旧办公电脑安装Linux系统（3）——安装错误排查与更新仓库设置笔记](https://www.cnblogs.com/zwj365589/p/24070112)
+18. [写代码快 100 倍，项目为什么只快 1.66 倍？](https://www.cnblogs.com/leikooo/p/24069938)
+19. [AICon 大会实录｜宿度：从 Demo 到规模化交付——Agent 时代的 AI 基础设施演进](https://www.cnblogs.com/Qiniu-developer/p/24069787)
+20. [张高兴的 Raspberry Pi AI 开发指南：（四）使用 YOLO 和视觉语言模型识别图像](https://www.cnblogs.com/zhanggaoxing/p/24069378)
 
 ## 精华帖子
 

@@ -1,29 +1,29 @@
 # 新浪热榜
 
-> 更新时间：2026-12-25 05:35:44
+> 更新时间：2026-12-25 09:52:41
 
 ## 新闻热榜
 
-1. [股海导航_2026年12月24日_沪深股市公告与交易提示](https://finance.sina.com.cn/stock/s/2026-12-24/doc-inkfeqyn7491450.shtml)
-2. [央企原董事长、原总经理同日被查](https://news.sina.com.cn/c/2026-12-24/doc-inkfhazz6857404.shtml)
-3. [致4死6伤，全球最大压缩空气储能项目坍塌事故调查报告公布](https://news.sina.com.cn/c/2026-12-24/doc-inkffsmy7456234.shtml)
-4. [四天四件事，国家发改委密集出招](https://news.sina.com.cn/c/2026-12-24/doc-inkfhazn1157188.shtml)
-5. [空军“试飞英雄”黄炳新首飞“飞豹”前遗书公开](https://mil.news.sina.com.cn/zonghe/2026-12-10/doc-inkcrskp8845987.shtml)
-6. [事关稳市！央行行长潘功胜与证监会主席吴清会谈](https://news.sina.com.cn/c/2026-12-24/doc-inkffsmy7463278.shtml)
-7. [奇瑞汽车发布情况说明](https://news.sina.com.cn/c/2026-12-24/doc-inkffwuc6950375.shtml)
-8. [金与正的老领导，“火箭式”晋升](https://news.sina.com.cn/w/2026-12-24/doc-inkfevft6325839.shtml)
-9. [元旦春节将至，中办、国办印发《通知》](https://news.sina.com.cn/c/2026-12-24/doc-inkffsnf7005020.shtml)
-10. [报道：特朗普虽有保留，仍将签署大规模出口管制法案](https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhiik1133374.shtml)
-11. [2027年度载人航天飞行任务清单来了](https://news.sina.com.cn/o/2026-12-24/doc-inkffnei7061820.shtml)
-12. [派奖第21期！双色球8注767万 奖池余额13.6亿](https://sports.sina.com.cn/l/2026-12-24/doc-inkfhcac7480519.shtml)
+1. [央企原董事长、原总经理同日被查](https://news.sina.com.cn/c/2026-12-24/doc-inkfhazz6857404.shtml)
+2. [俄罗斯宣布对日反制](https://news.sina.com.cn/w/2026-12-25/doc-inkfhyfk7112217.shtml)
+3. [稳楼市、保安居、公积金再发力，2027房地产“路线图”来了](https://news.sina.com.cn/o/2026-12-24/doc-inkfhazz6914959.shtml)
+4. [社评：闯馆凶犯被轻判，让人想起二战前日本](https://news.sina.com.cn/o/2026-12-25/doc-inkfhiix6826451.shtml)
+5. [双方声明均强调稳定，两国关系仍面临考验，中美“休战”延期让世界松口气](https://news.sina.com.cn/c/2026-12-25/doc-inkfhyft7169520.shtml)
+6. [中国很生气](https://news.sina.com.cn/zx/2026-12-25/doc-inkfhyft7198382.shtml)
+7. [致4死6伤，全球最大压缩空气储能项目坍塌事故调查报告公布](https://news.sina.com.cn/c/2026-12-24/doc-inkffsmy7456234.shtml)
+8. [四天四件事，国家发改委密集出招](https://news.sina.com.cn/c/2026-12-24/doc-inkfhazn1157188.shtml)
+9. [奇瑞汽车发布情况说明](https://news.sina.com.cn/c/2026-12-24/doc-inkffwuc6950375.shtml)
+10. [“老虎”孙绍骋被通报：要求私企设立豪华装修私人会所，并饮用高档酒水](https://finance.sina.com.cn/jjxw/2026-12-24/doc-inkffsnf6947732.shtml)
+11. [江西一村支书被情人举报婚内出轨生育三胞胎，当地通报](https://news.sina.com.cn/zx/2026-12-25/doc-inkfhyfr6598626.shtml)
+12. [配合美国封锁措施 以色列据称正筹划对伊军事行动](https://news.sina.com.cn/w/2026-12-25/doc-inkfhprq7259663.shtml)
 13. [签了！孟加拉国官宣采购歼-10CE](https://news.sina.com.cn/zx/2026-12-24/doc-inkffnei7025373.shtml)
-14. [“老虎”孙绍骋被通报：要求私企设立豪华装修私人会所，并饮用高档酒水](https://finance.sina.com.cn/jjxw/2026-12-24/doc-inkffsnf6947732.shtml)
-15. [羊年春晚吉祥物“善绵绵”遭山寨：成本低至20元，工厂看图打版赶制仿品，有商家称超2万人预订](https://news.sina.com.cn/s/2026-12-24/doc-inkffwuc6931815.shtml)
-16. [特朗普暗示倾向否决芯片管制法案：担心引发“严重贸易战” “芯片市场在崩盘！”](https://finance.sina.com.cn/stock/bxjj/2026-12-24/doc-inkfeqyn7442851.shtml)
-17. [马凯硕：中国明明有力量却不动手，这相当了不起](https://news.sina.com.cn/c/2026-12-24/doc-inkfffwm7048663.shtml)
-18. [“全球舆论对华风向，变了”](https://news.sina.com.cn/w/2026-12-24/doc-inkfevha1296978.shtml)
-19. [散户投资者持续抄底英伟达，专业投资者转向美光](https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfhazn1184332.shtml)
-20. [马斯克售价29990美元的特斯拉Cybercab，或将给投资者敲响警钟](https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhiix6817931.shtml)
+14. [山西太原“11·8”重大火灾细节披露：宾馆客人失去逃生最佳时机](https://news.sina.com.cn/o/2026-12-24/doc-inkfffvw1252781.shtml)
+15. [操盘必读：影响股市利好或利空消息_2026年12月25日_财经新闻](https://finance.sina.com.cn/stock/cpbd/2026-12-25/doc-inkfhyfa0918356.shtml)
+16. [财经早报丨特朗普称将签署芯片出口管制法案，央行、证监会共同研究资本市场稳市工作丨2026年12月25日](https://finance.sina.com.cn/stock/y/2026-12-25/doc-inkfhyfr6607509.shtml)
+17. [派奖第21期！双色球8注767万 奖池余额13.6亿](https://sports.sina.com.cn/l/2026-12-24/doc-inkfhcac7480519.shtml)
+18. [元旦春节将至，中办、国办印发《通知》](https://news.sina.com.cn/c/2026-12-24/doc-inkffsnf7005020.shtml)
+19. [InXinjiang(146)｜飞越半个地球，这位美国市议员在新疆找到了什么？](https://news.sina.com.cn/xw/2026-12-24/doc-inkfhazn1125647.shtml)
+20. [上海一老板涉7亿刑案潜逃国外，此前他生活奢靡，豪宅惊人](https://news.sina.com.cn/c/2026-12-24/doc-inkfffwp7592237.shtml)
 
 ## 财经热榜
 
