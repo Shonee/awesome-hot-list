@@ -1,57 +1,36 @@
 # 微信文章热榜
 
-> 更新时间：2026-12-25 17:00:54
+> 更新时间：2026-12-26 00:36:24
 
 ## 24h 热文榜
 
-1. [京东发布年终奖计划](https://mp.weixin.qq.com/s?__biz=Mzg5MzEyNzEwNQ%3D%3D&chksm=c10b0c85d617024a01ceaf330126ccbb5bed0341400a5e00debf8030db88ab7bfe495e245ad2&idx=1&mid=2247892564&scene=126&sessionid=1798172829&sn=93078d243b486fc136e1754093f4ea45&wxdesk_comment_id=4841488686636793858)
-2. [“赚钱更难了？”心明眼亮看清新趋势——再谈警惕所谓“经济寒冬论”流感病毒](https://mp.weixin.qq.com/s?__biz=MjM5MjAxNDM4MA%3D%3D&chksm=bc55e71e074148098a1ee7b4a16a4614007f795b700fabc12e20ad4e16263235af57df1fecbf&idx=1&mid=2667052535&scene=126&sessionid=1798171271&sn=7f5a572db9b7f8d2665cc9f2138fddba&wxdesk_comment_id=4841484182658973698)
-3. [我前妻是高速收费员，
-昨天回老家遇上了，
-她悄悄说[嘘]：
-快走，不收你钱！
-我心存感激，以为......
-她还爱着我[害羞]，
-没想到今天回城上不了高速[流泪]，
-进黑名单了！[尴尬][尴尬][尴尬]](https://mp.weixin.qq.com/s?__biz=MzA3NjU5ODcwNg%3D%3D&chksm=8ac216e98ae81cf16166e9040fd88dc505442edcb01c2b7888313d10e3b17bcd997c4cf01c66&idx=1&mid=2448804599&scene=126&sessionid=1798130138&sn=80cbf7f9417d25e7781c5eb4d2b51737&wxdesk_comment_id=4837761677981057025)
-4. [中共中央组织部 人力资源社会保障部 关于表彰全国老干部工作先进集体和先进个人的决定](https://mp.weixin.qq.com/s?__biz=MzA4ODUzNjAxOA%3D%3D&chksm=8b36da598afb7d40e67b9774398aed7797fa9002d473a577fd85178a0cfe2cd5dbce96ac6ff9&idx=1&mid=2671372466&scene=126&sessionid=1798146127&sn=bfd1d5f0f3da8f9af13c33445ca6313b&wxdesk_comment_id=4840044081751621633)
-5. [中共中央组织部 中共中央宣传部 人力资源社会保障部 科技部 关于表彰2026年全国杰出专业技术人才和中华技能大奖获奖者的决定](https://mp.weixin.qq.com/s?__biz=MzA4ODUzNjAxOA%3D%3D&chksm=8bf1381698268d193afd9aa8171a858aca2b774d7accb2e49e2d68bdf81623f9e4f84942ebe8&idx=1&mid=2671372467&scene=126&sessionid=1798146127&sn=e8c61e662fa0e33adc8104768c071075&wxdesk_comment_id=4840044859996340229)
-6. [请记住，12月24日是长津湖战役胜利的日子](https://mp.weixin.qq.com/s?__biz=MzA4MzgyOTYyMQ%3D%3D&chksm=85c83cb04e302bdbe01fe76d6bb00447e604dca30c389bed12ce2cc7860a7948906e63a7bdc4&idx=1&mid=2652425368&scene=126&sessionid=1798145886&sn=32608cf8516ba081ae997a4fc2e315ae&wxdesk_comment_id=4840017870522515460)
-7. [一图看懂✅全国大学梯队分层！](https://mp.weixin.qq.com/s?__biz=MzcwNDQ1NDUwNw%3D%3D&chksm=f5fada68f6abd1473a12a98f775a12591a9ce472ce862abe939e5e6804dc77591a1866df5231&idx=1&mid=2247489404&scene=126&sessionid=1798130114&sn=72b4f35bfd93cda23ecb9b3fd167439f&wxdesk_comment_id=4840201852375269385)
-8. [1、正月生是来还债的
-2、二月生是来报恩的
-3、三月生是来享福的
-4、四月生是来历劫的
-5、五月生是来寻缘的
-6、六月生是来积福的
-7、七月生是来探秘的
-8、八月生是来修心的
-9、九月生是来结缘的
-10、十月生是来转运的
-11、十一月生是来悟道的
-12、十二月是来化缘的
-你是几月生？评论区聊聊[吃瓜]
-
-学习资料免费下载↓↓↓](https://mp.weixin.qq.com/s?__biz=MzU4NjA1NjQ3Mw%3D%3D&chksm=ff1e236744e38464b5457946ca90fad2bfbf91062756264844a77d44d70c88d88da75d051b3c&idx=1&mid=2248352538&scene=126&sessionid=1798124022&sn=5eaf0c1d767cf1fa68b41915b019a801&wxdesk_comment_id=4839930545616814088)
-9. [“明星赵丽颖获评一级演员”系乌龙，赵丽颖方回应：名字重叠是一个希望奔赴美好愿景的“误会”；同名演员：基本没有影响自己](https://mp.weixin.qq.com/s?__biz=MzU1NTcxODQ0OQ%3D%3D&chksm=facd73838298d772da8b5c53578e0cc81b2b0e9f3f4155e4a40266d3133161b3794b93d5d601&idx=1&mid=2248003104&scene=126&sessionid=1798142575&sn=d2d029b95d67750bfd116fa0e65839db&wxdesk_comment_id=4840277014102458369)
-10. [“你敢混，我就敢开”，机车返厂维修14天未解决，张雪当场开除技师](https://mp.weixin.qq.com/s?__biz=MjM5MjA4MjA4MA%3D%3D&chksm=bcdfa0d19476e4379eefe58c5fd03af379cbd43c5723a0a2f839be96ebbbb5602d761583c618&idx=1&mid=2655413793&scene=126&sessionid=1798129186&sn=fbd11f5c5b78f1fd419183be32ff0e96&wxdesk_comment_id=4840281816815304706)
-11. [李某生被吊钩砸中，抢救无效死亡，官方披露调查报告](https://mp.weixin.qq.com/s?__biz=MjM5MjA4MjA4MA%3D%3D&chksm=bc78ae91732c997ea3544ca9bf91c3fa28f60aad3a9ba90cd25e2382416fe23acd2d70d221e8&idx=1&mid=2655413923&scene=126&sessionid=1798129168&sn=a9feb062fd20d62281318f75f20fa150&wxdesk_comment_id=4840579697073913856)
-12. [八旬老人将88万元房屋过户给儿子儿媳，成交价39万元却一直没到账，儿子称“本来就是送我的”，法院判了](https://mp.weixin.qq.com/s?__biz=MjM5MDk1NzQzMQ%3D%3D&chksm=bc9510d8f1fb43601fbeae32e7fe9aba580c7325f308439f95261b9ef71b687dab709f9b5e14&idx=1&mid=2654178282&scene=126&sessionid=1798128859&sn=16d1d15c637b25339cd7f1a40b476eea&wxdesk_comment_id=4840615922337316869)
-13. [孟加拉国官宣采购中国歼-10CE，“战机20架，总预算约23亿美元”](https://mp.weixin.qq.com/s?__biz=MjM5MjA4MjA4MA%3D%3D&chksm=bcb89c55e6739c6b97a16326e5113ad450d048d24f17ad48e6777c3f3e2284c4f865be058786&idx=1&mid=2655413872&scene=126&sessionid=1798129176&sn=41f1f7562e254f3b6314478a86c39c5c&wxdesk_comment_id=4840425662299701253)
-14. [某局长在职时帮老板拿项目，约好退休后再收300万“感谢费”，退休3年后再次联系老板兑现；最终被开除党籍并追究刑事责任](https://mp.weixin.qq.com/s?__biz=MjM5MDk1NzQzMQ%3D%3D&chksm=bc211ed1e800fd3a680a6ff8982f55811247252ae4cebc50ece167c2f337e9206c547814f2f9&idx=1&mid=2654178220&scene=126&sessionid=1798128859&sn=3929157fd4efc975a49c39191ca5055f&wxdesk_comment_id=4840422618761003008)
-15. [签了！孟加拉国官宣采购歼-10CE](https://mp.weixin.qq.com/s?__biz=MjM5MDk1NzQzMQ%3D%3D&chksm=bcc3670d4e21a53965c6cf922f79d68e4b655fa2bc5569cb57ed27881f58fd154c2c19191f11&idx=1&mid=2654178183&scene=126&sessionid=1798128859&sn=6682c21ac6df4d756b230d661555a4fe&wxdesk_comment_id=4840334310794067971)
-16. [女子住中间楼层不开地暖，称靠邻居家热量过冬，室内暖到17℃！网友炸锅；专家：能借热，但很难“蹭”出同样温暖](https://mp.weixin.qq.com/s?__biz=MjM5MDk1NzQzMQ%3D%3D&chksm=bc3c0350307f19e58e8817e1c15080a19ff95f14277498960678fbe7a4336af18f2c42ff55b0&idx=1&mid=2654178248&scene=126&sessionid=1798128859&sn=4b976b8e048115da159b07d8455f8332&wxdesk_comment_id=4840485914314801153)
-17. [男子长期购买彩票从未中奖，想一夜暴富，凌晨撬门入店盗走价值4万余元“刮刮乐”刮到天亮；警方：已刑拘](https://mp.weixin.qq.com/s?__biz=MjM5MDk1NzQzMQ%3D%3D&chksm=bc4d380fd209a83b84147540db40c233daf261f8634fa89fc2e1abcd6bc79b6151d20e6f5b10&idx=1&mid=2654178154&scene=126&sessionid=1798128859&sn=1e03fd2ab3cfe960fdd4b6542e13dd11&wxdesk_comment_id=4840259912212938758)
-18. [男子长期购买彩票从未中奖，凌晨撬门入店盗走价值4万余元“刮刮乐”刮到天亮；警方：已刑拘](https://mp.weixin.qq.com/s?__biz=MzU1NTcxODQ0OQ%3D%3D&chksm=fa87621a7aa4afd3d23bd7b641b3c71ae00644a2557c192c67a89379f307bb78a2e0b1642751&idx=1&mid=2248003212&scene=126&sessionid=1798142575&sn=86d1708a1b8e91a0160ba56a5a32f758&wxdesk_comment_id=4840387440295329792)
-19. [多地已明确跨年夜不组织官方庆祝活动](https://mp.weixin.qq.com/s?__biz=MjM5MjA4MjA4MA%3D%3D&chksm=bcdfb716061cae17c8fc212a85a8dd921f2e37b9f7e083ba96a723dee9fe7e30804534ecaa74&idx=2&mid=2655413934&scene=126&sessionid=1798129168&sn=baf8cd9c5532a872210995fe0ca49983&wxdesk_comment_id=4840624206826635266)
-20. [曝AI部门负责人吴永辉将离开字节跳动，知情人士透露：或出于个人和家庭方面的考虑，后续将回到美国硅谷工作生活](https://mp.weixin.qq.com/s?__biz=MjM5MjA4MjA4MA%3D%3D&chksm=bc55324d7a708fddc181caeb614219704a13d5daee1f13aacfc8a9c04454c9a8795c57c13d7a&idx=1&mid=2655413981&scene=126&sessionid=1798129168&sn=5d3bab3f8c447f205e2c2dcfc42dacf4&wxdesk_comment_id=4840715695552397319)
-21. [打虎！鸟成云被查](https://mp.weixin.qq.com/s?__biz=MzA5MDA0NDA4NA%3D%3D&chksm=8a1bb5956482b78d2825b2808c6934f947f7f52daf60d94477e8dd8f61f4e281d3c6103e3b33&idx=1&mid=2651569841&scene=126&sessionid=1798129226&sn=6a247543b2100a0db6fb3ef674167d75&wxdesk_comment_id=4840468813081264128)
-22. [华尔街：沪深300明年或涨20%](https://mp.weixin.qq.com/s?__biz=Mzg5MzEyNzEwNQ%3D%3D&chksm=c110880e598d236cfb89701196bc98edd5beb1d77a31303a17ee047ef8ccdd5ed6f29d5de696&idx=1&mid=2247892235&scene=126&sessionid=1798129860&sn=173f491bb8b649d00b68ab28d4bdac08&wxdesk_comment_id=4840298861141360646)
-23. [建行支付立减金活动合集](https://mp.weixin.qq.com/s?__biz=MjM5MTA4Mzc2MQ%3D%3D&chksm=a7006133421f9bca1a024b5835bce6b56139d52af82b8d2de38f6f65e9a7c79b3dc033405055&idx=1&mid=2247730057&scene=126&sessionid=1798129614&sn=aefb9e6eb0727042e8187f39e7523218&wxdesk_comment_id=4840337777202511877)
-24. [鸟成云被查](https://mp.weixin.qq.com/s?__biz=MTI0MDU3NDYwMQ%3D%3D&chksm=7b09924cf73d654f3511c4a07d5e2625281753ba0287fba0273c202c8c0206869203aa3364f4&idx=1&mid=2658001176&scene=126&sessionid=1798128603&sn=748e767e172a9432b6a28cb6ad2ca639&wxdesk_comment_id=4840471737064603651)
-25. [睡前爱一起做这件事的伴侣，性福指数最高](https://mp.weixin.qq.com/s?__biz=MzA4NjcyMDU1NQ%3D%3D&chksm=9e9a43f92a340025e3c7d143d8b7cf89a885c7df7d2d91fed5e763f23a88fae58b1fff5dbaec&idx=1&mid=2247941543&scene=126&sessionid=1798128581&sn=e852dd15a154982b5923e5e15347b932&wxdesk_comment_id=4840531822247772160)
-26. [公 告](https://mp.weixin.qq.com/s?__biz=MzI2NTQzNjc2MA%3D%3D&chksm=ebfd973b1309d34648c5d73466ca809a922b908f4589835077b1c998a0a890a5e06bbf847128&idx=1&mid=2247761675&scene=126&sessionid=1798128749&sn=318d7c6bacbd1aa38f13465989c7b1eb&wxdesk_comment_id=4840131684169515008)
-27. [钱钟书：人活到一定境界，闭门、闭口、闭心](https://mp.weixin.qq.com/s?__biz=MjM5MDc0NTY2OA%3D%3D&chksm=bc8f7eef2d458d6f7c6175be0c2b1168111ffcd87a0bbac0d8a53417ccca0e78de6d52f5caec&idx=1&mid=2651904320&scene=126&sessionid=1798129131&sn=e640b53e05d7fe2fe12a9f24dfe1eb72&wxdesk_comment_id=4840600889734316037)
-28. [方向盘加热要额外付费才能解锁，合理吗？](https://mp.weixin.qq.com/s?__biz=MTI0MDU3NDYwMQ%3D%3D&chksm=7be62f1a5dc4d1c628a7d4670737b060b5a5fd1663e75f46613a8349bfb789f86b7a14e7643c&idx=1&mid=2658001137&scene=126&sessionid=1798128603&sn=97b543cc884c43dfe2eed7aa03fd1e11&wxdesk_comment_id=4840374429564125186)
-29. [【夜读】战胜拖延的方法，不只有自律](https://mp.weixin.qq.com/s?__biz=MjM5MjAxNDM4MA%3D%3D&chksm=bca1b75c22c91d995d489d1cbec2db7ff63137efaf4961bc5c1d8a9cc0abd6f1851fcf4c597e&idx=1&mid=2667052435&scene=126&sessionid=1798128126&sn=5bd85d3bc0ddf19b9725ed86b915ee8f&wxdesk_comment_id=4840662804724678661)
-30. [鸟成云被查！](https://mp.weixin.qq.com/s?__biz=MjM5MjAxNDM4MA%3D%3D&chksm=bc2f15fce604c2b2953c6e62fc7fa8fefb500da29fd5afd021e7a77226a545be611a499ad1b3&idx=1&mid=2667052407&scene=126&sessionid=1798128126&sn=ef4083e02abba416304d04c9db54dee6&wxdesk_comment_id=4840466883734896643)
+1. [外媒：日本足协考虑退出亚足联！](https://mp.weixin.qq.com/s?__biz=MjM5MDE4NTk4MA==&mid=2651028340&idx=1&sn=b612e6bc44b7f64c1c034c5069755023#rd)
+2. [漫威快要把自己玩死了的深层原因](https://mp.weixin.qq.com/s?__biz=MzUzMjY0NDY4Ng==&mid=2247505154&idx=1&sn=37eb816bac002496facd3752d1303fc1#rd)
+3. [幽兰拿铁再升级！正儿八经的奶茶再多搞点！](https://mp.weixin.qq.com/s?__biz=MzU5NDg3NjkzOQ==&mid=2247661278&idx=1&sn=79655fbf71aa401b50250b67faecdb65#rd)
+4. [重磅！开山论文被锤造假，全球 15 年研究白费，上百亿经费打水漂？](https://mp.weixin.qq.com/s?__biz=MTg0MzMwODA0MQ==&mid=2653650655&idx=1&sn=d225c846dd71f0d8886acd12ab05f182#rd)
+5. [正常的乳头，长什么样？这 3 种变化，可能是乳腺癌！](https://mp.weixin.qq.com/s?__biz=Mzg3ODMwNDYwMw==&mid=2247606317&idx=1&sn=149bee4aff14071f41a8c94b4c1355d9#rd)
+6. [刚刚，中国“正下方的国家”宣布免签！](https://mp.weixin.qq.com/s?__biz=MzkyNzIwODI3OA==&mid=2247687779&idx=1&sn=fe8cfb5fa81b4953c74635e7f1e5a3a6#rd)
+7. [王心凌发声明：已超出交往分寸，请立即停止](https://mp.weixin.qq.com/s?__biz=MzY4MTMzNzUwNA==&mid=2247491635&idx=1&sn=15778b4b0db46895e032f40afc94ab60#rd)
+8. [这个习惯真能抗癌！13 种癌症风险显著下降](https://mp.weixin.qq.com/s?__biz=MjA1ODMxMDQwMQ==&mid=2658101139&idx=1&sn=f9244ab0aec99024ce6d4860c1dd07de#rd)
+9. [特斯拉首次向外部客户交付Cybercab：售价29990美元，无方向盘、踏板](https://mp.weixin.qq.com/s?__biz=MzkyNjI0MTk0MQ==&mid=2247566515&idx=1&sn=3a432b9ff9757b69594d7162de5c3512#rd)
+10. [犹太人破防了](https://mp.weixin.qq.com/s?__biz=MzA5OTk4NDYwMw==&mid=2651618876&idx=1&sn=5ed8e54e14ce627519b5cd4eb793c6af#rd)
+11. [李乃文风波升级！他的沦陷，是娱乐圈的悲哀](https://mp.weixin.qq.com/s?__biz=MzE5MTU3NzIyMg==&mid=2247488332&idx=1&sn=cda0bf7f1a6546b6935a4ac9f0b07cf7#rd)
+12. [BLG冠军皮肤——格温鳄了，我把鳄鱼缝进了格温的冠军皮](https://mp.weixin.qq.com/s?__biz=MzY4NDQ4MTY5Mw==&mid=2247484956&idx=2&sn=31e68514b5c2908b0a5564df5c8b7053#rd)
+13. [12.25更新公告：掌灯迎元旦，新年好运来！](https://mp.weixin.qq.com/s?__biz=MzkzNTUxMzEyNw==&mid=2247492331&idx=1&sn=44b0c5fcdd6d2ae819f66ecf1e56a609#rd)
+14. [虚假律师函、百亿补贴、退费通知…收到这类快递，举报立奖5元！](https://mp.weixin.qq.com/s?__biz=MjM5MzMwNTIyNQ==&mid=2889544285&idx=1&sn=3985e1c57c9bc95b946827c38b553828#rd)
+15. [“蒜辣”不管了！疯四连疯两天](https://mp.weixin.qq.com/s?__biz=MjM5MzYxMjI0NQ==&mid=2659321877&idx=2&sn=88aa12eba04c748c1bf092f00f375711#rd)
+16. [关于打击有偿协助违规账号解封行为的公告](https://mp.weixin.qq.com/s?__biz=MzA5MzEzNDg3MQ==&mid=2652786332&idx=1&sn=6b38c35aa07b1d3098ddd38575bf7eeb#rd)
+17. [发售⏰：Mini DUCKOO在一起YA系列毛绒挂件](https://mp.weixin.qq.com/s?__biz=MjM5NzczNTA4MA==&mid=2664213962&idx=1&sn=6dc844c4b26f6ea04a47531896c0c53d#rd)
+18. [女生的快乐其实很纯粹，都藏在一桩桩小事里](https://mp.weixin.qq.com/s?__biz=MzIwNzA0MDcxNg==&mid=2648826638&idx=1&sn=f436ca6008ee860b2b84196338eaa0b1#rd)
+19. [武汉三名学生捡到一条万元“足金”手链，送到派出所后以为没事了，不料几天后失主直接送了一封信到他们学校](https://mp.weixin.qq.com/s?__biz=Mzk3NTQ2MTA4OA==&mid=2247727780&idx=1&sn=1e768029688c6e4a046bbfcfb92c1693#rd)
+20. [分居一年后，老田也有了新孩子。](https://mp.weixin.qq.com/s?__biz=MzU5ODUwNTk3Mw==&mid=2247535000&idx=1&sn=871c9f01435aa111ebc14f87a1b2f4a6#rd)
+21. [当四驱不再稀缺，奥迪E7X凭什么掌控冰面？](https://mp.weixin.qq.com/s?__biz=Mzg5NTEzNDI0NQ==&mid=2247540649&idx=1&sn=d3d6c2224698ceb39625e6119dacd745#rd)
+22. [坏消息：女性机器人一旦普及，最先贬值的不是婚姻也不是生育](https://mp.weixin.qq.com/s?__biz=MzYyMjAyMTI3MQ==&mid=2247488461&idx=1&sn=794414dbdd54ef395af6ac503cbd2e76#rd)
+23. [泉州、西安、开封、徐州多地明确，跨年夜不组织官方庆祝活动](https://mp.weixin.qq.com/s?__biz=MzA4NDkxNzU1OA==&mid=2247724425&idx=1&sn=df6ddb40a136051da898030c5d29cee7#rd)
+24. [奶钱风女装火了，比“奶辣风”还炸裂！](https://mp.weixin.qq.com/s?__biz=MzkwNzY0Njg0OQ==&mid=2247528742&idx=1&sn=0ecae6212753ddfbc3583429520f800c#rd)
+25. [黄仁勋着手规划英伟达接班人；国内机票价格大跳水，部分航班打0.7折；京东上线追觅年终清仓专题页丨8点1氪](https://mp.weixin.qq.com/s?__biz=MzI2NDk5NzA0Mw==&mid=2248914529&idx=1&sn=6e2dd800fcd18dc6037c761f036a6692#rd)
+26. [刺激！国家向躲在海外的潘石屹张欣等大佬发出最终公告提醒！](https://mp.weixin.qq.com/s?__biz=MzAxMzk5MDc2OQ==&mid=2247752541&idx=1&sn=d9e9581fe5f4c5e64faa58bfbac8d6a2#rd)
+27. [高原和窦佳嫄：网暴之下，一对母女的漫长生活](https://mp.weixin.qq.com/s?__biz=MjEwMzA5NTcyMQ==&mid=2653259946&idx=1&sn=48a8f5b7a3b4c0aa87b7f3d65c3a3528#rd)
+28. [小鹏汽车二把手套现巨款走人](https://mp.weixin.qq.com/s?__biz=MzkzMjY5ODIyMw==&mid=2247487001&idx=1&sn=e8b4089e6bc9472f0fffaffe744c2977#rd)
+29. [刚刚，国产AI甩出造硬件最强外挂！OpenAI刚撞上的仿真南墙，被它提速1000倍](https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651123276&idx=1&sn=5c290146eca4308f2b2868af518317bf#rd)
+30. [加拿大网络安全拉响警报，居民在ATM机上疯狂取钱，有银行现金告急](https://mp.weixin.qq.com/s?__biz=MzI0NDU5OTAzMA==&mid=2247640460&idx=1&sn=ada6580ecae363487bafc7e3e632c308#rd)

@@ -1,29 +1,29 @@
 # 博客园热榜
 
-> 更新时间：2026-12-25 17:00:52
+> 更新时间：2026-12-26 00:36:22
 
 ## 最新帖子
 
-1. [交叉验证里accuracy F1和roc_auc各在看什么](https://www.cnblogs.com/wang_yb/p/24078363)
-2. [Agent需要在错误中成长](https://www.cnblogs.com/Ray-liang/p/24048875)
-3. [client-go的Indexer三部曲之三：源码阅读](https://www.cnblogs.com/bolingcavalry/p/24070752)
-4. [数据库案例数：金融和政务为什么在评审会上对不上](https://www.cnblogs.com/laowen312/p/24076223)
-5. [一张打印了五个名字的纸：换库后排序复盘](https://www.cnblogs.com/xiaoman618/p/24075064)
-6. [【高阶语法篇13-并发与异步编程】告别阻塞：Python async/await 协程底层原理与事件循环](https://www.cnblogs.com/yinjia/p/24044363)
-7. [吹 GPT-6.3 的那批人，把 AI 吹成了神，却连一张六代机的图纸都变不出来](https://www.cnblogs.com/tangzhangjia/p/24074747/gpt-63-cant-build-a-6th-gen-fighter)
-8. [张高兴的大模型开发实战：（九）使用 Deep Agents 让智能体自己做计划、派任务](https://www.cnblogs.com/zhanggaoxing/p/24074666)
-9. [Langchain简单快速上手教程（十四）—— 核心组件之检索器](https://www.cnblogs.com/mengyingblog/p/24060140)
-10. [华为openEuler系统部署DeepSeek大模型指南](https://www.cnblogs.com/Johny-zhao/p/24074086)
-11. [CogniviumDB 语义与治理层深度解析：证据优先、代际化、失败关闭的可审计知识引擎](https://www.cnblogs.com/doiito/p/24073514)
-12. [从 GL 迁到 JSAPI 4.0，apiVersion 和 uiVersion 各管什么](https://www.cnblogs.com/beyondma/p/24073449)
-13. [echarts 图表标线 markLine的详细讲解](https://www.cnblogs.com/IwishIcould/p/24049840)
-14. [给用户开放正则后，10 秒超时为什么救不了场](https://www.cnblogs.com/yellow3gold/p/24073242)
-15. [从零构建 MAUI 通用 H5 壳 (十三)  整理 H5 SDK 和演示页面](https://www.cnblogs.com/densen2014/p/23922076)
-16. [Conflua 开发历程之二：不劫持终端，聊天室怎么和本地 Agent 双向对话](https://www.cnblogs.com/leoninew/p/24065426)
-17. [如何使用three.js/WebGL实现3D车辆检修库 之 作业位置与检查回执](https://www.cnblogs.com/yeyunfei/p/23647057/threejs-webgl-3d-transit-03)
-18. [一百篇之后：下一站想听什么，这次你说了算](https://www.cnblogs.com/zw-awa/p/24070725)
-19. [利用wxspark实现微信自动回复](https://www.cnblogs.com/I-will-be-different/p/24070698)
-20. [L40S 服务器共享 Micromamba 环境配置](https://www.cnblogs.com/wuhaoliu/p/24070659)
+1. [实验七](https://www.cnblogs.com/balena/p/24077709)
+2. [LLM · 后训练 · RL | 如何让 RL 更可靠的个人见解](https://www.cnblogs.com/moonout/p/24080250)
+3. [表间联动之二：依存联动模型](https://www.cnblogs.com/rrooyy/p/24080464)
+4. [202612_DAY25_01_测试运算符](https://www.cnblogs.com/SRE-0316-lph/p/24080384)
+5. [sailflow 工作流引擎 · 功能解析及 API 设计](https://www.cnblogs.com/sleveen/p/24080268)
+6. [最新 O(S) 子集和的字符串刻画](https://www.cnblogs.com/aurora5090/p/24079971)
+7. [dev-board：用 Vue3 + Express + SQLite 写了套本地开发台账，还带 47 个工具的 MCP Server](https://www.cnblogs.com/mlzs/p/24080038)
+8. [MQTT 订阅体系 | Topic 生命周期治理](https://www.cnblogs.com/hugogoos/p/24013082)
+9. [Sandbox 或成为 Agent 生态标配，且自建是唯一选择](https://www.cnblogs.com/xguo/p/24078817)
+10. [一张路由表，九种介质：20 字节帧头，把 RPC 的黑盒拆开](https://www.cnblogs.com/netcasewqs/p/24078786)
+11. [交叉验证里accuracy F1和roc_auc各在看什么](https://www.cnblogs.com/wang_yb/p/24078363)
+12. [Agent需要在错误中成长](https://www.cnblogs.com/Ray-liang/p/24048875)
+13. [client-go的Indexer三部曲之三：源码阅读](https://www.cnblogs.com/bolingcavalry/p/24070752)
+14. [数据库案例数：金融和政务为什么在评审会上对不上](https://www.cnblogs.com/laowen312/p/24076223)
+15. [一张打印了五个名字的纸：换库后排序复盘](https://www.cnblogs.com/xiaoman618/p/24075064)
+16. [【高阶语法篇13-并发与异步编程】告别阻塞：Python async/await 协程底层原理与事件循环](https://www.cnblogs.com/yinjia/p/24044363)
+17. [张高兴的大模型开发实战：（九）使用 Deep Agents 让智能体自己做计划、派任务](https://www.cnblogs.com/zhanggaoxing/p/24074666)
+18. [Langchain简单快速上手教程（十四）—— 核心组件之检索器](https://www.cnblogs.com/mengyingblog/p/24060140)
+19. [华为openEuler系统部署DeepSeek大模型指南](https://www.cnblogs.com/Johny-zhao/p/24074086)
+20. [CogniviumDB 语义与治理层深度解析：证据优先、代际化、失败关闭的可审计知识引擎](https://www.cnblogs.com/doiito/p/24073514)
 
 ## 精华帖子
 
@@ -51,8 +51,8 @@
 ## 48 小时阅读排行
 
 1. [“编程语言不重要了”是 AI 时代最大的误区](https://www.cnblogs.com/shanyou/p/24070374)
-2. [极简拼音输入法 开发纪实之一 了解 TSF API](https://www.cnblogs.com/hyb1/p/24057362)
-3. [为什么越来越多人用 Rerank？](https://www.cnblogs.com/12lisu/p/24057648)
-4. [吹 GPT-6.3 的那批人，把 AI 吹成了神，却连一张六代机的图纸都变不出来](https://www.cnblogs.com/tangzhangjia/p/24074747/gpt-63-cant-build-a-6th-gen-fighter)
-5. [从零构建 MAUI 通用 H5 壳 (十一)  连接网络打印机](https://www.cnblogs.com/densen2014/p/23922062)
-6. [AI 智能体开发从零到企业实战（第 08 篇）：大语言模型的微调与模型适配：如何让通用 AI 变成企业专属 AI？](https://www.cnblogs.com/sun-10387834/p/24022737)
+2. [AI 智能体开发从零到企业实战（第 08 篇）：大语言模型的微调与模型适配：如何让通用 AI 变成企业专属 AI？](https://www.cnblogs.com/sun-10387834/p/24022737)
+3. [从零构建 MAUI 通用 H5 壳 (十一)  连接网络打印机](https://www.cnblogs.com/densen2014/p/23922062)
+4. [Windows 桌面自动化怎么做？pywinauto 控件级操作从装到跑通一篇讲完！](https://www.cnblogs.com/jinjiangongzuoshi/p/24062839)
+5. [写代码快 100 倍，项目为什么只快 1.66 倍？](https://www.cnblogs.com/leikooo/p/24069938)
+6. [12万Star的Caveman又火了：为什么让AI少说废话能省钱，缩写你的Prompt却会更贵？](https://www.cnblogs.com/uniqueDong/p/24065709)
