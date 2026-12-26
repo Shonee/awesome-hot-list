@@ -1,6 +1,6 @@
 # 豆瓣热榜
 
-> 更新时间：2026-12-26 16:40:29
+> 更新时间：2026-12-26 23:18:27
 
 ## 小组精选
 
@@ -23,7 +23,7 @@
 17. [把AI培养成知心损友之后，我连续写了604天英文日记](https://www.douban.com/group/topic/509246574/?_spm_id=MjI3NDMyNg)
 18. [提升生活质量的家电和好物](https://www.douban.com/group/topic/509331868/?_spm_id=MjAwNjA5Mjg0)
 19. [抓拍到一只举爪爪的蜂鸟🐦](https://www.douban.com/group/topic/509257098/?_spm_id=MTU1NjAwMzg)
-20. [一下雪家里一楼院子美成了北欧童话小屋 热红酒/暖灯/圣诞树🎄](https://www.douban.com/group/topic/509306721/?_spm_id=MjQxNzM5ODA3)
+20. [一下雪家里一楼院子美成了北欧童话小屋🎄](https://www.douban.com/group/topic/509306721/?_spm_id=MjQxNzM5ODA3)
 21. [冬雨如银针](https://www.douban.com/group/topic/509112448/?_spm_id=NjQ3NzAzMzc)
 22. [最近在整理被低估的女作家](https://www.douban.com/group/topic/508803693/?_spm_id=MTg1MDg0Mjkz)
 23. [一些舒适且理性的购物方式（附好物推荐](https://www.douban.com/group/topic/508947648/?_spm_id=Mjk3NTgwNjk0)
