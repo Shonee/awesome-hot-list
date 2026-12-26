@@ -1,24 +1,23 @@
 # GitHub热榜
 
-> 更新时间：2026-12-26 09:48:39
+> 更新时间：2026-12-26 16:40:23
 
 ## 每日趋势
 
-1. [Horizon](https://github.com/Thysrael/Horizon)
-2. [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)
-3. [demolab](https://github.com/google-gemini/demolab)
-4. [open-code-review](https://github.com/alibaba/open-code-review)
-5. [mlflow](https://github.com/mlflow/mlflow)
-6. [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
-7. [reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)
-8. [echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist)
-9. [dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI)
-10. [monty](https://github.com/pydantic/monty)
-11. [arman-vpn-client](https://github.com/armanlife/arman-vpn-client)
-12. [openui](https://github.com/thesysdev/openui)
-13. [litellm](https://github.com/BerriAI/litellm)
-14. [agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)
-15. [t3code](https://github.com/pingdotgg/t3code)
+1. [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)
+2. [demolab](https://github.com/google-gemini/demolab)
+3. [open-code-review](https://github.com/alibaba/open-code-review)
+4. [mlflow](https://github.com/mlflow/mlflow)
+5. [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
+6. [reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)
+7. [echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist)
+8. [dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI)
+9. [monty](https://github.com/pydantic/monty)
+10. [arman-vpn-client](https://github.com/armanlife/arman-vpn-client)
+11. [openui](https://github.com/thesysdev/openui)
+12. [litellm](https://github.com/BerriAI/litellm)
+13. [agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)
+14. [t3code](https://github.com/pingdotgg/t3code)
 
 ## 每周趋势
 
@@ -101,14 +100,13 @@
 11. [mlflow](https://github.com/mlflow/mlflow)
 12. [skills](https://github.com/google/skills)
 13. [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
-14. [VoiceStudio](https://github.com/debpalash/VoiceStudio)
-15. [pydantic](https://github.com/pydantic/pydantic)
-16. [Wan2.2](https://github.com/Wan-Video/Wan2.2)
-17. [mcp-for-blender](https://github.com/ahujasid/mcp-for-blender)
-18. [django](https://github.com/django/django)
-19. [GNM](https://github.com/google/GNM)
-20. [tstack](https://github.com/t3dotgg/tstack)
-21. [pytorch](https://github.com/pytorch/pytorch)
+14. [pydantic](https://github.com/pydantic/pydantic)
+15. [Wan2.2](https://github.com/Wan-Video/Wan2.2)
+16. [mcp-for-blender](https://github.com/ahujasid/mcp-for-blender)
+17. [django](https://github.com/django/django)
+18. [GNM](https://github.com/google/GNM)
+19. [tstack](https://github.com/t3dotgg/tstack)
+20. [pytorch](https://github.com/pytorch/pytorch)
 
 ## Go
 
