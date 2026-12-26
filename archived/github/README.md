@@ -1,23 +1,24 @@
 # GitHub热榜
 
-> 更新时间：2026-12-26 00:36:27
+> 更新时间：2026-12-26 09:48:39
 
 ## 每日趋势
 
-1. [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)
-2. [demolab](https://github.com/google-gemini/demolab)
-3. [open-code-review](https://github.com/alibaba/open-code-review)
-4. [mlflow](https://github.com/mlflow/mlflow)
-5. [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
-6. [reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)
-7. [echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist)
-8. [dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI)
-9. [monty](https://github.com/pydantic/monty)
-10. [arman-vpn-client](https://github.com/armanlife/arman-vpn-client)
-11. [openui](https://github.com/thesysdev/openui)
-12. [litellm](https://github.com/BerriAI/litellm)
-13. [agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)
-14. [t3code](https://github.com/pingdotgg/t3code)
+1. [Horizon](https://github.com/Thysrael/Horizon)
+2. [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)
+3. [demolab](https://github.com/google-gemini/demolab)
+4. [open-code-review](https://github.com/alibaba/open-code-review)
+5. [mlflow](https://github.com/mlflow/mlflow)
+6. [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
+7. [reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)
+8. [echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist)
+9. [dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI)
+10. [monty](https://github.com/pydantic/monty)
+11. [arman-vpn-client](https://github.com/armanlife/arman-vpn-client)
+12. [openui](https://github.com/thesysdev/openui)
+13. [litellm](https://github.com/BerriAI/litellm)
+14. [agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)
+15. [t3code](https://github.com/pingdotgg/t3code)
 
 ## 每周趋势
 
