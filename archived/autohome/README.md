@@ -1,0 +1,36 @@
+# 汽车之家热榜
+
+> 更新时间：2026-12-28 05:03:11
+
+## 每日热点榜
+
+1. [EMTA品牌K-Car将亮相东京改装展](http://www.autohome.com.cn/news/202612/1319212.html)
+2. [奇瑞全新艾瑞泽7规格公布](http://www.autohome.com.cn/news/202612/1319219.html)
+3. [比亚迪闪充网络12纵12横成型](https://chejiahao.autohome.com.cn/info/27193968#pvareaid=6834132)
+4. [车船税2027年1月1日起调整](http://www.autohome.com.cn/news/202612/1319222.html)
+5. [蔚来高管痛批ET5T遭恶意抹黑](https://chejiahao.autohome.com.cn/info/27196088#pvareaid=6834132)
+6. [坦克300首次OTA升级](http://www.autohome.com.cn/news/202612/1319220.html)
+7. [蔚来ES9第5万台交付达成](https://chejiahao.autohome.com.cn/info/27196045#pvareaid=6834132)
+8. [沃尔沃S70内饰曝光](http://www.autohome.com.cn/news/202612/1319216.html)
+9. [比亚迪天神之眼C将迎智驾OTA大升级](http://www.autohome.com.cn/news/202612/1319229.html)
+10. [菱智大V 12月28日预售](http://www.autohome.com.cn/news/202612/1319207.html)
+11. [奔驰计划2030年推出大电池混动新车](http://www.autohome.com.cn/news/202612/1319198.html)
+12. [五菱星光M预计2027年初亮相](http://www.autohome.com.cn/news/202612/1319197.html)
+13. [奇瑞QQ5量产车官图](http://www.autohome.com.cn/news/202612/1319200.html)
+14. [蔚来乐道L70新谍照曝光](http://www.autohome.com.cn/news/202612/1319226.html)
+15. [神龙首款国产 Jeep 车型将在武汉工厂投产](http://club.autohome.com.cn/bbs/thread/be3976eafa67e80b/117151277-1.html)
+16. [宝马全球召回200万辆车](https://chejiahao.autohome.com.cn/info/27192888#pvareaid=6834132)
+17. [蔚来追尾碰撞避让辅助功能即将推送](https://chejiahao.autohome.com.cn/info/27195888#pvareaid=6834132)
+18. [比亚迪智能化发布会](http://www.autohome.com.cn/news/202612/1319218.html)
+19. [奔驰被曝拆解理想L9](https://v.autohome.com.cn/v-2261606.html)
+20. [广汽实现60Ah以上全固态软包电芯制备](http://www.autohome.com.cn/news/202612/1319228.html)
+21. [享界S9入选北京智能网联汽车保险试点](http://www.autohome.com.cn/news/202612/1319224.html)
+22. [腾势N8插混版明年2月下旬交付](https://chejiahao.autohome.com.cn/info/27191232#pvareaid=6834132)
+23. [税务总局调整小汽车/摩托车消费税](http://www.autohome.com.cn/news/202612/1319210.html)
+24. [小米YU7GT二手价逼近新车](https://chejiahao.autohome.com.cn/info/27196334#pvareaid=6834132)
+25. [马斯克称明年AI将全面超越人类](https://chejiahao.autohome.com.cn/info/27189030#pvareaid=6834132)
+26. [雷军回顾2026小米汽车发展](https://chejiahao.autohome.com.cn/info/27190610#pvareaid=6834132)
+27. [理想超充5C专属车位首批覆盖11城](https://chejiahao.autohome.com.cn/info/27185271#pvareaid=6834132)
+28. [东风奕派M8乾崑版OTA更新](https://chejiahao.autohome.com.cn/info/27187305#pvareaid=6834132)
+29. [iCAR回应事故图片](https://chejiahao.autohome.com.cn/info/27184688#pvareaid=6834132)
+30. [长安天枢科技增资扩股募资67亿元](https://chejiahao.autohome.com.cn/info/27188393#pvareaid=6834132)
