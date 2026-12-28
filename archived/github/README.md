@@ -1,6 +1,6 @@
 # GitHub热榜
 
-> 更新时间：2026-12-28 00:40:01
+> 更新时间：2026-12-28 09:06:39
 
 ## 每日趋势
 
@@ -12,9 +12,11 @@
 6. [MinerU](https://github.com/opendatalab/MinerU)
 7. [demolab](https://github.com/google-gemini/demolab)
 8. [whisper](https://github.com/openai/whisper)
-9. [everything](https://github.com/HeyPuter/everything)
-10. [lusor](https://github.com/lusor-ai/lusor)
-11. [warp](https://github.com/NVIDIA/warp)
+9. [Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser)
+10. [everything](https://github.com/HeyPuter/everything)
+11. [pi-web](https://github.com/agegr/pi-web)
+12. [lusor](https://github.com/lusor-ai/lusor)
+13. [warp](https://github.com/NVIDIA/warp)
 
 ## 每周趋势
 

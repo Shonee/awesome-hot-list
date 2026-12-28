@@ -1,29 +1,29 @@
 # 博客园热榜
 
-> 更新时间：2026-12-28 05:03:05
+> 更新时间：2026-12-28 09:06:34
 
 ## 最新帖子
 
-1. [张高兴的大模型开发实战：（十）使用 Middleware 为智能体添加重试、模型切换与人工审批](https://www.cnblogs.com/zhanggaoxing/p/24079186)
-2. [568 篇论文、347 个开源项目：我做了一份智能体开发环境（ADE）全景合集](https://www.cnblogs.com/skyseraph/p/24091539)
-3. [主机开机后，显示器显示“无信号”故障情况](https://www.cnblogs.com/jiangrunjian/p/24091524)
-4. [我的编程之路 2026年篇](https://www.cnblogs.com/wenhanxiao/p/24091493)
-5. [人人都在用 AI 造软件，为什么没人用？](https://www.cnblogs.com/leikooo/p/24091319)
-6. [【轻量化复刻大模型 / π0.7】（4）块间因果注意力](https://www.cnblogs.com/rossiXYZ/p/23959613)
-7. [开源SaaS知冉云-中小学家校共育智慧教育管理系统架构设计](https://www.cnblogs.com/jiangds/p/24091039)
-8. [别把 RPC 只挂在 TCP 上：Vane.Rpc 九种介质的部署选型](https://www.cnblogs.com/netcasewqs/p/24090639)
-9. [【高阶语法篇15-并发与异步编程】必知必会：Python GIL 全局解释器锁与多线程、多进程选型](https://www.cnblogs.com/yinjia/p/24046604)
-10. [02 · 镜像分层与存储：为什么镜像大、构建慢、磁盘涨](https://www.cnblogs.com/luo12828-foxmail/p/24042736)
-11. [抵制A/ 从个人网站做起](https://www.cnblogs.com/east4ming/p/24090151)
-12. [CogniviumDB 资源治理与基础层深度解析：预算随路径走，RAII 与失败关闭的工程底座](https://www.cnblogs.com/doiito/p/24090118)
-13. [MQTT 订阅体系 | Topic × QoS 联合设计表](https://www.cnblogs.com/hugogoos/p/24018266)
-14. [训练模型不是把资料丢进去等奇迹](https://www.cnblogs.com/wang_yb/p/24089981)
-15. [一个端口，把 Web API 做完：Vane.Rpc 的 REST、JSON-RPC 与 OpenAPI 同栈实践](https://www.cnblogs.com/netcasewqs/p/24087167)
-16. [明天到货的 4 套配件，系统为什么又让采购买一遍？](https://www.cnblogs.com/s-h-b-3/p/24087159)
-17. [windows原生桌面Codex额度小组件（附完整实现与踩坑）](https://www.cnblogs.com/dinosauria/p/24087145)
-18. [树与图2 - 链式前向星](https://www.cnblogs.com/CCCsuper/p/24086818)
-19. [【轻量化复刻大模型 / π0.7】（3）Memory](https://www.cnblogs.com/rossiXYZ/p/23959587)
-20. [Win11 跑华为 eNSP 踩坑终结者：33 节点 HCIE 大拓扑 1 分 50 秒全绿实战（附开源工具箱 + AI Agent Skill） 2026-12-26](https://www.cnblogs.com/zanbinxu/p/24086985/win11-ensp-toolkit-hcie-lab)
+1. [顶，某公司资深测开被裁，发版系统当场停摆了？](https://www.cnblogs.com/jinjiangongzuoshi/p/24095808)
+2. [重试正在放大故障：Vane.Rpc 客户端治理的 4 个开关、6 本账与 6 个反模式](https://www.cnblogs.com/netcasewqs/p/24095642)
+3. [上周热点回顾（12.21-12.27）](https://www.cnblogs.com/cmt/p/24095435)
+4. [从零构建 MAUI 通用 H5 壳 (十五)  打包、签名与商店发布](https://www.cnblogs.com/densen2014/p/23922083)
+5. [《HelloGitHub》第 129 期](https://www.cnblogs.com/xueweihan/p/24091268)
+6. [Conflua 开发历程之三：项目、频道、消息与任务 DAG——用四个核心抽象组起一支 Agent 团队](https://www.cnblogs.com/leoninew/p/24065428)
+7. [基于 Laravel for Go 和 Vue 3 的 AI 驱动的插件化后台管理框架](https://www.cnblogs.com/catchadmin/p/24095378)
+8. [6大范式，30篇经典论文，一文看懂后训练如何重塑现代LLM](https://www.cnblogs.com/aifrontiers/p/24060246)
+9. [语音降噪模型GTCRN学习笔记(四)](https://www.cnblogs.com/talkaudiodev/p/24083427)
+10. [单U盘单EFI下双证书启动盘的启动技术原理](https://www.cnblogs.com/swodni/p/24092936)
+11. [张高兴的大模型开发实战：（十）使用 Middleware 为智能体添加重试、模型切换与人工审批](https://www.cnblogs.com/zhanggaoxing/p/24079186)
+12. [几个 JSAPI 4.0 地图显示问题的排查过程](https://www.cnblogs.com/beyondma/p/24092689)
+13. [568 篇论文、347 个开源项目：我做了一份智能体开发环境（ADE）全景合集](https://www.cnblogs.com/skyseraph/p/24091539)
+14. [主机开机后，显示器显示“无信号”故障情况](https://www.cnblogs.com/jiangrunjian/p/24091524)
+15. [我的编程之路 2026年篇](https://www.cnblogs.com/wenhanxiao/p/24091493)
+16. [人人都在用 AI 造软件，为什么没人用？](https://www.cnblogs.com/leikooo/p/24091319)
+17. [【轻量化复刻大模型 / π0.7】（4）块间因果注意力](https://www.cnblogs.com/rossiXYZ/p/23959613)
+18. [开源SaaS知冉云-中小学家校共育智慧教育管理系统架构设计](https://www.cnblogs.com/jiangds/p/24091039)
+19. [别把 RPC 只挂在 TCP 上：Vane.Rpc 九种介质的部署选型](https://www.cnblogs.com/netcasewqs/p/24090639)
+20. [【高阶语法篇15-并发与异步编程】必知必会：Python GIL 全局解释器锁与多线程、多进程选型](https://www.cnblogs.com/yinjia/p/24046604)
 
 ## 精华帖子
 
