@@ -1,29 +1,29 @@
 # 博客园热榜
 
-> 更新时间：2026-12-28 09:06:34
+> 更新时间：2026-12-28 16:07:27
 
 ## 最新帖子
 
-1. [顶，某公司资深测开被裁，发版系统当场停摆了？](https://www.cnblogs.com/jinjiangongzuoshi/p/24095808)
-2. [重试正在放大故障：Vane.Rpc 客户端治理的 4 个开关、6 本账与 6 个反模式](https://www.cnblogs.com/netcasewqs/p/24095642)
-3. [上周热点回顾（12.21-12.27）](https://www.cnblogs.com/cmt/p/24095435)
-4. [从零构建 MAUI 通用 H5 壳 (十五)  打包、签名与商店发布](https://www.cnblogs.com/densen2014/p/23922083)
-5. [《HelloGitHub》第 129 期](https://www.cnblogs.com/xueweihan/p/24091268)
-6. [Conflua 开发历程之三：项目、频道、消息与任务 DAG——用四个核心抽象组起一支 Agent 团队](https://www.cnblogs.com/leoninew/p/24065428)
-7. [基于 Laravel for Go 和 Vue 3 的 AI 驱动的插件化后台管理框架](https://www.cnblogs.com/catchadmin/p/24095378)
-8. [6大范式，30篇经典论文，一文看懂后训练如何重塑现代LLM](https://www.cnblogs.com/aifrontiers/p/24060246)
-9. [语音降噪模型GTCRN学习笔记(四)](https://www.cnblogs.com/talkaudiodev/p/24083427)
-10. [单U盘单EFI下双证书启动盘的启动技术原理](https://www.cnblogs.com/swodni/p/24092936)
-11. [张高兴的大模型开发实战：（十）使用 Middleware 为智能体添加重试、模型切换与人工审批](https://www.cnblogs.com/zhanggaoxing/p/24079186)
-12. [几个 JSAPI 4.0 地图显示问题的排查过程](https://www.cnblogs.com/beyondma/p/24092689)
-13. [568 篇论文、347 个开源项目：我做了一份智能体开发环境（ADE）全景合集](https://www.cnblogs.com/skyseraph/p/24091539)
-14. [主机开机后，显示器显示“无信号”故障情况](https://www.cnblogs.com/jiangrunjian/p/24091524)
-15. [我的编程之路 2026年篇](https://www.cnblogs.com/wenhanxiao/p/24091493)
-16. [人人都在用 AI 造软件，为什么没人用？](https://www.cnblogs.com/leikooo/p/24091319)
-17. [【轻量化复刻大模型 / π0.7】（4）块间因果注意力](https://www.cnblogs.com/rossiXYZ/p/23959613)
-18. [开源SaaS知冉云-中小学家校共育智慧教育管理系统架构设计](https://www.cnblogs.com/jiangds/p/24091039)
-19. [别把 RPC 只挂在 TCP 上：Vane.Rpc 九种介质的部署选型](https://www.cnblogs.com/netcasewqs/p/24090639)
-20. [【高阶语法篇15-并发与异步编程】必知必会：Python GIL 全局解释器锁与多线程、多进程选型](https://www.cnblogs.com/yinjia/p/24046604)
+1. [填坑录：一行被注释掉的随机盐](https://www.cnblogs.com/lmy5215006/p/24099606)
+2. [从 0 到 1 部署 DeepSeek Harness](https://www.cnblogs.com/onlybwj/p/24099812)
+3. [让你设计一个AI Agent 需要考虑哪些？](https://www.cnblogs.com/bgyb/p/24099556)
+4. [202612_DAY28_系统性能和cron定时任务](https://www.cnblogs.com/SRE-0316-lph/p/24099476)
+5. [1.23 MB 封面图撑爆 230 MB 内存？macOS/iOS ImageIO + SceneKit 3D 纹理降耗 95.45% 实测](https://www.cnblogs.com/linshen-dev/p/24099454)
+6. [【高阶语法篇16-并发与异步编程】线程池与进程池：`concurrent.futures` 高性能调度实战](https://www.cnblogs.com/yinjia/p/24046717)
+7. [CogniviumDB 接入与工具层深度解析：多协议、多语言、Agent 入口，统一到一套失败关闭的治理边界](https://www.cnblogs.com/doiito/p/24098781)
+8. [实验6](https://www.cnblogs.com/caijizhuyunle/p/24098583)
+9. [如何使用three.js/WebGL实现3D轨道交通车站 之 站厅分层与设备定位](https://www.cnblogs.com/yeyunfei/p/23647051/threejs-webgl-3d-transit-01)
+10. [AI神力，首发Allegro 16.6 无需二次框选确认，可撤销操作的对齐、分布脚本SKILL](https://www.cnblogs.com/risomashley/p/24097904)
+11. [MQTT 订阅体系 | Topic 设计反模式与评审 Checklist](https://www.cnblogs.com/hugogoos/p/24021086)
+12. [把 524 条 1-2 星评论按字数排：最长的 20 条里只有 5 条说到设计问题](https://www.cnblogs.com/choicesages/p/24097733)
+13. [AI 智能体开发从零到企业实战（第 10 篇）：大语言模型的上下文窗口、Token 与长文本处理——为什么 AI 会忘记前面说过的话？](https://www.cnblogs.com/sun-10387834/p/24070264)
+14. [775KB的截图工具，高效低耗，平替Snipaste，超多命令行集成方式](https://www.cnblogs.com/liulun/p/24097088)
+15. [模块 0 · 开机就绪：开发环境与 Linux 急救包](https://www.cnblogs.com/lddzwxy/p/24096660)
+16. [uni-app 鸿蒙端微信授权回跳不回调的定位与治理：消除结果处理器注册竞态（UTS 插件，兼容应用分身与 uni-app x）](https://www.cnblogs.com/xyyt/p/24096656)
+17. [重试正在放大故障：Vane.Rpc 客户端治理的 4 个开关、6 本账与 6 个反模式](https://www.cnblogs.com/netcasewqs/p/24095642)
+18. [上周热点回顾（12.21-12.27）](https://www.cnblogs.com/cmt/p/24095435)
+19. [从零构建 MAUI 通用 H5 壳 (十五)  打包、签名与商店发布](https://www.cnblogs.com/densen2014/p/23922083)
+20. [2026 年底实测横评：AI 编程手机审批、Chrome 136 多开与免 Root 控安卓怎么选工具？](https://www.cnblogs.com/nextschool/p/24095405)
 
 ## 精华帖子
 
@@ -50,9 +50,9 @@
 
 ## 48 小时阅读排行
 
-1. [人人都在用 AI 造软件，为什么没人用？](https://www.cnblogs.com/leikooo/p/24091319)
-2. [抵制A/ 从个人网站做起](https://www.cnblogs.com/east4ming/p/24090151)
+1. [抵制A/ 从个人网站做起](https://www.cnblogs.com/east4ming/p/24090151)
+2. [人人都在用 AI 造软件，为什么没人用？](https://www.cnblogs.com/leikooo/p/24091319)
 3. [我的编程之路 2026年篇](https://www.cnblogs.com/wenhanxiao/p/24091493)
-4. [568 篇论文、347 个开源项目：我做了一份智能体开发环境（ADE）全景合集](https://www.cnblogs.com/skyseraph/p/24091539)
-5. [抵制A/ 从Git Repo做起](https://www.cnblogs.com/east4ming/p/24084168)
-6. [一个端口，把 Web API 做完：Vane.Rpc 的 REST、JSON-RPC 与 OpenAPI 同栈实践](https://www.cnblogs.com/netcasewqs/p/24087167)
+4. [《HelloGitHub》第 129 期](https://www.cnblogs.com/xueweihan/p/24091268)
+5. [上周热点回顾（12.21-12.27）](https://www.cnblogs.com/cmt/p/24095435)
+6. [568 篇论文、347 个开源项目：我做了一份智能体开发环境（ADE）全景合集](https://www.cnblogs.com/skyseraph/p/24091539)

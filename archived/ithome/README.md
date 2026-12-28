@@ -1,18 +1,18 @@
 # IT之家热榜
 
-> 更新时间：2026-12-28 09:06:40
+> 更新时间：2026-12-28 16:07:36
 
 ## 日榜
 
-1. [消息称华为内部起初不看好 Pura X View，最终还是由余承东直接拍板推进](https://www.ithome.com/1/048/162.htm)
-2. [比亚迪发布天神之眼 C 城市领航（视觉版）：即日起开启推送，300 万用户可终身免费使用](https://www.ithome.com/1/048/226.htm)
-3. [华为 nova 17 View 阔直板手机全版本现身官网，最高 12GB+1TB 规格](https://www.ithome.com/1/048/025.htm)
-4. [华为何刚谈麒麟芯片回归，透露在 2023 年 Mate 60 上市的时间点才有了自主可控的半导体芯片](https://www.ithome.com/1/048/252.htm)
-5. [腾讯网盘内测名额开始发放，免费用户提供 5GB 存储空间](https://www.ithome.com/1/048/181.htm)
-6. [曝苹果 iPhone Duo 销量最新突破 68 万台，国行定价 15,999 元起](https://www.ithome.com/1/048/016.htm)
-7. [华为何刚称 PC 体验过关是鸿蒙下个里程碑，预期发货超 500 万台才能达到相对手机几千万、上亿水平](https://www.ithome.com/1/048/101.htm)
-8. [仓颉输入法发明人朱邦复逝世，享年 89 岁](https://www.ithome.com/1/048/024.htm)
-9. [华为手机首款万级电池容量曝光，消息称 nova 17 超能版将搭载 11200mAh 电池](https://www.ithome.com/1/048/035.htm)
-10. [华为何刚透露鸿蒙 HarmonyOS 出海已在布局，“过关”大约需要 3000 万用户](https://www.ithome.com/1/048/176.htm)
-11. [华为鸿蒙 PC 开放侧载，《光环：战役进化》《魔兽争霸 3》等经典游戏上线开源软件网站](https://www.ithome.com/1/048/110.htm)
-12. [iPhone 17 Pro 京东 7159 元国补直降，AirPods 5 限时国补继续](https://www.ithome.com/1/048/177.htm)
+1. [比亚迪发布天神之眼 C 城市领航（视觉版）：即日起开启推送，300 万用户可终身免费使用](https://www.ithome.com/1/048/226.htm)
+2. [华为何刚谈麒麟芯片回归，透露在 2023 年 Mate 60 上市的时间点才有了自主可控的半导体芯片](https://www.ithome.com/1/048/252.htm)
+3. [腾讯网盘内测名额开始发放，免费用户提供 5GB 存储空间](https://www.ithome.com/1/048/181.htm)
+4. [特朗普：我不会签署《出口管制现代化法案》，因为它严重损害中美关系](https://www.ithome.com/1/048/283.htm)
+5. [“把才华埋葬在昨天”的 DeepSeek 研究员刘胜与再发声：AI 明年底强大到难以想象，我还不能“大睡”，今年来了很多华为卡](https://www.ithome.com/1/048/403.htm)
+6. [华为余承东被拍到现身刘德华演唱会：乘坐尊界 S800 到场，和网友打招呼](https://www.ithome.com/1/048/328.htm)
+7. [九号电动 N3 90 闪骑发布：2.3kW 高性能电机 + 最高车速 65km/h，首发 4299 元起](https://www.ithome.com/1/048/265.htm)
+8. [iPhone 17 Pro 京东 7159 元国补直降，AirPods 5 限时国补继续](https://www.ithome.com/1/048/177.htm)
+9. [华为何刚透露鸿蒙 HarmonyOS 出海已在布局，“过关”大约需要 3000 万用户](https://www.ithome.com/1/048/176.htm)
+10. [比亚迪杨冬生：在售 L3 架构车型尚未获得相关公告，未来不能通过 OTA 升级获得 L3 功能](https://www.ithome.com/1/048/225.htm)
+11. [何刚称华为手机目标重返 2 亿台发货量，历史峰值 2019 年曾超 2.4 亿台](https://www.ithome.com/1/048/259.htm)
+12. [Epic 喜加一：《纪念碑谷 3》游戏免费领取](https://www.ithome.com/1/048/266.htm)
