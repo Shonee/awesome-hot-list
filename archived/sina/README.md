@@ -1,6 +1,6 @@
 # 新浪热榜
 
-> 更新时间：2026-12-30 02:02:10
+> 更新时间：2026-12-30 07:39:25
 
 ## 新闻热榜
 
@@ -27,23 +27,23 @@
 
 ## 财经热榜
 
-1. [马斯克发文回忆与任宇翔做室友 任宇翔：当时一路自驾横穿美国 无话不谈](https://finance.sina.com.cn/stock/usstock/c/2026-12-27/doc-inkfpssv9860543.shtml)
-2. [机构：回踩是布局A股跨年行情的较好契机](https://finance.sina.com.cn/roll/2026-12-27/doc-inkfqpxc5707915.shtml)
-3. [多家中国公司出手，抵制Anthropic](https://finance.sina.com.cn/roll/2026-12-27/doc-inkfqiqw5951181.shtml)
-4. [4架无人机抬棺，3分钟费用1.6万元，官方最新回应](https://finance.sina.com.cn/jjxw/2026-12-27/doc-inkfpnmp5447425.shtml)
-5. [稳增长 创新高！一组数据看2026中国向上的轨迹](https://finance.sina.com.cn/jjxw/2026-12-27/doc-inkfpnkx9905823.shtml)
-6. [2026年最后一批新股来了](https://finance.sina.com.cn/roll/2026-12-27/doc-inkfqpwu5885503.shtml)
-7. [经济日报金观平：快递业站上价值驱动新起点](https://finance.sina.com.cn/jjxw/2026-12-27/doc-inkfpnkx9916924.shtml)
-8. [华为应届生坠楼身亡 胡锡进发声：华为应给其父母一个交代](https://finance.sina.com.cn/stock/2026-12-27/doc-inkfpwzp0859943.shtml)
-9. [韩股2026年盘点：上半年暴涨下半年暴跌 年内涨幅几乎回吐殆尽](https://finance.sina.com.cn/stock/usstock/c/2026-12-27/doc-inkfpnkx9971710.shtml)
-10. [一人感染，全家高风险！我国近6亿人中招，根源大多藏在饭桌上](https://finance.sina.com.cn/stock/wbstock/2026-12-27/doc-inkfpssv9859234.shtml)
-11. [美国空军十余架空中加油机飞抵佛罗里达州](https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfnvpq6313282.shtml)
-12. [两党议员警告特朗普：对古巴采取军事行动或违宪](https://finance.sina.com.cn/stock/usstock/c/2026-12-27/doc-inkfpstp5995711.shtml)
-13. [痛心！上海七旬老夫妻一死一伤！官方提醒：必须正规报装，严禁这样手工操作](https://finance.sina.com.cn/jjxw/2026-12-27/doc-inkfpste6043270.shtml)
-14. [000937，涉嫌年报重大遗漏](https://finance.sina.com.cn/roll/2026-12-27/doc-inkfqpwu5866963.shtml)
-15. [2026全球股市盘点：赛道风口不再稳赚 多只明星股大起大落](https://finance.sina.com.cn/stock/usstock/c/2026-12-27/doc-inkfpssv9879800.shtml)
-16. [马斯克说数字超级智能将超越人类马斯克预判AI明年走向](https://finance.sina.com.cn/stock/wbstock/2026-12-27/doc-inkfqchy5956905.shtml)
-17. [美联储，重磅来袭！](https://finance.sina.com.cn/wm/2026-12-27/doc-inkfqiri0710322.shtml)
-18. [国联民生策略：港股有望成为中国资产修复的先行者](https://finance.sina.com.cn/stock/marketresearch/2026-12-27/doc-inkfqpxc5686618.shtml)
-19. [今年最后4个交易日，A股会怎样收官？最新研判来了](https://finance.sina.com.cn/roll/2026-12-27/doc-inkfpwzm5921593.shtml)
-20. [转让底价出炉！川财证券41.81%股权，谁将接手？](https://finance.sina.com.cn/stock/zqgd/2026-12-27/doc-inkfpnmp5445471.shtml)
+1. [美国空袭古巴后 普京表态支持哈瓦那但未提及实际援助](https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfvnsw9695561.shtml)
+2. [马斯克预判AI明年走向](https://finance.sina.com.cn/jjxw/2026-12-27/doc-inkfqirc5182421.shtml)
+3. [11大主题与1个交易！大摩89页2027年度展望详解](https://finance.sina.com.cn/roll/2026-12-27/doc-inkfqpxf0707561.shtml)
+4. [4架无人机抬棺，3分钟费用1.6万元，最新回应](https://finance.sina.com.cn/jjxw/2026-12-27/doc-inkfpstp5954454.shtml)
+5. [美国众议院将就AI安全举行听证会 马斯克等五大科技公司CEO出席](https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfvsyu9583117.shtml)
+6. [刘德华回应与林俊杰是亲戚](https://finance.sina.com.cn/jjxw/2026-12-27/doc-inkfpste6101608.shtml)
+7. [迪士尼再现“冰镇小龙虾”，上海今晨气温最低-6.9℃，创今年新低，明天回暖明显，最高气温11℃](https://finance.sina.com.cn/jjxw/2026-12-27/doc-inkfqcii5862933.shtml)
+8. [古巴国家主席：古巴不会投降，也不会措手不及](https://finance.sina.com.cn/wm/2026-12-27/doc-inkfqirc5181547.shtml)
+9. [拟被罚300万！百亿A股龙头收“预罚单”！](https://finance.sina.com.cn/stock/s/2026-12-27/doc-inkfqpxc5713422.shtml)
+10. [马斯克、奥尔特曼等五位科技巨头CEO将出席美国众议院AI听证会](https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfvnte1750198.shtml)
+11. [美军大批空中加油机调往佛罗里达](https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfnvpq6346346.shtml)
+12. [德国2026年工业产出预计连续第五年下降](https://finance.sina.com.cn/jjxw/2026-12-27/doc-inkfphct6094543.shtml)
+13. [这种食物吃过一次，“伤害”持续半年，肺癌、肠癌都和它有关，很多人却戒不掉](https://finance.sina.com.cn/wm/2026-12-27/doc-inkfqcii5847485.shtml)
+14. [比亚迪将发布智能化技术，天神之眼C或迎来准城市领航升级](https://finance.sina.com.cn/tech/shenji/2026-12-27/doc-inkfpwzp0836398.shtml)
+15. [币安被盗细节：朝鲜黑客设立虚假公司 CITA Lab，通过脉脉接触目标员工](https://finance.sina.com.cn/stock/2026-12-27/doc-inkfpstp5930840.shtml)
+16. [遭黑客攻击？曝金蝶紧急要求关停银企直联支付服务，阻断资金“非授权支付”](https://finance.sina.com.cn/roll/2026-12-27/doc-inkfqpxf0646477.shtml)
+17. [中证协最新报告！涉及“国家队”持仓](https://finance.sina.com.cn/stock/relnews/cn/2026-12-27/doc-inkfpssv9857584.shtml)
+18. [马斯克：对认领特朗普账户的美国儿童，SpaceX将会尽快发放2股股票](https://finance.sina.com.cn/wm/2026-12-27/doc-inkfqcim0825613.shtml)
+19. [“灯会打铁花演员全身着火跳入湖中”，节目暂停！当地官方最新通报并致歉](https://finance.sina.com.cn/jjxw/2026-12-27/doc-inkfquex5067103.shtml)
+20. [创新药个股002653，拟斥资不超11亿在上海买房](https://finance.sina.com.cn/roll/2026-12-27/doc-inkfqiri0772969.shtml)

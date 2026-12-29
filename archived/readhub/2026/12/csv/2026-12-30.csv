@@ -46,3 +46,50 @@ index,title,desc,hot,url,image,source,type,ranking_id,surface,published_at,datet
 8,Zcash 生态开发团队 Zakura 推出后量子 zk-SNARK 方案 Hinoki，计划纳入 NU9 升级,该方案采用基于哈希的 zk-SNARK 技术，旨在应对未来量子计算对椭圆曲线密码学构成的潜在威胁，同时降低此类方案通常面临的证明体积大、内存需求高等问题。性能方面，Hinoki 的标准支付证明大小约为 68 KiB，在 iPhone 16e 上生成证明耗时约 529 毫秒，验证耗时约 42 毫秒。开发团队表示，该方案采用 BLAKE2 等相对保守的密码学原语，并在设计和实现过程中持续进行形式化验证，以确保安全性并优化性能。 theblockbeats.info 2 小时前,,https://www.theblockbeats.info/flash/385286,,Readhub,AI 资讯,ai,digest,,2026-12-30 02:02:09
 9,摩尔线程张建中：中国要在全球智算产业实现领先，关键在于坚持自主研发、实现全产业链自主，推动生态共建,摩尔线程 MUSA 开发者大会今日如期举行，摩尔线程创始人、董事长兼 CEO 张建中发表演讲，表示中国要在全球智算产业实现领先，关键在于坚持自主研发、实现全产业链自主，推动生态共建。摩尔线程发布了多款 AI 算力产品及解决方案，包括新一代旗舰级 GPU MTT S6000、数据中心级 AI 推理 GPU MTT T1000、AI 智算服务器 MTT SGX6000H，以及由 256 颗 MTT S6000 组成的 MTT C256 超节点。 IT 之家 4 小时前,,https://www.ithome.com/1/049/407.htm,,Readhub,AI 资讯,ai,digest,,2026-12-30 02:02:09
 10,AI 开核：英伟达 RTX 40 系列显卡现可解锁隐藏 SM，4090 核心数从 16384 个增至 16896 个,据 VideoCardz 报道，开源工具 nv-uefi-unlocker 最初用于解除英伟达 GeForce RTX 20、30 和 40 系列显卡的部分 AI 算力限制，现在可以启用 Ada Lovelace 架构 GPU 上原本被屏蔽的流式多处理器（SM），使部分用户获得更多 CUDA 核心。经测试，RTX 4080 的 CUDA 核心数可从默认的 9728 个增加至 10240 个（增加 512 个），相当于 RTX 4080 SUPER 的核心数。目前这项技术仍处于,,https://www.ithome.com/1/049/406.htm,,Readhub,AI 资讯,ai,digest,,2026-12-30 02:02:09
+1,ChatGPT 输入框预测功能引热议，网友称体验如 AGI,,,https://readhub.cn/topic/8zE4sQZhyw6?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-30 07:39:25
+2,鸿茅药酒事件当事人谭秦东因病去世，年仅 47 岁,,,https://readhub.cn/topic/8zFcdlM44LK?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-30 07:39:25
+3,Anthropic 称将删除欺诈检测测试收集的用户数据,,,https://readhub.cn/topic/8zFXe4J93Ik?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-30 07:39:25
+4,DeepSeek 网页和 API 性能下降，正实施修复,,,https://readhub.cn/topic/8zFgveg2uRO?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-30 07:39:25
+5,GPT-6.3 Astra 凭手机视频生成可交互卧室 3D 模型,,,https://readhub.cn/topic/8zFIeMGCmDd?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-30 07:39:25
+6,特斯拉私人版 Cybercab 首位车主晒车辆自行去充电视频,,,https://readhub.cn/topic/8zFJLrlydky?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-30 07:39:25
+7,违规收集个人信息、窗口乱跳转，工信部通报 41 款 App 及 SDK,,,https://readhub.cn/topic/8zFK2tiuagH?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-30 07:39:25
+8,刘强东内部启动「涅槃计划」：在 AI、机器人浪潮下力保京东一线员工岗位,,,https://readhub.cn/topic/8zFelKX69Ee?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-30 07:39:25
+9,DeepSeek 服务恢复后再现异常 本月已发生十次故障,,,https://readhub.cn/topic/8zFjmfdfE9r?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-30 07:39:25
+10,深视智能科创板 IPO 审核状态变更为「已受理」,,,https://readhub.cn/topic/8zFztwMEHDx?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-30 07:39:25
+11,传西山居开启较大幅度裁员，CEO 郭炜炜此前已离职,,,https://readhub.cn/topic/8zFP35KpgNp?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-30 07:39:25
+12,公安部刑侦局：银企直联遭 AI 攻击，请企事业单位立即排查安全风险,,,https://readhub.cn/topic/8zFiLz3N0Iu?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-30 07:39:25
+13,阿里音乐生成大模型快乐虾米 HappyShrimp 正式推出 2.0 版本,,,https://readhub.cn/topic/8zFRD0AMHQK?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-30 07:39:25
+14,字节跳动发布 SeedWorld 世界模型，已面向受邀企业开放预览,,,https://readhub.cn/topic/8zGCR1m4THX?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-30 07:39:25
+15,谷歌 Gemini 测试端侧离线对话 可下载 2.6GB 本地模型,,,https://readhub.cn/topic/8zG7M13CGYP?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-30 07:39:25
+16,追觅将 642 件商标质押给京东科技 距京东注资仅 5 天,,,https://readhub.cn/topic/8zFlFjxbSKP?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-30 07:39:25
+17,摩尔线程发布新一代算力产品 张建中谈中美 AI 算力差距,,,https://readhub.cn/topic/8zFPn4Rri8C?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-30 07:39:25
+18,月之暗面 Kimi K3.2 Flash AiPy Pro 2.3 上线 多功能升级,,,https://readhub.cn/topic/8zFRCx5tR91?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-30 07:39:25
+19,美法官下令关闭马斯克和特斯拉证券欺诈案和解基金，已赔偿投资者 4153 万美元,,,https://readhub.cn/topic/8zF8yRS3ig1?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-30 07:39:25
+20,deepin 27 将引入 Agent OS 统一管理智能体权限,,,https://readhub.cn/topic/8zFkV8jDDao?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-30 07:39:25
+21,摩尔线程 MUSA 6 软件栈登场 智能体开发支持万级模型,,,https://readhub.cn/topic/8zFRCQkl0JA?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-30 07:39:25
+22,Claude Desktop 被曝藏检测模块收集大量设备信息引争议,,,https://readhub.cn/topic/8zFIg8u4ih1?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-30 07:39:25
+23,灵光事务托管量突破 1000 万,,,https://readhub.cn/topic/8zFNe9eGESH?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-30 07:39:25
+24,化妆品标签新国标今天发布 将于 2029 年实施,,,https://readhub.cn/topic/8zFFOevyGRY?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-30 07:39:25
+25,固态电池「独角兽」卫蓝新能源完成约 20 亿元 Pre-IPO 轮融资,,,https://readhub.cn/topic/8zEOtOH953v?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-30 07:39:25
+26,崔东树：2027 年汽车以旧换新报废更新支持力度最高，托底车市,,,https://readhub.cn/topic/8zFy4zqZLTq?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-30 07:39:25
+27,国有大行酝酿网安升级 2027 年预算增速最高或达 15%,,,https://readhub.cn/topic/8zEKc5KNHNy?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-30 07:39:25
+28,马斯克、奥尔特曼等五位科技巨头 CEO 将出席美国众议院 AI 听证会,,,https://readhub.cn/topic/8zGEX9ndiFi?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-30 07:39:25
+29,MiniMax 发布企业安全方案 自研大模型投入攻防治理,,,https://readhub.cn/topic/8zFA2tEy0di?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-30 07:39:25
+30,摩尔线程宣布全国产化「庐山」工程 打通算力全链条国产化,,,https://readhub.cn/topic/8zFLpTUo4Sv?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-30 07:39:25
+1,2026.12.29 16 条,,,https://readhub.cn/daily/2026-12-29,,Readhub,每日早报,daily,digest,2026-12-29,2026-12-30 07:39:25
+2,2026.12.28 12 条,,,https://readhub.cn/daily/2026-12-28,,Readhub,每日早报,daily,digest,2026-12-28,2026-12-30 07:39:25
+3,2026.12.27 7 条,,,https://readhub.cn/daily/2026-12-27,,Readhub,每日早报,daily,digest,2026-12-27,2026-12-30 07:39:25
+4,2026.12.26 13 条,,,https://readhub.cn/daily/2026-12-26,,Readhub,每日早报,daily,digest,2026-12-26,2026-12-30 07:39:25
+5,2026.12.25 17 条,,,https://readhub.cn/daily/2026-12-25,,Readhub,每日早报,daily,digest,2026-12-25,2026-12-30 07:39:25
+6,2026.12.24 13 条,,,https://readhub.cn/daily/2026-12-24,,Readhub,每日早报,daily,digest,2026-12-24,2026-12-30 07:39:25
+7,2026.12.23 16 条,,,https://readhub.cn/daily/2026-12-23,,Readhub,每日早报,daily,digest,2026-12-23,2026-12-30 07:39:25
+1,谷歌 AI 芯片产量明年或将追平英伟达，消息称 Meta 已同意大笔 TPU 算力订单,另一名知情人士透露，Meta 最近同意从谷歌与黑石集团的合资企业 Crux AI 租下 2027 年大部分 TPU 算力。谷歌及 Crux AI 均拒绝置评，英伟达和 Meta 未回应置评请求。就在一年前，AI 芯片的买家们通常不愿意公开讨论英伟达替代方案，因为他们担心对手会获取到英伟达的处理器。 IT 之家 35 分钟前,,https://www.ithome.com/1/049/442.htm,,Readhub,AI 资讯,ai,digest,,2026-12-30 07:39:25
+2,IEA：2026 年能源与人工智能关键问题报告,IEA 发布的《能源与人工智能关键问题》显示，全球科技企业围绕 AI 展开的新一轮资本竞赛正在迅速转化为电力需求增长。专用于人工智能训练的「AI 工厂」数据中心容量在过去 18 个月增长超过 3 倍，全球数据中心用电量 2025 年达到 485 太瓦时，同比增长 17%，约占全球用电量的 1.5%，AI 正成为能源消费增长的重要新变量。报告测算，在 AI 推动生产率提升的情景下，到 2035 年全球能源需求较基准情景仅增加 1% 至 4%，明显低于市场普遍预期，而 AI 在工,,https://www.199it.com/archives/1842208.html,,Readhub,AI 资讯,ai,digest,,2026-12-30 07:39:25
+3,"Nvidia chips found in Iranian drones that attacked US soldiers, possibly travelled there from Asia","US intelligence agencies found Nvidia processors in Iranian drones examined after attacks on American military installations across the Middle East. Despite export restrictions dating back to 1995, hardware shipments reportedly passed throu",,https://www.techradar.com/pro/nvidia-chips-found-in-iranian-drones-that-attacked-us-soldiers-thought-to-have-travelled-there-from-asia,,Readhub,AI 资讯,ai,digest,,2026-12-30 07:39:25
+4,被曝在用户电脑里暗藏间谍软件，「去 Claude 化」运动再升级,有开发者发现，Anthropic 在 Claude 桌面客户端中内置了一套隐藏的设备检查程序，能够在用户不知情的情况下远程激活，收集用户电脑上的大量信息。过去十天里，一场名为「DeClaude」（去 Claude 化）的抵制运动正在科技圈轰轰烈烈地蔓延。经过进一步分析，他和同伴发现，Anthropic 在用户的电脑里藏了一套可以远程启动的设备检查程序。 麻省理工科技评论 13 小时前,,https://www.mittrchina.com/news/detail/17458,,Readhub,AI 资讯,ai,digest,,2026-12-30 07:39:25
+5,美参议员桑德斯要求六大科技公司 CEO 出席 AI 听证会，批评其「为末日做准备」,即将出任美国参议院卫生、教育、劳工和养老金委员会（HELP）主席的参议员桑德斯致信马斯克（SpaceX）、扎克伯格（Meta）、奥尔特曼（OpenAI）、阿莫代伊（Anthropic）、皮查伊（谷歌）和纳德拉（微软）等科技巨头 CEO，要求他们出席 HELP 委员会听证会，就未经监管的 AI 技术对美国经济、社会及人类生存构成的威胁作出说明。桑德斯警告，如果不加以约束，先进 AI 系统可能摧毁数千万个就业岗位，侵蚀美国人的隐私权，损害儿童心理健康，并危及工薪家庭和老年人的退休,,https://www.gelonghui.com/live/2834748,,Readhub,AI 资讯,ai,digest,,2026-12-30 07:39:25
+6,Ivanti forced to take down ITSM cloud environments after Microsoft flags attackers using ARTEX hacks,"The company suspended every commercial ITSM environment on December 21, 2026, after attackers reached a database of customer credentials and its security advisory named ARTEX, an AI-powered penetration testing framework, as at least one of",,https://www.techradar.com/pro/security/ivanti-forced-to-take-down-itsm-cloud-environments-after-microsoft-flags-attackers-using-artex-hacks,,Readhub,AI 资讯,ai,digest,,2026-12-30 07:39:25
+7,何小鹏：三到四年后，小鹏人形机器人业务将比汽车更赚钱,过去三到四年，小鹏在研发自动驾驶技术的同时，也开发了一套供汽车和人形机器人共用的物理 AI 架构。何小鹏以导航、避障和 AI 计算等能力为例说：「实际上，75% 的汽车技术都能用在人形机器人上」。谈到自研 AI 芯片，何小鹏透露，小鹏会根据汽车和人形机器人各自的算力需求定制芯片，以加快研发进度、提升性能。 IT 之家 16 分钟前,,https://www.ithome.com/1/049/446.htm,,Readhub,AI 资讯,ai,digest,,2026-12-30 07:39:25
+8,国家高等教育智慧教育平台 2.0 正式发布,国家高等教育智慧教育平台 2.0 在网页端和移动端进行了改版和升级，集成「十景・百模・千训・万课」资源，围绕十个应用场景，汇聚百余个学科大模型和教学智能体、千余个虚拟仿真实验项目、数万门优质课程资源，为高校教育教学提供丰富资源。推出人工智能学习助手「高小智」，涵盖学习资源精准匹配、课程学习实时问答、智能联想知识拓展等功能模块，为学习者提供伴随式、个性化学习支持。网页端涵盖思政育人、专业领域、学习中心、教研中心、人工智能素养、研究生教育六大模块，新增个性化智能推荐、智能搜索等功,,https://news.cctv.com/2026/12/30/ARTITXgzEcqDiTGddUOigqka261230.shtml,,Readhub,AI 资讯,ai,digest,,2026-12-30 07:39:25
+9,预填充提升至 1.41 倍、解码提升至 2.45 倍 小红书 AAAI 2027 开源 MoE 免训练统一加速框架 ExFold,小红书大模型基建部（RAI Studio）联合北京大学、上海交通大学等机构，正式开源面向 MoE Prefill 与 Decode 统一加速的免训练专家折叠框架 ExFold。 maomu.com 39 分钟前,,https://www.51cto.com/article/865327.html,,Readhub,AI 资讯,ai,digest,,2026-12-30 07:39:25
+10,英伟达 Skill2Env：把 SKILL.md 里的工作流程变成可运行、可判分的训练环境,Skill2Env 把公开 Skills 里的工作流变成离线环境，把质量要求分别交给程序测试和行为量表。在 Qwen3.8-27B 及所测终端任务上，结果奖励 RL 提高了通过率；量表 RL 相对基座更常被同一模型评判为贴近源 Skill，但通过率增益小于结果奖励 RL。 maomu.com 1 小时前,,https://www.51cto.com/article/865276.html,,Readhub,AI 资讯,ai,digest,,2026-12-30 07:39:25
