@@ -1,26 +1,26 @@
 # 澎湃新闻热榜
 
-> 更新时间：2026-12-29 03:01:54
+> 更新时间：2026-12-29 10:24:51
 
 ## 热新闻
 
-1. [特朗普称美军已对古巴发动精确打击](https://www.thepaper.cn/newsDetail_forward_34802212)
-2. [外交部发言人就美国对古巴发动打击答记者问](https://www.thepaper.cn/newsDetail_forward_34803616)
-3. [马上评｜考公公示期不是“暗算期”，刹住诬告陷害的歪风](https://www.thepaper.cn/newsDetail_forward_34800644)
-4. [三千万元企业保证金八年未退，河北高碑店市政府提出分三年返还方案](https://www.thepaper.cn/newsDetail_forward_34797852)
-5. [特朗普称不会签署芯片管制法案：对美国有害，会严重损害美中关系](https://www.thepaper.cn/newsDetail_forward_34799835)
-6. [澎湃回声2026｜“抗生素”牛蛙报道后：从塘头到市场设立 “四道检测关”，牛蛙单价回到高点](https://www.thepaper.cn/newsDetail_forward_34700823)
-7. [言短意长丨当老师被学生逼到墙角，教育不能再后退一步](https://www.thepaper.cn/newsDetail_forward_34801894)
-8. [贪婪双标暴露自私，“焚书取材”损害文明，美AI巨头正变成“人类公敌”](https://www.thepaper.cn/newsDetail_forward_34799657)
+1. [外交部发言人就美国对古巴发动打击答记者问](https://www.thepaper.cn/newsDetail_forward_34803616)
+2. [美国无力再次复刻“委内瑞拉模式”，但伤痕累累的古巴将走向何方？](https://www.thepaper.cn/newsDetail_forward_34803663)
+3. [古巴宣布与美国断交，要求美外交人员立即撤离](https://www.thepaper.cn/newsDetail_forward_34804350)
+4. [特朗普称美军已对古巴发动精确打击](https://www.thepaper.cn/newsDetail_forward_34802212)
+5. [言短意长丨处罚文书一边公开一边禁转，信息公开有何意义](https://www.thepaper.cn/newsDetail_forward_34803659)
+6. [多家外航收紧充电宝登机规定：超3万毫安时将禁止携带，严禁机上充电](https://www.thepaper.cn/newsDetail_forward_34803670)
+7. [马上评｜考公公示期不是“暗算期”，刹住诬告陷害的歪风](https://www.thepaper.cn/newsDetail_forward_34800644)
+8. [言短意长丨当老师被学生逼到墙角，教育不能再后退一步](https://www.thepaper.cn/newsDetail_forward_34801894)
 9. [言短意长丨“再给我留一套房”局长被免职，官员的手不能伸过界](https://www.thepaper.cn/newsDetail_forward_34802898)
-10. [沉案有声·“梅姨”落网｜被羁押已有一年，她将迎来审判](https://www.thepaper.cn/newsDetail_forward_34771940)
+10. [新闻背景丨美古关系紧张加剧时间线](https://www.thepaper.cn/newsDetail_forward_34804967)
 11. [“全国首例反强拆致人死亡被判正当防卫案”当事人获国家赔偿76万余元](https://www.thepaper.cn/newsDetail_forward_34801709)
 12. [解读｜美军对古巴发动所谓“精确打击”，会演变为全面冲突吗？](https://www.thepaper.cn/newsDetail_forward_34802451)
 13. [朱瞻基抢了八大山人的风头？上博大展受年轻人追捧背后](https://www.thepaper.cn/newsDetail_forward_34795121)
 14. [古巴外交部答澎湃：古巴不对美国或任何其他国家构成威胁](https://www.thepaper.cn/newsDetail_forward_34803564)
-15. [河南省科学院院长徐红星被查，2017年曾当选中科院院士](https://www.thepaper.cn/newsDetail_forward_34800649)
-16. [言短意长｜“明星没工作了”冲上热搜，演员终将回归普通职业](https://www.thepaper.cn/newsDetail_forward_34803062)
-17. [合肥一外卖配送站2年发生18起事故致2人死亡，负责人被采取刑事强制措施](https://www.thepaper.cn/newsDetail_forward_34799953)
+15. [言短意长｜“明星没工作了”冲上热搜，演员终将回归普通职业](https://www.thepaper.cn/newsDetail_forward_34803062)
+16. [河南省科学院院长徐红星被查，2017年曾当选中科院院士](https://www.thepaper.cn/newsDetail_forward_34800649)
+17. [澎湃评论年终策划丨没有生命支撑的表达，只是一种拟态](https://www.thepaper.cn/newsDetail_forward_34801435)
 18. [特朗普称有机会“解放古巴”，古巴国家主席：绝不会投降](https://www.thepaper.cn/newsDetail_forward_34801428)
-19. [被忽视的战场2026｜两场内战与一场正在酝酿的地区大战](https://www.thepaper.cn/newsDetail_forward_34794459)
-20. [H5｜AI没有说明书：我们听了很多，却不知道该相信谁](https://www.thepaper.cn/newsDetail_forward_34769168)
+19. [懂了｜屡对拉美国家下手，“门罗主义”下美国的强权政治](https://www.thepaper.cn/newsDetail_forward_34804169)
+20. [企业反映完工多年仍被拖欠工程款，两法院立案执行未果，奉节县水利局：涉及工程量纠纷，申请再审](https://www.thepaper.cn/newsDetail_forward_34796926)

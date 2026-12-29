@@ -1,6 +1,6 @@
 # GitHub热榜
 
-> 更新时间：2026-12-29 03:01:56
+> 更新时间：2026-12-29 10:24:54
 
 ## 每日趋势
 
@@ -11,9 +11,10 @@
 5. [warp](https://github.com/NVIDIA/warp)
 6. [lusor](https://github.com/lusor-ai/lusor)
 7. [or-tools](https://github.com/google/or-tools)
-8. [Agent-Reach](https://github.com/Panniantong/Agent-Reach)
-9. [MinerU](https://github.com/opendatalab/MinerU)
-10. [linkedin-skills](https://github.com/sergebulaev/linkedin-skills)
+8. [Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser)
+9. [Agent-Reach](https://github.com/Panniantong/Agent-Reach)
+10. [MinerU](https://github.com/opendatalab/MinerU)
+11. [linkedin-skills](https://github.com/sergebulaev/linkedin-skills)
 
 ## 每周趋势
 
@@ -30,9 +31,10 @@
 11. [agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)
 12. [transitions.dev](https://github.com/Jakubantalik/transitions.dev)
 13. [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
-14. [garak](https://github.com/NVIDIA/garak)
-15. [echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist)
-16. [Argus](https://github.com/Ray-lea/Argus)
+14. [agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
+15. [garak](https://github.com/NVIDIA/garak)
+16. [echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist)
+17. [Argus](https://github.com/Ray-lea/Argus)
 
 ## 每月趋势
 
@@ -54,8 +56,9 @@
 16. [plugins](https://github.com/cursor/plugins)
 17. [claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)
 18. [unsloth](https://github.com/unslothai/unsloth)
-19. [omlx](https://github.com/jundot/omlx)
-20. [Wan2.2](https://github.com/Wan-Video/Wan2.2)
+19. [agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
+20. [omlx](https://github.com/jundot/omlx)
+21. [Wan2.2](https://github.com/Wan-Video/Wan2.2)
 
 ## Java
 
@@ -91,18 +94,19 @@
 6. [mlflow](https://github.com/mlflow/mlflow)
 7. [agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)
 8. [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
-9. [garak](https://github.com/NVIDIA/garak)
-10. [MinerU](https://github.com/opendatalab/MinerU)
-11. [pydantic](https://github.com/pydantic/pydantic)
-12. [linkedin-skills](https://github.com/sergebulaev/linkedin-skills)
-13. [agnes-video-generator](https://github.com/lcy362/agnes-video-generator)
-14. [Decepticon](https://github.com/BitterSecurity/Decepticon)
-15. [Agent-Reach](https://github.com/Panniantong/Agent-Reach)
-16. [ex-ussr-kinship-research](https://github.com/DenisSergeevitch/ex-ussr-kinship-research)
-17. [warp](https://github.com/NVIDIA/warp)
-18. [skills](https://github.com/google/skills)
-19. [pytorch](https://github.com/pytorch/pytorch)
-20. [harness2](https://github.com/google-research/harness2)
+9. [agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
+10. [garak](https://github.com/NVIDIA/garak)
+11. [MinerU](https://github.com/opendatalab/MinerU)
+12. [pydantic](https://github.com/pydantic/pydantic)
+13. [linkedin-skills](https://github.com/sergebulaev/linkedin-skills)
+14. [agnes-video-generator](https://github.com/lcy362/agnes-video-generator)
+15. [Decepticon](https://github.com/BitterSecurity/Decepticon)
+16. [Agent-Reach](https://github.com/Panniantong/Agent-Reach)
+17. [ex-ussr-kinship-research](https://github.com/DenisSergeevitch/ex-ussr-kinship-research)
+18. [warp](https://github.com/NVIDIA/warp)
+19. [skills](https://github.com/google/skills)
+20. [pytorch](https://github.com/pytorch/pytorch)
+21. [harness2](https://github.com/google-research/harness2)
 
 ## Go
 

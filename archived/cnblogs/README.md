@@ -1,29 +1,29 @@
 # 博客园热榜
 
-> 更新时间：2026-12-29 03:01:49
+> 更新时间：2026-12-29 10:24:47
 
 ## 最新帖子
 
-1. [使用Trae+deepseek构建数字孪生底座](https://www.cnblogs.com/aspnetx/p/24103802)
-2. [【Azure 服务】什么是Azure Policy](https://www.cnblogs.com/lulight/p/24102957)
-3. [一条连接，一万个调用：Vane.Rpc 的多路复用、超时与资源收敛](https://www.cnblogs.com/netcasewqs/p/24102913)
-4. [【轻量化复现大模型 / π0.7】（5）RTC](https://www.cnblogs.com/rossiXYZ/p/23959624)
-5. [模型给了我一个结果，凭什么现在就拿它去改业务状态？](https://www.cnblogs.com/WoodJim/p/24102826)
-6. [JDK 28 结构化并发转正：我把 3 个串行接口改成 StructuredTaskScope，耗时从 905ms 降到 300ms](https://www.cnblogs.com/bolingcavalry/p/24101976)
-7. [SGLang v1.0 发布：框架自定规范，走向稳定](https://www.cnblogs.com/Qiniu-developer/p/24102435)
-8. [从「75% 程序员任务被 AI 覆盖」到 GDP 失效：AI 正在改写就业与经济的基本盘](https://www.cnblogs.com/east4ming/p/24102198)
-9. [填坑录：一行被注释掉的随机盐](https://www.cnblogs.com/lmy5215006/p/24099606)
-10. [从 0 到 1 部署 DeepSeek Harness](https://www.cnblogs.com/onlybwj/p/24099812)
-11. [让你设计一个AI Agent 需要考虑哪些？](https://www.cnblogs.com/bgyb/p/24099556)
-12. [202612_DAY28_系统性能和cron定时任务](https://www.cnblogs.com/SRE-0316-lph/p/24099476)
-13. [【高阶语法篇16-并发与异步编程】线程池与进程池：`concurrent.futures` 高性能调度实战](https://www.cnblogs.com/yinjia/p/24046717)
-14. [CogniviumDB 接入与工具层深度解析：多协议、多语言、Agent 入口，统一到一套失败关闭的治理边界](https://www.cnblogs.com/doiito/p/24098781)
-15. [如何使用three.js/WebGL实现3D轨道交通车站 之 站厅分层与设备定位](https://www.cnblogs.com/yeyunfei/p/23647051/threejs-webgl-3d-transit-01)
-16. [AI神力，首发Allegro 16.6 无需二次框选确认，可撤销操作的对齐、分布脚本SKILL](https://www.cnblogs.com/risomashley/p/24097904)
-17. [MQTT 订阅体系 | Topic 设计反模式与评审 Checklist](https://www.cnblogs.com/hugogoos/p/24021086)
-18. [AI 智能体开发从零到企业实战（第 10 篇）：大语言模型的上下文窗口、Token 与长文本处理——为什么 AI 会忘记前面说过的话？](https://www.cnblogs.com/sun-10387834/p/24070264)
-19. [775KB的截图工具，高效低耗，平替Snipaste，超多命令行集成方式](https://www.cnblogs.com/liulun/p/24097088)
-20. [模块 0 · 开机就绪：开发环境与 Linux 急救包](https://www.cnblogs.com/lddzwxy/p/24096660)
+1. [【高阶语法篇17-并发与异步编程】线程安全与竞态条件：手写一把线程安全的自旋锁](https://www.cnblogs.com/yinjia/p/24046776)
+2. [【Azure 服务】什么是Azure Blueprints？](https://www.cnblogs.com/lulight/p/24105489)
+3. [AI 写的自动化测试，你敢用吗？](https://www.cnblogs.com/jinjiangongzuoshi/p/24105408)
+4. [Agent-第2篇-RAG让他会答](https://www.cnblogs.com/xsge/p/24105164)
+5. [一条连接一万个调用 ≠ Redis 单线程：Vane.Rpc 多路复用与 Redis 线程模型的 5 个分界](https://www.cnblogs.com/netcasewqs/p/24105094)
+6. [Conflua 开发历程之四：同一个频道里混搭四家智能体——Codex、Antigravity、Grok Build 与 Claude Code](https://www.cnblogs.com/leoninew/p/24065429)
+7. [Async上下文透传在高并发下竟然"翻车"了](https://www.cnblogs.com/zhangs1986/p/23546874)
+8. [从ReAct到自演化闭环，万字长文复盘Agent四年进化](https://www.cnblogs.com/aifrontiers/p/24080103)
+9. [完美的文本编辑器软件，我终于找到了！](https://www.cnblogs.com/kinsight12/p/24104708)
+10. [使用Trae+deepseek构建数字孪生底座](https://www.cnblogs.com/aspnetx/p/24103802)
+11. [【Azure 服务】什么是Azure Policy](https://www.cnblogs.com/lulight/p/24102957)
+12. [一条连接，一万个调用：Vane.Rpc 的多路复用、超时与资源收敛](https://www.cnblogs.com/netcasewqs/p/24102913)
+13. [【轻量化复现大模型 / π0.7】（5）RTC](https://www.cnblogs.com/rossiXYZ/p/23959624)
+14. [模型给了我一个结果，凭什么现在就拿它去改业务状态？](https://www.cnblogs.com/WoodJim/p/24102826)
+15. [JDK 28 结构化并发转正：我把 3 个串行接口改成 StructuredTaskScope，耗时从 905ms 降到 300ms](https://www.cnblogs.com/bolingcavalry/p/24101976)
+16. [SGLang v1.0 发布：框架自定规范，走向稳定](https://www.cnblogs.com/Qiniu-developer/p/24102435)
+17. [从「75% 程序员任务被 AI 覆盖」到 GDP 失效：AI 正在改写就业与经济的基本盘](https://www.cnblogs.com/east4ming/p/24102198)
+18. [填坑录：一行被注释掉的随机盐](https://www.cnblogs.com/lmy5215006/p/24099606)
+19. [从 0 到 1 部署 DeepSeek Harness](https://www.cnblogs.com/onlybwj/p/24099812)
+20. [让你设计一个AI Agent 需要考虑哪些？](https://www.cnblogs.com/bgyb/p/24099556)
 
 ## 精华帖子
 
