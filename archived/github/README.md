@@ -1,6 +1,6 @@
 # GitHub热榜
 
-> 更新时间：2026-12-29 10:24:54
+> 更新时间：2026-12-29 18:03:07
 
 ## 每日趋势
 
@@ -52,13 +52,14 @@
 12. [Skills](https://github.com/MengTo/Skills)
 13. [openui](https://github.com/thesysdev/openui)
 14. [skills](https://github.com/wondelai/skills)
-15. [last30days-skill](https://github.com/mvanhorn/last30days-skill)
-16. [plugins](https://github.com/cursor/plugins)
-17. [claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)
-18. [unsloth](https://github.com/unslothai/unsloth)
-19. [agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
-20. [omlx](https://github.com/jundot/omlx)
-21. [Wan2.2](https://github.com/Wan-Video/Wan2.2)
+15. [blender-skills](https://github.com/EL4CTEO/blender-skills)
+16. [last30days-skill](https://github.com/mvanhorn/last30days-skill)
+17. [plugins](https://github.com/cursor/plugins)
+18. [claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)
+19. [unsloth](https://github.com/unslothai/unsloth)
+20. [agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
+21. [omlx](https://github.com/jundot/omlx)
+22. [Wan2.2](https://github.com/Wan-Video/Wan2.2)
 
 ## Java
 

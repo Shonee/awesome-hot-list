@@ -1,29 +1,29 @@
 # 博客园热榜
 
-> 更新时间：2026-12-29 10:24:47
+> 更新时间：2026-12-29 18:02:58
 
 ## 最新帖子
 
-1. [【高阶语法篇17-并发与异步编程】线程安全与竞态条件：手写一把线程安全的自旋锁](https://www.cnblogs.com/yinjia/p/24046776)
-2. [【Azure 服务】什么是Azure Blueprints？](https://www.cnblogs.com/lulight/p/24105489)
-3. [AI 写的自动化测试，你敢用吗？](https://www.cnblogs.com/jinjiangongzuoshi/p/24105408)
-4. [Agent-第2篇-RAG让他会答](https://www.cnblogs.com/xsge/p/24105164)
-5. [一条连接一万个调用 ≠ Redis 单线程：Vane.Rpc 多路复用与 Redis 线程模型的 5 个分界](https://www.cnblogs.com/netcasewqs/p/24105094)
-6. [Conflua 开发历程之四：同一个频道里混搭四家智能体——Codex、Antigravity、Grok Build 与 Claude Code](https://www.cnblogs.com/leoninew/p/24065429)
-7. [Async上下文透传在高并发下竟然"翻车"了](https://www.cnblogs.com/zhangs1986/p/23546874)
-8. [从ReAct到自演化闭环，万字长文复盘Agent四年进化](https://www.cnblogs.com/aifrontiers/p/24080103)
-9. [完美的文本编辑器软件，我终于找到了！](https://www.cnblogs.com/kinsight12/p/24104708)
-10. [使用Trae+deepseek构建数字孪生底座](https://www.cnblogs.com/aspnetx/p/24103802)
-11. [【Azure 服务】什么是Azure Policy](https://www.cnblogs.com/lulight/p/24102957)
-12. [一条连接，一万个调用：Vane.Rpc 的多路复用、超时与资源收敛](https://www.cnblogs.com/netcasewqs/p/24102913)
-13. [【轻量化复现大模型 / π0.7】（5）RTC](https://www.cnblogs.com/rossiXYZ/p/23959624)
-14. [模型给了我一个结果，凭什么现在就拿它去改业务状态？](https://www.cnblogs.com/WoodJim/p/24102826)
-15. [JDK 28 结构化并发转正：我把 3 个串行接口改成 StructuredTaskScope，耗时从 905ms 降到 300ms](https://www.cnblogs.com/bolingcavalry/p/24101976)
-16. [SGLang v1.0 发布：框架自定规范，走向稳定](https://www.cnblogs.com/Qiniu-developer/p/24102435)
-17. [从「75% 程序员任务被 AI 覆盖」到 GDP 失效：AI 正在改写就业与经济的基本盘](https://www.cnblogs.com/east4ming/p/24102198)
-18. [填坑录：一行被注释掉的随机盐](https://www.cnblogs.com/lmy5215006/p/24099606)
-19. [从 0 到 1 部署 DeepSeek Harness](https://www.cnblogs.com/onlybwj/p/24099812)
-20. [让你设计一个AI Agent 需要考虑哪些？](https://www.cnblogs.com/bgyb/p/24099556)
+1. [上下文窗口满了之后，AI 编程工具到底丢掉了什么？](https://www.cnblogs.com/codeflow/p/24112613)
+2. [去中心化的内网聊天软件是如何实现离线消息的？](https://www.cnblogs.com/zhuweisky/p/24111721)
+3. [top-k、top-p 和 temperature：用 DeepSeek API 实跑，看参数怎么改输出](https://www.cnblogs.com/wang_yb/p/24111700)
+4. [C# .NET 周刊 ｜2026 年 10 月 2 期](https://www.cnblogs.com/InCerry/p/-/dotnet_week_26_10_2)
+5. [将记忆与 Harness 吸收进模型：在精确基底上的在线注意力](https://www.cnblogs.com/zhixingr/p/24110305)
+6. [LuBan Agent](https://www.cnblogs.com/yswenli/p/24110187/lubanagent)
+7. [07 · Dockerfile 与构建：写得对、建得快、体积小](https://www.cnblogs.com/luo12828-foxmail/p/24042743)
+8. [中文 B2B 智能体远程 MCP 服务的 Streamable HTTP 与 OAuth 2.0 工程实践](https://www.cnblogs.com/chushouyidao/p/24107893/mcp-streamable-http-oauth2-practice)
+9. [Redis 8.8 一条 INCREX 替掉我的限流 Lua：删了 40 行代码，漏了 ENX 差点把窗口续成永久](https://www.cnblogs.com/bolingcavalry/p/24107661)
+10. [MEF 的延迟实例化，到底延迟到了哪一步？](https://www.cnblogs.com/yellow3gold/p/24107589)
+11. [安全架构方法论](https://www.cnblogs.com/strick/p/24102092)
+12. [固定任务工作流与 AI Agent 结合，会带来哪些新能力？](https://www.cnblogs.com/bgyb/p/24100506)
+13. [MQTT 消息可靠性 | QoS 写了 2，订阅端只收到 0：三端对齐的 9 格矩阵](https://www.cnblogs.com/hugogoos/p/24048052)
+14. [【超音速】从切片抽检到工业CT，高端PCB正在迎来怎样的质量管理变革？](https://www.cnblogs.com/he-zhidan/p/24107028)
+15. [AI 编程工具梳理与工作流搭建思路](https://www.cnblogs.com/codigger/p/24106508)
+16. [【高阶语法篇17-并发与异步编程】线程安全与竞态条件：手写一把线程安全的自旋锁](https://www.cnblogs.com/yinjia/p/24046776)
+17. [【Azure 服务】什么是Azure Blueprints？](https://www.cnblogs.com/lulight/p/24105489)
+18. [AI 写的自动化测试，你敢用吗？](https://www.cnblogs.com/jinjiangongzuoshi/p/24105408)
+19. [Agent-第2篇-RAG让他会答](https://www.cnblogs.com/xsge/p/24105164)
+20. [一条连接一万个调用 ≠ Redis 单线程：Vane.Rpc 多路复用与 Redis 线程模型的 5 个分界](https://www.cnblogs.com/netcasewqs/p/24105094)
 
 ## 精华帖子
 
@@ -50,9 +50,9 @@
 
 ## 48 小时阅读排行
 
-1. [抵制A/ 从个人网站做起](https://www.cnblogs.com/east4ming/p/24090151)
-2. [人人都在用 AI 造软件，为什么没人用？](https://www.cnblogs.com/leikooo/p/24091319)
-3. [我的编程之路 2026年篇](https://www.cnblogs.com/wenhanxiao/p/24091493)
-4. [《HelloGitHub》第 129 期](https://www.cnblogs.com/xueweihan/p/24091268)
-5. [上周热点回顾（12.21-12.27）](https://www.cnblogs.com/cmt/p/24095435)
-6. [568 篇论文、347 个开源项目：我做了一份智能体开发环境（ADE）全景合集](https://www.cnblogs.com/skyseraph/p/24091539)
+1. [《HelloGitHub》第 129 期](https://www.cnblogs.com/xueweihan/p/24091268)
+2. [从 0 到 1 部署 DeepSeek Harness](https://www.cnblogs.com/onlybwj/p/24099812)
+3. [上周热点回顾（12.21-12.27）](https://www.cnblogs.com/cmt/p/24095435)
+4. [完美的文本编辑器软件，我终于找到了！](https://www.cnblogs.com/kinsight12/p/24104708)
+5. [让你设计一个AI Agent 需要考虑哪些？](https://www.cnblogs.com/bgyb/p/24099556)
+6. [775KB的截图工具，高效低耗，平替Snipaste，超多命令行集成方式](https://www.cnblogs.com/liulun/p/24097088)
