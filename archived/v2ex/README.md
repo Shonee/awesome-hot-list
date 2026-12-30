@@ -1,14 +1,16 @@
 # V2EX热榜
 
-> 更新时间：2026-12-30 11:45:38
+> 更新时间：2026-12-30 19:20:28
 
 ## 热门主题
 
-1. [花了半年做了个浏览器本地编辑 PDF 的工具，送 20 个终身 License](https://www.v2ex.com/t/1268435)
-2. [夫妻异地，过年回哪里过年](https://www.v2ex.com/t/1268535)
-3. [40 岁的职场老狗，我的幸与不幸。](https://www.v2ex.com/t/1268499)
-4. [有孩子的家庭，今年冬天你们家仔生病了吗](https://www.v2ex.com/t/1268656)
-5. [虽然我也痛恨 anthropic，但悲观的觉得，A/的地位可能会越来越稳](https://www.v2ex.com/t/1268544)
-6. [个人开源的宣发难题](https://www.v2ex.com/t/1268444)
-7. [老婆的 iphone15 pro max 512 只剩下 10g 了](https://www.v2ex.com/t/1268677)
+1. [小孩和谁姓的问题](https://www.v2ex.com/t/1268790)
+2. [分享点好消息：要涨工资了！](https://www.v2ex.com/t/1268757)
+3. [有孩子的家庭，今年冬天你们家仔生病了吗](https://www.v2ex.com/t/1268656)
+4. [老婆的 iphone15 pro max 512 只剩下 10g 了](https://www.v2ex.com/t/1268677)
+5. [小米 YU7，理想 i6，mode Y，最低配三款车怎么选？](https://www.v2ex.com/t/1268725)
+6. [一年一度，私企老登的服从性测试，公司群里的信息](https://www.v2ex.com/t/1268651)
+7. [2027 电摩求推荐](https://www.v2ex.com/t/1268639)
 8. [新时代乞丐](https://www.v2ex.com/t/1268635)
+9. [北漂十年，回到东北，又离开东北。如今想在烟台安个家，我的生母却给我讲了一番道理 [ai 润色、 你们会加杠杆买房子么？]](https://www.v2ex.com/t/1268742)
+10. [平常使用 codex 时，梯子需要开 tun 模式吗？开了 tun 模式问题好多](https://www.v2ex.com/t/1268683)
