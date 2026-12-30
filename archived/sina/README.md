@@ -1,6 +1,6 @@
 # 新浪热榜
 
-> 更新时间：2026-12-30 19:20:23
+> 更新时间：2026-12-31 02:44:04
 
 ## 新闻热榜
 
@@ -27,23 +27,23 @@
 
 ## 财经热榜
 
-1. [多方合力稳市！国资委部署央企稳市 部分上市国企已出手回购](https://finance.sina.com.cn/stock/bxjj/2026-12-30/doc-inkfwcqu0911057.shtml)
-2. [2027年“两新”政策来了 新能源车、家庭清洁机器人纳入国补](https://finance.sina.com.cn/roll/2026-12-30/doc-inkfwcqq9476865.shtml)
-3. [凌晨收到验证码，卡上超10万元被转走，用户起诉银行，银行辩称用户“在其他网站用了相同密码”，法院判了](https://finance.sina.com.cn/wm/2026-12-30/doc-inkfwunh9413178.shtml)
-4. [美媒称特朗普正考虑未来几周内恢复对伊朗大规模军事行动](https://finance.sina.com.cn/roll/2026-12-30/doc-inkfwiwq5218083.shtml)
-5. [操盘必读：影响股市利好或利空消息_2026年12月30日_财经新闻](https://finance.sina.com.cn/stock/cpbd/2026-12-30/doc-inkfwiws0833704.shtml)
-6. [明年买新能源车必看！“国补”最高2万元](https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfwcqw1504207.shtml)
-7. [奥尔特曼等五大AI巨头将齐赴国会！美国监管风向或迎转变](https://finance.sina.com.cn/stock/bxjj/2026-12-30/doc-inkfwcqs5273129.shtml)
-8. [华为2027年新年致辞：将聚焦AI算力基建，先进半导体供应或长期紧张（附全文）](https://finance.sina.com.cn/stock/hyyj/2026-12-30/doc-inkfwqeq0890191.shtml)
-9. [资本市场学会秘书长、前上交所发行上市中心总经理魏刚失联](https://finance.sina.com.cn/stock/marketresearch/2026-12-30/doc-inkfwiwu1510408.shtml)
-10. [17岁女孩汤泉馆遭陌生男爬床，涉事门店被曝男工人进女浴区](https://finance.sina.com.cn/roll/2026-12-30/doc-inkfwqes1456804.shtml)
-11. [OpenAI、Anthropic、Alphabet、Meta、SpaceX五大巨头掌门人将集体出席听证会，接受议员质询](https://finance.sina.com.cn/roll/2026-12-30/doc-inkfwiwn9431959.shtml)
-12. [凌晨三点多收到验证码，卡里超10万元被转走，用户将银行告上法庭！法院判了](https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfwyun1388945.shtml)
-13. [AI辅助网络攻击对银行业冲击有多大？有银行拟设专门部门 网安投入或增加](https://finance.sina.com.cn/roll/2026-12-30/doc-inkfwcqq9445109.shtml)
-14. [股海导航_2026年12月30日_沪深股市公告与交易提示](https://finance.sina.com.cn/stock/s/2026-12-30/doc-inkfwcqw1542080.shtml)
-15. [安理会“四常”一致反对，中国代表当场驳斥美方](https://finance.sina.com.cn/roll/2026-12-30/doc-inkfwiwn9448006.shtml)
-16. [财经早报丨四季度以来宽基ETF累计净流入突破万亿 创业板做市商制度落地丨2026年12月30日](https://finance.sina.com.cn/stock/y/2026-12-30/doc-inkfwiws0851303.shtml)
-17. [天齐锂业遭合资方索赔，涉及税款最高6.77亿澳元 IGO称最多承担9675万澳元，余额由天齐按约赔偿](https://finance.sina.com.cn/roll/2026-12-30/doc-inkfvnsy5553572.shtml)
-18. [特朗普还在放话绝不罢休！中俄第一时间雪中送炭，为古巴主持公道](https://finance.sina.com.cn/roll/2026-12-30/doc-inkfvnte1757207.shtml)
-19. [300430，被证监会立案！或触及重大违法强制退市](https://finance.sina.com.cn/stock/2026-12-30/doc-inkfwiwq5210050.shtml)
-20. [鸿茅药酒官网疑似被“黑”](https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfwunn0828693.shtml)
+1. [特斯拉长期空头体验Cybercab后转为看多，但仍“讨厌马斯克”](https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfwiwu1452818.shtml)
+2. [求是网：全面从严治党妨碍了经济社会发展吗](https://finance.sina.com.cn/wm/2026-12-30/doc-inkfwunq1399645.shtml)
+3. [12月30日收盘：美股三大指数二连跌 科技股走低 长期美债收益率攀升](https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfwcqw1471351.shtml)
+4. [特朗普拿巴拿马运河开玩笑，巴拿马领导人当场反驳](https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfwunk5194401.shtml)
+5. [谷歌称黑客窃取了两款Gemini模型代码，正与FBI合作追查攻击者](https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfvsyw5468756.shtml)
+6. [多家国际机构上调全年中国经济增速预期 外交部回应](https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfwyuk0822162.shtml)
+7. [A股“股王”大涨，主动ETF加仓](https://finance.sina.com.cn/stock/s/2026-12-30/doc-inkfwqen5305496.shtml)
+8. [金价巨震这一年 谁在“悄悄”买黄金？](https://finance.sina.com.cn/roll/2026-12-30/doc-inkfwcqs5324121.shtml)
+9. [四大证券报头版头条内容精华摘要_2026年12月30日_财经新闻](https://finance.sina.com.cn/stock/y/2026-12-30/doc-inkfwcqw1540209.shtml)
+10. [事关消费贷贴息，农业银行、中国银行、建设银行、交通银行集体发声](https://finance.sina.com.cn/stock/bxjj/2026-12-30/doc-inkfwiwn9373608.shtml)
+11. [男网友猥亵55岁女子被行拘8日](https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfwiwq5289907.shtml)
+12. [尾声|海航控股A股跌破面值背后：千亿航司沦为"一元仙股" 小盘B股成退市"免死金牌"？](https://finance.sina.com.cn/stock/observe/2026-12-30/doc-inkfwunq1425057.shtml)
+13. [证监会正研究推出一批主动ETF联接基金](https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfwcqu0928777.shtml)
+14. [奔着避险买金却亏了 2027年金价能否翻身](https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfwcqw1509454.shtml)
+15. [创业板做市商制度落地 稳市力量持续壮大](https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfvsyy1089647.shtml)
+16. [抵制“内卷式”竞争！京沪监管部门联合约谈美团、淘宝、京东等三家外卖平台](https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfxfae5119908.shtml)
+17. [天赐材料与宁德时代“再续前缘” 时隔一年签225万吨电解液长协](https://finance.sina.com.cn/roll/2026-12-30/doc-inkfwcqu0936954.shtml)
+18. [英伟达迎来另一强敌！OpenAI计划对外出售Jalapeno定制芯片](https://finance.sina.com.cn/roll/2026-12-30/doc-inkfwunn0833565.shtml)
+19. [美元兑日元突发跳水！是日本央行“突袭”还是年末平仓潮？](https://finance.sina.com.cn/money/forex/forexroll/2026-12-30/doc-inkfwunk5257022.shtml)
+20. [2026年A股新股扫描：硬科技底色十足，创新与包容并进](https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfvsyw5463633.shtml)
