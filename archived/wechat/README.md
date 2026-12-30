@@ -1,6 +1,6 @@
 # 微信文章热榜
 
-> 更新时间：2026-12-30 07:39:21
+> 更新时间：2026-12-30 11:45:27
 
 ## 24h 热文榜
 
@@ -32,5 +32,5 @@
 26. [每天只睡5到6小时，25岁小伙确诊尿毒症！医生：熬夜的损伤从神经到心血管再到肾脏，层层渗透](https://mp.weixin.qq.com/s?__biz=MzA4NDI3NjcyNA%3D%3D&chksm=86321a531a8de93c70a23fe61ca744bce742836295a6c23112d8af8d195eaf9e39f5c6119fb3&idx=1&mid=2650258277&scene=126&sessionid=1798561549&sn=b60585446ddcd800927b34672f349aa5&wxdesk_comment_id=4847981754172850177)
 27. [金曦赛季通行证爆料 | 蓝梦、席拉怦然上新，年兽云庆、锦鲤沈妙喜迎2027！](https://mp.weixin.qq.com/s?__biz=MjM5NzcxODEyMQ==&mid=2247684329&idx=1&sn=9dfe07822d6a801c5c800283bf39348a#rd)
 28. [透过小红书与品牌共获的420项大奖，探寻2027年的增长之道](https://mp.weixin.qq.com/s?__biz=MzI4MzU3NjkxMw==&mid=2247509808&idx=1&sn=4876682eb7977773739f5421a45265fd#rd)
-29. [特朗普：美国“最大、最危险的敌人”，不是中国或俄罗斯](https://mp.weixin.qq.com/s?__biz=MzA4NDkxNzU1OA==&mid=2247725454&idx=1&sn=6b3053a1f5b25a63411cf9b1d91ef6dd#rd)
-30. [特朗普：严重损害美中关系，我不签！“我是唯一一个逆风发声的人”，一周前美中关系还处于历史最佳，法案却将一切化为乌有！](https://mp.weixin.qq.com/s?__biz=MzA4NDkxNzU1OA==&mid=2247725432&idx=1&sn=ee5a4b6a2b1f3d0bd4ee62b5a929f766#rd)
+29. [《紫色大丽花》：90% 女性“不配”谈姐弟恋](https://mp.weixin.qq.com/s?__biz=MzkzMzY0NTQwNw==&mid=2247498279&idx=1&sn=6c841c6eea3e9820b325f77ffcb50f3d#rd)
+30. [AI科技公司创办人黄斌在香港酒店坠楼身亡，终年44岁；警方称不排除其曾用4亿元资金投资失败，导致亏损被追讨欠款](https://mp.weixin.qq.com/s?__biz=MzkzNzkyMzE4Ng==&mid=2247762469&idx=1&sn=f764d4921a087b1e74e549f56841f5f6#rd)

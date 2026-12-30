@@ -1,6 +1,6 @@
 # GitHub热榜
 
-> 更新时间：2026-12-30 02:02:11
+> 更新时间：2026-12-30 11:45:34
 
 ## 每日趋势
 
@@ -108,6 +108,7 @@
 18. [skills](https://github.com/google/skills)
 19. [warp](https://github.com/NVIDIA/warp)
 20. [agnes-video-generator](https://github.com/lcy362/agnes-video-generator)
+21. [agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
 
 ## Go
 
