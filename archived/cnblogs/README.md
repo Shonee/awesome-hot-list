@@ -1,29 +1,29 @@
 # 博客园热榜
 
-> 更新时间：2026-12-31 08:06:53
+> 更新时间：2026-12-31 14:22:54
 
 ## 最新帖子
 
-1. [CatchAdmin V5.4.2 安全更新，修复插件安装器和文件上传漏洞](https://www.cnblogs.com/catchadmin/p/24126967)
-2. [Java 的成功成了 AI 时代的包袱，C# 又如何？](https://www.cnblogs.com/shanyou/p/24126966)
-3. [如何使用three.js/WebGL实现3D医院设备管理 之 移动设备借用与归还](https://www.cnblogs.com/yeyunfei/p/23647048/threejs-webgl-3d-hospital-02)
-4. [SizeClassAllocator 设计笔记](https://www.cnblogs.com/WBluuue/p/-/SizeClassAllocator)
-5. [vue 表格组件 vxe-table  实现复选框父子不关联与单向联动](https://www.cnblogs.com/leid6/p/24124697)
-6. [服务端先学会拒绝：Vane.Rpc 的准入、在途闸门与诊断](https://www.cnblogs.com/netcasewqs/p/24124695)
-7. [Redis 内存管理 | 内存优化实战与前后对比](https://www.cnblogs.com/hugogoos/p/24039433)
-8. [批量审批不是 for 循环：一行一实例与一批一实例的取舍](https://www.cnblogs.com/sleveen/p/24124522)
-9. [【Azure 服务】什么是Azure Lighthouse？](https://www.cnblogs.com/lulight/p/24124186)
-10. [多模态大模型推理如何提速？拆解 Cloudflare 的 TEPD 分离架构](https://www.cnblogs.com/Qiniu-developer/p/24123917)
-11. [Claude 一周把核心 API 从 Python 迁到 Rust：98% 单测全过，线上却只有 25% 一致](https://www.cnblogs.com/uniqueDong/p/24123379)
-12. [运维神器：一条命令搞定Linux LVM自动扩容，支持2TiB+磁盘](https://www.cnblogs.com/liuziyi1/p/24122494)
-13. [地瓜机器人 × 火山引擎 EMR：基于 LeRobot Reference 模式探索 PB 级具身数据高效训练之路](https://www.cnblogs.com/bytedata/p/24122430)
-14. [鸿蒙应用分身场景下的推送通知点击路由治理：以宿主同名 Ability 接管 TIMPush 中转的完整实践](https://www.cnblogs.com/xyyt/p/24122337/harmony-clone-push-click-routing)
-15. [AI Coding 时代，为什么还需要一个 32MB 的原生编辑器 MTE](https://www.cnblogs.com/nextl/p/24121714)
-16. [集团、公司、用户与数据库，多公司 ERP 要怎么搭配？](https://www.cnblogs.com/jeff-tsai/p/24120737/polhem-company-database)
-17. [表间联动之三：特征采集联动模型](https://www.cnblogs.com/rrooyy/p/24120689)
-18. [AI 智能体开发从零到企业实战（第 11 篇）：大语言模型的幻觉、局限与可靠性——为什么 AI 会一本正经地回答错误答案？](https://www.cnblogs.com/sun-10387834/p/24084295)
-19. [2.4 手写 Publisher（Python 3.12）](https://www.cnblogs.com/lddzwxy/p/24120321)
-20. [Blazor 手搓 AI 聊天界面，可以停了](https://www.cnblogs.com/shenchuanchao/p/24120042/blazor-handcrafted-ai-chat-ui-stop)
+1. [安全防护：一文读懂 Microsoft 365 SSO](https://www.cnblogs.com/bgyb/p/24101395)
+2. [装上就能用：Vane.Rpc 从 NuGet 到第一次远程调用](https://www.cnblogs.com/netcasewqs/p/24129485)
+3. [2026年度总结](https://www.cnblogs.com/ztn195/p/24111672)
+4. [LLM 中的 10 个工程概念，逐个尝试](https://www.cnblogs.com/wang_yb/p/24129223)
+5. [Spring AI 2.1.1 一口气修了 3 个高危 CVE：我在本地把 MCP 端点打出了 OOM，升级后直接 413](https://www.cnblogs.com/bolingcavalry/p/24123237)
+6. [Git 分支模型与协作规范](https://www.cnblogs.com/codigger/p/24128156)
+7. [【Azure 服务】什么是Azure RBAC？](https://www.cnblogs.com/lulight/p/24127843)
+8. [从「能跑」到「停不下来」：一款 AI 打字小程序的升级实录](https://www.cnblogs.com/tanshaoshenghao/p/24127985)
+9. [03-从一张表到一个页面：给 Known 项目加上“客户管理”](https://www.cnblogs.com/known/p/24127251)
+10. [最近爆火的Skydive的平替Opensky的翻车体验](https://www.cnblogs.com/zhangs1986/p/24124449)
+11. [CatchAdmin V5.4.2 安全更新，修复插件安装器和文件上传漏洞](https://www.cnblogs.com/catchadmin/p/24126967)
+12. [Java 的成功成了 AI 时代的包袱，C# 又如何？](https://www.cnblogs.com/shanyou/p/24126966)
+13. [如何使用three.js/WebGL实现3D医院设备管理 之 移动设备借用与归还](https://www.cnblogs.com/yeyunfei/p/23647048/threejs-webgl-3d-hospital-02)
+14. [SizeClassAllocator 设计笔记](https://www.cnblogs.com/WBluuue/p/-/SizeClassAllocator)
+15. [vue 表格组件 vxe-table  实现复选框父子不关联与单向联动](https://www.cnblogs.com/leid6/p/24124697)
+16. [服务端先学会拒绝：Vane.Rpc 的准入、在途闸门与诊断](https://www.cnblogs.com/netcasewqs/p/24124695)
+17. [Redis 内存管理 | 内存优化实战与前后对比](https://www.cnblogs.com/hugogoos/p/24039433)
+18. [批量审批不是 for 循环：一行一实例与一批一实例的取舍](https://www.cnblogs.com/sleveen/p/24124522)
+19. [【Azure 服务】什么是Azure Lighthouse？](https://www.cnblogs.com/lulight/p/24124186)
+20. [多模态大模型推理如何提速？拆解 Cloudflare 的 TEPD 分离架构](https://www.cnblogs.com/Qiniu-developer/p/24123917)
 
 ## 精华帖子
 
@@ -50,9 +50,9 @@
 
 ## 48 小时阅读排行
 
-1. [完美的文本编辑器软件，我终于找到了！](https://www.cnblogs.com/kinsight12/p/24104708)
-2. [WorkBuddy又放大招，期待已久的电脑操控能力终于来了](https://www.cnblogs.com/xiezhr/p/24116401)
-3. [AI 编程工具梳理与工作流搭建思路](https://www.cnblogs.com/codigger/p/24106508)
-4. [C# .NET 周刊 ｜2026 年 10 月 2 期](https://www.cnblogs.com/InCerry/p/-/dotnet_week_26_10_2)
-5. [去中心化的内网聊天软件是如何实现离线消息的？](https://www.cnblogs.com/zhuweisky/p/24111721)
-6. [用 CLI + AI 助手初始化完整 Vue 管理后台：从门户到权限体系实战](https://www.cnblogs.com/shenmin/p/24118794)
+1. [WorkBuddy又放大招，期待已久的电脑操控能力终于来了](https://www.cnblogs.com/xiezhr/p/24116401)
+2. [Java 的成功成了 AI 时代的包袱，C# 又如何？](https://www.cnblogs.com/shanyou/p/24126966)
+3. [C# .NET 周刊 ｜2026 年 10 月 2 期](https://www.cnblogs.com/InCerry/p/-/dotnet_week_26_10_2)
+4. [去中心化的内网聊天软件是如何实现离线消息的？](https://www.cnblogs.com/zhuweisky/p/24111721)
+5. [用 CLI + AI 助手初始化完整 Vue 管理后台：从门户到权限体系实战](https://www.cnblogs.com/shenmin/p/24118794)
+6. [Blazor 手搓 AI 聊天界面，可以停了](https://www.cnblogs.com/shenchuanchao/p/24120042/blazor-handcrafted-ai-chat-ui-stop)

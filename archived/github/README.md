@@ -1,6 +1,6 @@
 # GitHub热榜
 
-> 更新时间：2026-12-31 02:44:04
+> 更新时间：2026-12-31 14:23:01
 
 ## 每日趋势
 
@@ -99,13 +99,12 @@
 12. [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
 13. [mlflow](https://github.com/mlflow/mlflow)
 14. [deer-flow](https://github.com/bytedance/deer-flow)
-15. [ex-ussr-kinship-research](https://github.com/DenisSergeevitch/ex-ussr-kinship-research)
-16. [VoxCPM](https://github.com/OpenBMB/VoxCPM)
-17. [agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
-18. [techo5-dot](https://github.com/HuskerMinion/techo5-dot)
-19. [skills](https://github.com/google/skills)
-20. [warp](https://github.com/NVIDIA/warp)
-21. [youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill)
+15. [VoxCPM](https://github.com/OpenBMB/VoxCPM)
+16. [agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
+17. [techo5-dot](https://github.com/HuskerMinion/techo5-dot)
+18. [skills](https://github.com/google/skills)
+19. [warp](https://github.com/NVIDIA/warp)
+20. [youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill)
 
 ## Go
 
@@ -119,17 +118,16 @@
 8. [ntfy](https://github.com/binwiederhier/ntfy)
 9. [crowdsec](https://github.com/crowdsecurity/crowdsec)
 10. [meshery](https://github.com/meshery/meshery)
-11. [Ydisks-Xianyu-Helper](https://github.com/Christ9038/Ydisks-Xianyu-Helper)
-12. [netbird](https://github.com/netbirdio/netbird)
-13. [Fabric](https://github.com/danielmiessler/Fabric)
-14. [glance](https://github.com/glanceapp/glance)
-15. [ARTEX](https://github.com/BaaRai/ARTEX)
-16. [Cybersecurity-Projects](https://github.com/CarterPerez-dev/Cybersecurity-Projects)
-17. [kubernetes](https://github.com/kubernetes/kubernetes)
-18. [superplane](https://github.com/superplanehq/superplane)
-19. [gin](https://github.com/gin-gonic/gin)
-20. [gascity](https://github.com/gastownhall/gascity)
-21. [freehire](https://github.com/strelov1/freehire)
+11. [netbird](https://github.com/netbirdio/netbird)
+12. [Fabric](https://github.com/danielmiessler/Fabric)
+13. [glance](https://github.com/glanceapp/glance)
+14. [ARTEX](https://github.com/BaaRai/ARTEX)
+15. [Cybersecurity-Projects](https://github.com/CarterPerez-dev/Cybersecurity-Projects)
+16. [kubernetes](https://github.com/kubernetes/kubernetes)
+17. [superplane](https://github.com/superplanehq/superplane)
+18. [gin](https://github.com/gin-gonic/gin)
+19. [gascity](https://github.com/gastownhall/gascity)
+20. [freehire](https://github.com/strelov1/freehire)
 
 ## HTML
 
