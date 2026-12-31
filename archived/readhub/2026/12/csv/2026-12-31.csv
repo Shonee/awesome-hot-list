@@ -140,3 +140,50 @@ index,title,desc,hot,url,image,source,type,ranking_id,surface,published_at,datet
 8,Seeing Machines 将于 CES 2027 展示 Muon 平台,该平台运行于 SiMa.ai 的 Agentic Palette 软件套件及 Modalix MLSoC 芯片之上，算力为 50TOPS，功耗低于 10 瓦，全部在设备端实时运行，无需依赖云端。Muon 可在实时状态下完成对周围人体的三维网格重建、姿态估计、动作预测、碰撞预测与跌倒检测，从而帮助机器人提前识别人群风险。与之配套的动作模型 Muon-Zero 同样在端侧运行，能够零样本操作此前未见过的物体，其训练数据全部来自仿真，不依赖真实数据采集。 AMZ123 3 小时前,,https://www.amz123.com/kx/qpsqXEee,,Readhub,AI 资讯,ai,digest,,2026-12-31 14:23:00
 9,Storybook 11 正式发布：新增智能体能力、CSF 4 Factory API 与无界面 CLI,开源 UI 组件工作台 Storybook 的维护方 Chromatic 发布 Storybook 11，定位为「人类与智能体共享的 UI 工作台」，并将项目重心转向把 AI 编码智能体作为工具的一等公民用户。Storybook 11 为编码智能体提供了四个官方工作流技能（component-docs、write-stories、test-stories、ui-review）、一个通过 storybook tools 命令调用的新的无界面 CLI、通过稳定的 CSF 4 工厂,,https://www.infoq.cn/article/Sa38hhtJwuwAYudziL4m,,Readhub,AI 资讯,ai,digest,,2026-12-31 14:23:00
 10,中国芯片另辟蹊径 芯动科技展示 3D 堆叠芯片：32TB/s 带宽堪比 16 组 HBM4,中国半导体 IP 及芯片设计厂商芯动科技（Innosilicon）近日在德国慕尼黑举行的台积电 OIP 生态系统研讨会上，展示了一款采用 DRAM-on-Logic（DoL）技术的处理器，标称内存带宽高达 32TB/s。这一带宽相当于 16 组数据传输速率为 8GT/s 的 HBM4 内存堆栈所提供的总带宽，有望成为业内首批实现 DRAM-on-Logic 技术商业化应用的芯片之一。与传统 HBM 通过硅中介层和计算芯片互连的方式不同，DRAM-on-Logic 技术可以将,,https://news.mydrivers.com/1/1177/1177219.htm,,Readhub,AI 资讯,ai,digest,,2026-12-31 14:23:00
+1,SpaceX 被曝借 Anthropic AI 训练 Grok，相关访问权限被切断,,,https://readhub.cn/topic/8zHtPtxee8E?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-31 22:55:38
+2,OpenAI 设想在 iPhone 上五分钟自制 App，iOS 封闭生态成落地障碍,,,https://readhub.cn/topic/8zHjRhfo1Pk?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-31 22:55:38
+3,开云 CEO 为称古驰大客户是「疯子」的言论公开道歉,,,https://readhub.cn/topic/8zHpoxl8wjk?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-31 22:55:38
+4,周其仁谈上海网约车新规：不必把五人吃上的饭集中给少数人,,,https://readhub.cn/topic/8zH8H5gTb68?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-31 22:55:38
+5,小米 SU7 对撞案二审维持原判：汽车博主高某获刑 1 年 8 个月 罚金 10 万元,,,https://readhub.cn/topic/8zITqsltEf2?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-31 22:55:38
+6,腾讯发布新年全员信：所有核心业务站上 AI 前线，开启新一轮创业,,,https://readhub.cn/topic/8zIpIZIzbUT?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-31 22:55:38
+7,IT 服务商遇袭波及数十家意金融机构,,,https://readhub.cn/topic/8zI6zgsR0Pl?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-31 22:55:38
+8,京东物流推出「京小仓」个人仓储服务，率先落地北京,,,https://readhub.cn/topic/8zIxsG7tVwc?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-31 22:55:38
+9,Anthropic 遭遇类似谷歌 AI 的网络攻击，但黑客并未得逞,,,https://readhub.cn/topic/8zI6yQWZuLX?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-31 22:55:38
+10,马斯克：Grok 5 测试版已向部分用户开放,,,https://readhub.cn/topic/8zIY8sEWAAo?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-31 22:55:38
+11,字节 TRAE Agent Team 支持本地运行，多设备协同连接,,,https://readhub.cn/topic/8zHqYFQ84xd?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-31 22:55:38
+12,美团外卖/淘宝闪购各被罚款 200 万元：未经商家同意上架活动和修改商品价格,,,https://readhub.cn/topic/8zHO1qTTjVm?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-31 22:55:38
+13,工信部发布风险提示：防范攻击篡改银企直联支付指令实施资金盗转,,,https://readhub.cn/topic/8zIze6uw4ka?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-31 22:55:38
+14,苏宁易购终审胜诉，万达集团被判支付 17.47 亿元,,,https://readhub.cn/topic/8zIkIPoDBsd?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-31 22:55:38
+15,OpenAI Codex 负责人为额度反复重置致歉,,,https://readhub.cn/topic/8zInCQ5cegy?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-31 22:55:38
+16,马斯克证实 SpaceX 已投入超 120 万颗英伟达 GPU,,,https://readhub.cn/topic/8zIQGh1utG1?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-31 22:55:38
+17,长江存储科创板 IPO 因财报更新中止审核,,,https://readhub.cn/topic/8zJAnPJBoTZ?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-31 22:55:38
+18,认养一头牛启动 IPO 辅导,,,https://readhub.cn/topic/8zIbMj4A56O?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-31 22:55:38
+19,苹果接受三星约 30% 的手机内存涨价，AI 服务器挤压移动 DRAM 供应,,,https://readhub.cn/topic/8zHThRl6gAV?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-31 22:55:38
+20,最高法终审认定 AI 系统无法成为专利发明人,,,https://readhub.cn/topic/8zHmH4Jb97A?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-31 22:55:38
+21,2027 年 1 月 1 日起京广高铁及京广铁路新增火车票预约购票服务,,,https://readhub.cn/topic/8zIwShQKTXI?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-31 22:55:38
+22,Anthropic 称本周成功抵御网攻 新年将安全列为最高优先,,,https://readhub.cn/topic/8zIUYLf0wvL?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-31 22:55:38
+23,LVMH 与爱马仕继承人尼古拉・皮埃什达成和解,,,https://readhub.cn/topic/8zI6yfSn1m5?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-31 22:55:38
+24,上海五部门发布鼓励购买使用新能源汽车实施办法通知,,,https://readhub.cn/topic/8zJ2uqJPClb?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-31 22:55:38
+25,燕京啤酒：聘任周伟为公司总经理,,,https://readhub.cn/topic/8zHT1remavv?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-31 22:55:38
+26,微软等提出 SMAT 多智能体框架，性能超 SMT 竞赛冠军方案,,,https://readhub.cn/topic/8zGzf3KkKy0?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-31 22:55:38
+27,香港最快下周公布首批网约车牌照审批结果,,,https://readhub.cn/topic/8zIZuyEWB57?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-31 22:55:38
+28,黄仁勋称英伟达计划 2027 年初推开放大模型,,,https://readhub.cn/topic/8zJ29ci2otN?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-31 22:55:38
+29,马斯克承诺年内推出的 AI 版《奥德赛》恐难按期完成,,,https://readhub.cn/topic/8zHjRL5YmlR?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-31 22:55:38
+30,领克计划 2027 年推出品牌首款换电车型,,,https://readhub.cn/topic/8zIg0WN8NVw?tab=daily,,Readhub,24 小时热榜,hot,digest,,2026-12-31 22:55:38
+1,2026.12.30 12 条,,,https://readhub.cn/daily/2026-12-30,,Readhub,每日早报,daily,digest,2026-12-30,2026-12-31 22:55:38
+2,2026.12.29 16 条,,,https://readhub.cn/daily/2026-12-29,,Readhub,每日早报,daily,digest,2026-12-29,2026-12-31 22:55:38
+3,2026.12.28 12 条,,,https://readhub.cn/daily/2026-12-28,,Readhub,每日早报,daily,digest,2026-12-28,2026-12-31 22:55:38
+4,2026.12.27 7 条,,,https://readhub.cn/daily/2026-12-27,,Readhub,每日早报,daily,digest,2026-12-27,2026-12-31 22:55:38
+5,2026.12.26 13 条,,,https://readhub.cn/daily/2026-12-26,,Readhub,每日早报,daily,digest,2026-12-26,2026-12-31 22:55:38
+6,2026.12.25 17 条,,,https://readhub.cn/daily/2026-12-25,,Readhub,每日早报,daily,digest,2026-12-25,2026-12-31 22:55:38
+7,2026.12.24 13 条,,,https://readhub.cn/daily/2026-12-24,,Readhub,每日早报,daily,digest,2026-12-24,2026-12-31 22:55:38
+1,2027 年 AI 芯片展望：谷歌产量或追平英伟达，OpenAI 迎来百亿美元采购计划,两位知情人士透露，谷歌预计到 2027 年，其在台积电等芯片代工厂的 AI 芯片产量将与英伟达大致持平。从已迭代八代的谷歌 TPU，到问世仅半年的 OpenAI Jalapeño，经过过去几年的密集研发和巨额投入，科技巨头们的定制 AI 芯片正在迎来大规模放量时期。不过，即便谷歌明年的 AI 芯片产量如期追平英伟达，两家公司在芯片销售收入、实际交付算力以及市场份额等方面仍可能存在相当大的差距。 麻省理工科技评论 7 小时前,,https://www.mittrchina.com/news/detail/17466,,Readhub,AI 资讯,ai,digest,,2026-12-31 22:55:38
+2,美政府五部门联合声明：AI 开始威胁现行密码体系，部分算法将提前 8 年淘汰,继美国政府 12 月初就 AI 带来的密码安全风险发布联合预警后，当地时间 12 月 30 日，美国国家安全局（NSA）等五部门发布后续联合声明，首次公开点名受到前沿 AI 实验室数学发现威胁的四类密码技术，并明确了相应的处置优先级。尽管多类密码算法的淘汰期限被大幅提前，但在过去近一个月的时间里，美国政府对 AI 数学发现所带来的整体安全风险的评估并未发生显著变化。在此次联合声明发布前举行的媒体吹风会上，美国政府高级官员进一步透露，部分 AI 辅助数学研究取得的进展意味着，即,,https://www.mittrchina.com/news/detail/17465,,Readhub,AI 资讯,ai,digest,,2026-12-31 22:55:38
+3,虚拟细胞年度简报：造模型、做实验、抢数据，哪个更重要？,Arc Institute 的虚拟细胞图谱已汇集超过 6 亿个细胞的观测和扰动数据，而 Illumina 与多家药企共同建设的 Billion Cell Atlas，计划记录 10 亿个细胞对基因干预的响应，截至 2026 年 11 月已完成超过 5 亿个细胞的测序。这项合作的重点，是将自动化实验平台纳入细胞模型的数据生产和持续迭代体系，使模型能够通过实验验证预测结果，并利用新产生的数据不断更新。尽管中美在虚拟细胞领域的资源组织方式和产业发展逻辑存在差异，但双方的长期目标是一,,https://www.mittrchina.com/news/detail/17467,,Readhub,AI 资讯,ai,digest,,2026-12-31 22:55:38
+4,在全国产供应链上做出全功能 GPU，摩尔线程要翻越多少座山？,第二届 MUSA 开发者大会上，摩尔线程既拿出了基于全新旗舰 GPU S6000 打造的夸娥十万卡级智算集群方案，支持十万亿参数大模型训练，也推出了能在本地跑 AI 推理、畅玩 3A 游戏的全功能显卡 MTT S180。在过去几年国产 AI 芯片公司不得不重新审视技术路线与供应链选择的过程中，摩尔线程依然在拓宽全功能 GPU 的应用边界。当越来越多的国产 AI 芯片公司走向全链条国产化，能在国产供应链上持续迭代全功能 GPU，或许正是摩尔线程作为一家 AI 基础设施公司更为独,,https://www.leiphone.com/category/chips/Z0EcIrNKiWEh2URU.html,,Readhub,AI 资讯,ai,digest,,2026-12-31 22:55:38
+5,LeCun 又办了个会，ICWM 可一稿多投，不限制 AI 写、AI 审,AMI Labs（LeCun 联合创办的世界模型公司）和 Lambda（美国 AI 算力基础设施公司）是大会的创始赞助商。翻看至今仍可访问的第一届 ICLR 官网，LeCun 和 Bengio 当年给出的办会理由是，尽管表征学习对机器学习、计算机视觉、语音识别和自然语言处理等领域十分重要，但相关研究人员缺少一个共同的学术交流平台。作者可以用 AI 写论文，ICWM 自己也打算让 AI 参与审稿。 雷锋网 2 小时前,,https://www.leiphone.com/category/academic/oeUzMNFuzuzTLoVR.html,,Readhub,AI 资讯,ai,digest,,2026-12-31 22:55:38
+6,追问 2026：我们和 AI 如何相处？这里有 36 份答案,AI 最实质的改变是最耗人的执行成本断崖式下降，所以 AI 能把普通人的执行能力拉平，但是对于头尾两层的提出问题和判断力这两个能力，AI 是一个放大器。顾臻：Do What AI Cannot——AI 时代研究型大学应鼓励学生以更宏大的宇宙观和文明视野「做 AI 不能替代、人类必须亲历的事」：包括发现探索未知（如生命起源与意识本质）。应教会学生更积极地「互动」：借助 AI 拓展人类能力，借助人类加速 AI 进化，在人机互促与协同中以人类智慧引领发展方向，以全球担当推动人类文明,,https://www.mittrchina.com/news/detail/17464,,Readhub,AI 资讯,ai,digest,,2026-12-31 22:55:38
+7,北卡罗来纳大学丁明宇：机器人换一双手，为什么还要重新学习？丨 GAIR 2026,在 12 月 19 日上午举办的「空间智能 & 多模态」论坛上，美国北卡罗来纳大学教堂山分校计算机系长聘助理教授丁明宇发表了题为《迈向跨本体的通用灵巧操控》的演讲。在丁明宇看来，当上层大模型逐渐走向通用，底层的操作能力也需要跨越不同机器人本体之间的差异。围绕这一问题，丁明宇分享了团队在力触觉控制、跨本体策略学习以及软硬件协同设计方面的探索，并展示了一款能够在五指灵巧手与人形机器人之间自由切换的桌面级机器人。 雷锋网 5 小时前,,https://www.leiphone.com/category/industrynews/4vSNAuROMjFQeSEb.html,,Readhub,AI 资讯,ai,digest,,2026-12-31 22:55:38
+8,LeCun：攻击我最薄弱的地方；网友：行，给你上个合集,图灵奖得主 Yann LeCun 最喜欢两件事：推广 JEPA，和网友对线。网友 Adam Ghaida 整理了一份长长的清单，列举 LeCun 在开源模型、推理能力、AI 安全等方面的历史言论，并附上原始出处。这场争论留下了一个值得思考的问题：大语言模型学会了 LeCun 曾认为它无法掌握的能力，我们应该说大语言模型突破了过去的局限，还是说这样的模型已经超出了大语言模型的范畴。 雷锋网 6 小时前,,https://www.leiphone.com/category/academic/heFhNeU4L8lZNpV8.html,,Readhub,AI 资讯,ai,digest,,2026-12-31 22:55:38
+9,大晓机器人王晓刚：当通用大模型学会控制机器人，具身智能的研发范式如何演进？丨 GAIR 2026,在 12 月 19 日上午举办的「空间智能 & 多模态」论坛上，大晓机器人董事长、商汤科技联合创始人王晓刚发表了题为《物理智能的「开悟时刻」》的演讲。世界模型也是一种具身基础模型，我们希望从头开始训练一个基础模型，通过海量数据，使其具备泛化能力，进而实现智能涌现。就我们目前观察到的情况来看，具备强大具身能力的通用大模型主要集中在海外，国内的通用大模型还未展现出同等水平的能力。 雷锋网 6 小时前,,https://www.leiphone.com/category/industrynews/k9h7Mv2LIL5Ys73N.html,,Readhub,AI 资讯,ai,digest,,2026-12-31 22:55:38
+10,马斯克被曝秘密蒸馏 Claude 超一年遭封禁；美图回应借贷争议；华为 2026 年销售收入预计超万亿元,马斯克被曝利用 Claude 训练 Grok 超一年，被发现后遭封禁。马斯克未直接否认，称 Grok 训练数据约 130 万亿 Token，Claude 编程样本占比微乎其微。美图回应网友借贷争议，称已于 2026 年 5 月下架全部金融类产品，官方 App 及网站不再提供借贷、理财、分期等金融信息导流服务。华为轮值董事长徐直军在 2027 年新年致辞中透露，2026 年华为销售收入预计超 1 万亿元人民币，创历史新高。 雷锋网 4 小时前,,https://www.leiphone.com/category/zaobao/LsTLHeguNxwlWoid.html,,Readhub,AI 资讯,ai,digest,,2026-12-31 22:55:38
