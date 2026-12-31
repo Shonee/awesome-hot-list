@@ -1,29 +1,29 @@
 # 博客园热榜
 
-> 更新时间：2026-12-31 02:43:57
+> 更新时间：2026-12-31 08:06:53
 
 ## 最新帖子
 
-1. [如何使用three.js/WebGL实现3D医院设备管理 之 移动设备借用与归还](https://www.cnblogs.com/yeyunfei/p/23647048/threejs-webgl-3d-hospital-02)
-2. [SizeClassAllocator 设计笔记](https://www.cnblogs.com/WBluuue/p/-/SizeClassAllocator)
-3. [vue 表格组件 vxe-table  实现复选框父子不关联与单向联动](https://www.cnblogs.com/leid6/p/24124697)
-4. [服务端先学会拒绝：Vane.Rpc 的准入、在途闸门与诊断](https://www.cnblogs.com/netcasewqs/p/24124695)
-5. [Redis 内存管理 | 内存优化实战与前后对比](https://www.cnblogs.com/hugogoos/p/24039433)
-6. [批量审批不是 for 循环：一行一实例与一批一实例的取舍](https://www.cnblogs.com/sleveen/p/24124522)
-7. [【Azure 服务】什么是Azure Lighthouse？](https://www.cnblogs.com/lulight/p/24124186)
-8. [多模态大模型推理如何提速？拆解 Cloudflare 的 TEPD 分离架构](https://www.cnblogs.com/Qiniu-developer/p/24123917)
-9. [Claude 一周把核心 API 从 Python 迁到 Rust：98% 单测全过，线上却只有 25% 一致](https://www.cnblogs.com/uniqueDong/p/24123379)
-10. [运维神器：一条命令搞定Linux LVM自动扩容，支持2TiB+磁盘](https://www.cnblogs.com/liuziyi1/p/24122494)
-11. [地瓜机器人 × 火山引擎 EMR：基于 LeRobot Reference 模式探索 PB 级具身数据高效训练之路](https://www.cnblogs.com/bytedata/p/24122430)
-12. [鸿蒙应用分身场景下的推送通知点击路由治理：以宿主同名 Ability 接管 TIMPush 中转的完整实践](https://www.cnblogs.com/xyyt/p/24122337/harmony-clone-push-click-routing)
-13. [AI Coding 时代，为什么还需要一个 32MB 的原生编辑器 MTE](https://www.cnblogs.com/nextl/p/24121714)
-14. [集团、公司、用户与数据库，多公司 ERP 要怎么搭配？](https://www.cnblogs.com/jeff-tsai/p/24120737/polhem-company-database)
-15. [表间联动之三：特征采集联动模型](https://www.cnblogs.com/rrooyy/p/24120689)
-16. [AI 智能体开发从零到企业实战（第 11 篇）：大语言模型的幻觉、局限与可靠性——为什么 AI 会一本正经地回答错误答案？](https://www.cnblogs.com/sun-10387834/p/24084295)
-17. [2.4 手写 Publisher（Python 3.12）](https://www.cnblogs.com/lddzwxy/p/24120321)
-18. [Blazor 手搓 AI 聊天界面，可以停了](https://www.cnblogs.com/shenchuanchao/p/24120042/blazor-handcrafted-ai-chat-ui-stop)
-19. [一个千问Token Plan All in的DSH插件](https://www.cnblogs.com/znlgis/p/24119865)
-20. [LangChain4j 1.25.1 升级后 MCP 工具列表报错：7 项 Breaking Change，我用 12 个场景本地复现](https://www.cnblogs.com/bolingcavalry/p/24118450)
+1. [CatchAdmin V5.4.2 安全更新，修复插件安装器和文件上传漏洞](https://www.cnblogs.com/catchadmin/p/24126967)
+2. [Java 的成功成了 AI 时代的包袱，C# 又如何？](https://www.cnblogs.com/shanyou/p/24126966)
+3. [如何使用three.js/WebGL实现3D医院设备管理 之 移动设备借用与归还](https://www.cnblogs.com/yeyunfei/p/23647048/threejs-webgl-3d-hospital-02)
+4. [SizeClassAllocator 设计笔记](https://www.cnblogs.com/WBluuue/p/-/SizeClassAllocator)
+5. [vue 表格组件 vxe-table  实现复选框父子不关联与单向联动](https://www.cnblogs.com/leid6/p/24124697)
+6. [服务端先学会拒绝：Vane.Rpc 的准入、在途闸门与诊断](https://www.cnblogs.com/netcasewqs/p/24124695)
+7. [Redis 内存管理 | 内存优化实战与前后对比](https://www.cnblogs.com/hugogoos/p/24039433)
+8. [批量审批不是 for 循环：一行一实例与一批一实例的取舍](https://www.cnblogs.com/sleveen/p/24124522)
+9. [【Azure 服务】什么是Azure Lighthouse？](https://www.cnblogs.com/lulight/p/24124186)
+10. [多模态大模型推理如何提速？拆解 Cloudflare 的 TEPD 分离架构](https://www.cnblogs.com/Qiniu-developer/p/24123917)
+11. [Claude 一周把核心 API 从 Python 迁到 Rust：98% 单测全过，线上却只有 25% 一致](https://www.cnblogs.com/uniqueDong/p/24123379)
+12. [运维神器：一条命令搞定Linux LVM自动扩容，支持2TiB+磁盘](https://www.cnblogs.com/liuziyi1/p/24122494)
+13. [地瓜机器人 × 火山引擎 EMR：基于 LeRobot Reference 模式探索 PB 级具身数据高效训练之路](https://www.cnblogs.com/bytedata/p/24122430)
+14. [鸿蒙应用分身场景下的推送通知点击路由治理：以宿主同名 Ability 接管 TIMPush 中转的完整实践](https://www.cnblogs.com/xyyt/p/24122337/harmony-clone-push-click-routing)
+15. [AI Coding 时代，为什么还需要一个 32MB 的原生编辑器 MTE](https://www.cnblogs.com/nextl/p/24121714)
+16. [集团、公司、用户与数据库，多公司 ERP 要怎么搭配？](https://www.cnblogs.com/jeff-tsai/p/24120737/polhem-company-database)
+17. [表间联动之三：特征采集联动模型](https://www.cnblogs.com/rrooyy/p/24120689)
+18. [AI 智能体开发从零到企业实战（第 11 篇）：大语言模型的幻觉、局限与可靠性——为什么 AI 会一本正经地回答错误答案？](https://www.cnblogs.com/sun-10387834/p/24084295)
+19. [2.4 手写 Publisher（Python 3.12）](https://www.cnblogs.com/lddzwxy/p/24120321)
+20. [Blazor 手搓 AI 聊天界面，可以停了](https://www.cnblogs.com/shenchuanchao/p/24120042/blazor-handcrafted-ai-chat-ui-stop)
 
 ## 精华帖子
 

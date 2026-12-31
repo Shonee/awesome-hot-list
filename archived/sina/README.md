@@ -1,6 +1,6 @@
 # 新浪热榜
 
-> 更新时间：2026-12-31 02:44:04
+> 更新时间：2026-12-31 08:06:57
 
 ## 新闻热榜
 
@@ -27,23 +27,23 @@
 
 ## 财经热榜
 
-1. [特斯拉长期空头体验Cybercab后转为看多，但仍“讨厌马斯克”](https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfwiwu1452818.shtml)
-2. [求是网：全面从严治党妨碍了经济社会发展吗](https://finance.sina.com.cn/wm/2026-12-30/doc-inkfwunq1399645.shtml)
-3. [12月30日收盘：美股三大指数二连跌 科技股走低 长期美债收益率攀升](https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfwcqw1471351.shtml)
-4. [特朗普拿巴拿马运河开玩笑，巴拿马领导人当场反驳](https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfwunk5194401.shtml)
-5. [谷歌称黑客窃取了两款Gemini模型代码，正与FBI合作追查攻击者](https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfvsyw5468756.shtml)
-6. [多家国际机构上调全年中国经济增速预期 外交部回应](https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfwyuk0822162.shtml)
-7. [A股“股王”大涨，主动ETF加仓](https://finance.sina.com.cn/stock/s/2026-12-30/doc-inkfwqen5305496.shtml)
-8. [金价巨震这一年 谁在“悄悄”买黄金？](https://finance.sina.com.cn/roll/2026-12-30/doc-inkfwcqs5324121.shtml)
-9. [四大证券报头版头条内容精华摘要_2026年12月30日_财经新闻](https://finance.sina.com.cn/stock/y/2026-12-30/doc-inkfwcqw1540209.shtml)
-10. [事关消费贷贴息，农业银行、中国银行、建设银行、交通银行集体发声](https://finance.sina.com.cn/stock/bxjj/2026-12-30/doc-inkfwiwn9373608.shtml)
-11. [男网友猥亵55岁女子被行拘8日](https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfwiwq5289907.shtml)
-12. [尾声|海航控股A股跌破面值背后：千亿航司沦为"一元仙股" 小盘B股成退市"免死金牌"？](https://finance.sina.com.cn/stock/observe/2026-12-30/doc-inkfwunq1425057.shtml)
-13. [证监会正研究推出一批主动ETF联接基金](https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfwcqu0928777.shtml)
-14. [奔着避险买金却亏了 2027年金价能否翻身](https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfwcqw1509454.shtml)
-15. [创业板做市商制度落地 稳市力量持续壮大](https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfvsyy1089647.shtml)
-16. [抵制“内卷式”竞争！京沪监管部门联合约谈美团、淘宝、京东等三家外卖平台](https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfxfae5119908.shtml)
-17. [天赐材料与宁德时代“再续前缘” 时隔一年签225万吨电解液长协](https://finance.sina.com.cn/roll/2026-12-30/doc-inkfwcqu0936954.shtml)
-18. [英伟达迎来另一强敌！OpenAI计划对外出售Jalapeno定制芯片](https://finance.sina.com.cn/roll/2026-12-30/doc-inkfwunn0833565.shtml)
-19. [美元兑日元突发跳水！是日本央行“突袭”还是年末平仓潮？](https://finance.sina.com.cn/money/forex/forexroll/2026-12-30/doc-inkfwunk5257022.shtml)
-20. [2026年A股新股扫描：硬科技底色十足，创新与包容并进](https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfvsyw5463633.shtml)
+1. [美国众议院将就AI安全举行听证会 马斯克等五大科技公司CEO出席](https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfvsyu9583117.shtml)
+2. [年轻夫妻长时间沉迷短剧，互相猜疑试探对方，导致崩溃失眠，双双就诊！医生：要分清虚拟和现实](https://finance.sina.com.cn/wm/2026-12-30/doc-inkfwqen5240715.shtml)
+3. [美国“府外”对华鹰派这波亢奋有点早了](https://finance.sina.com.cn/roll/2026-12-30/doc-inkfwiwu1420574.shtml)
+4. [羊年未到“羊蹄”美甲先火，分叉蹄状造型视觉冲击拉满，单指报价80元，有人直呼“倒贴钱也不做”，也有人抢着咨询](https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfwunk5193240.shtml)
+5. [“鸿茅药酒事件”当事人谭秦东，账号橱窗被网友买爆](https://finance.sina.com.cn/wm/2026-12-30/doc-inkfwqes1483369.shtml)
+6. [马斯克回应：纽约时报撒谎 是我方主动暂停使用 Anthropic](https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfyafy1172158.shtml)
+7. [公安部刑侦局通报银企直联遭AI攻击 AI安全市场有望持续扩容](https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfwiws0853265.shtml)
+8. [Anthropic切断SpaceX和特斯拉员工对其模型访问权限](https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfxvya1243332.shtml)
+9. [12月30日增减持汇总：京东方A等7股拟增持，当日暂无A股上市公司拟减持（表）](https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfxrry5098794.shtml)
+10. [外卖补贴“十条”落地！平台不得强制商家骑手承担补贴成本](https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfxmka5151918.shtml)
+11. [在浙江走访了7个城市后，我们发现“活得不错”的企业不在风口里](https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfxmiy9315720.shtml)
+12. [多国提醒民众备些现金，是什么情况？](https://finance.sina.com.cn/roll/2026-12-30/doc-inkfwyun1380135.shtml)
+13. [鸿茅药酒官网疑似被黑，当地警方回应](https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfwyue9314830.shtml)
+14. [担心AI取代人类，达利欧发文警告：人工智能就像新“物种”](https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfwiwn9372547.shtml)
+15. [马斯克、奥尔特曼等五位科技巨头CEO将出席美国众议院AI听证会](https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfvnte1750198.shtml)
+16. [复旦教授被Agent闯入这一年：AI接管90%杂务，人类想象力却还没跟上](https://finance.sina.com.cn/tjhz/2026-12-30/doc-inkfwcqw1517895.shtml)
+17. [美联储会议纪要显示通胀上行风险仍高 几乎所有官员支持继续加息](https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfyafw0607975.shtml)
+18. [美图回应“美图秀秀借35000还42000”：金融产品已于今年5月全部下架，历史问题将协助解决](https://finance.sina.com.cn/roll/2026-12-30/doc-inkfwqes1478431.shtml)
+19. [古驰高管称客户被“宰”、像“奶牛”一样被挤奶](https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxmiy9333347.shtml)
+20. [谷歌发布正式报告：Gemini遭黑客入侵事件具有重大性](https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfyafu4964100.shtml)
