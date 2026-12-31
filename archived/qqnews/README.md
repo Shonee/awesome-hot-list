@@ -1,6 +1,6 @@
 # 腾讯新闻热榜
 
-> 更新时间：2026-12-31 22:55:38
+> 更新时间：2027-01-01 05:24:54
 
 ## 热点榜
 
@@ -14,13 +14,13 @@
 8. [国防部谈“南天门计划”](https://view.inews.qq.com/a/20261231A0CXYA00)
 9. [2027年，哪些赛事值得我们期待?](https://view.inews.qq.com/a/20261231A0A3WY00)
 10. [视频丨这一年的中国答卷 有你的一份力](https://view.inews.qq.com/a/20261231A0ET5Q00)
-11. [“跨年期间有人传播艾滋病”系谣言（2026·12·31）](https://www.piyao.org.cn/20261231/a2a0b0ff47554d2db71e3821c5c670bf/c.html)
+11. [京澄所至 | 新年启新程，开篇先清朗](https://mp.weixin.qq.com/s/83rkYJUPTis1ph9sfYE56Q)
 12. [部分高铁G变T，“限高”人员乘车限制放宽？12306回应](https://view.inews.qq.com/a/20261231A0EQ7T00)
-13. [城事日记津彩有你](https://view.inews.qq.com/a/UTR2026091616598700)
-14. [国防部回应中印两军关系问题](https://view.inews.qq.com/a/20261231A0AG6W00)
-15. [工信部发布风险提示：防范攻击篡改银企直联支付指令实施资金盗转](https://view.inews.qq.com/a/20261231A0AMR600)
-16. [一大批汽车召回：宝马68.8万辆、奔驰8.4万辆、福特1.96万辆](https://view.inews.qq.com/a/20261231A0DN6J00)
-17. [金正恩：中国国际地位和影响力日益提升，令朝鲜鼓舞](https://view.inews.qq.com/a/20261231A03XWT00)
-18. [多家手机厂商对中高端机型调价，降价幅度部分达千元](https://view.inews.qq.com/a/20261231A09JT800)
-19. [长存控股，IPO中止审核](https://view.inews.qq.com/a/20261231A0DE2S00)
-20. [新年都来沾老辈子的福气！四川南充一奶奶喜迎126岁生日，众多晚辈一起贺寿](https://view.inews.qq.com/a/20261231V0AZ5E00)
+13. [长存控股，IPO中止审核](https://view.inews.qq.com/a/20261231A0DE2S00)
+14. [工信部发布风险提示：防范攻击篡改银企直联支付指令实施资金盗转](https://view.inews.qq.com/a/20261231A0AMR600)
+15. [“这些东西都来自中国制造” 中欧班列与一个华侨的底气](https://view.inews.qq.com/a/20261231A0EQ8H00)
+16. [AI没有护城河？](https://view.inews.qq.com/a/20261231A0BDEX00)
+17. [“煤改气”纳入2027年国补](https://view.inews.qq.com/a/20261231A05JOM00)
+18. [数学界等了60年的“大一统”，要被1800万行AI代码拿下了？](https://view.inews.qq.com/a/20261231A06C4200)
+19. [国防部回应中印两军关系问题](https://view.inews.qq.com/a/20261231A0AG6W00)
+20. [认养一头牛再闯IPO，监管曾质疑非法集资和传销风险](https://view.inews.qq.com/a/20261231A0CRK600)

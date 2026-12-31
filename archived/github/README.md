@@ -1,6 +1,6 @@
 # GitHub热榜
 
-> 更新时间：2026-12-31 22:55:37
+> 更新时间：2027-01-01 05:24:56
 
 ## 每日趋势
 
@@ -91,16 +91,15 @@
 8. [linkedin-skills](https://github.com/sergebulaev/linkedin-skills)
 9. [NOCA](https://github.com/NVIDIA/NOCA)
 10. [deer-flow](https://github.com/bytedance/deer-flow)
-11. [ex-ussr-kinship-research](https://github.com/DenisSergeevitch/ex-ussr-kinship-research)
-12. [mlflow](https://github.com/mlflow/mlflow)
-13. [VoxCPM](https://github.com/OpenBMB/VoxCPM)
-14. [Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam)
-15. [warp](https://github.com/NVIDIA/warp)
-16. [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
-17. [GNM](https://github.com/google/GNM)
-18. [gs-quant](https://github.com/goldmansachs/gs-quant)
-19. [techo5-dot](https://github.com/HuskerMinion/techo5-dot)
-20. [future-agi](https://github.com/future-agi/future-agi)
+11. [mlflow](https://github.com/mlflow/mlflow)
+12. [VoxCPM](https://github.com/OpenBMB/VoxCPM)
+13. [Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam)
+14. [warp](https://github.com/NVIDIA/warp)
+15. [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
+16. [GNM](https://github.com/google/GNM)
+17. [gs-quant](https://github.com/goldmansachs/gs-quant)
+18. [techo5-dot](https://github.com/HuskerMinion/techo5-dot)
+19. [future-agi](https://github.com/future-agi/future-agi)
 
 ## Go
 
