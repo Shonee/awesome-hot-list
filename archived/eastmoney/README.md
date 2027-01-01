@@ -1,6 +1,6 @@
 # 东方财富热榜
 
-> 更新时间：2027-01-01 17:48:02
+> 更新时间：2027-01-02 02:13:58
 
 ## 股票人气榜
 
@@ -14,13 +14,13 @@
 8. [常山北明 (000158)](https://quote.eastmoney.com/sz000158.html)
 9. [网宿科技 (300017)](https://quote.eastmoney.com/sz300017.html)
 10. [格尔软件 (603232)](https://quote.eastmoney.com/sh603232.html)
-11. [吉大正元 (003029)](https://quote.eastmoney.com/sz003029.html)
-12. [南天信息 (000948)](https://quote.eastmoney.com/sz000948.html)
-13. [中新赛克 (002912)](https://quote.eastmoney.com/sz002912.html)
-14. [奇安信-U (688561)](https://quote.eastmoney.com/sh688561.html)
-15. [粤宏远Ａ (000573)](https://quote.eastmoney.com/sz000573.html)
-16. [用友网络 (600588)](https://quote.eastmoney.com/sh600588.html)
-17. [北方铜业 (000737)](https://quote.eastmoney.com/sz000737.html)
-18. [迪普科技 (300768)](https://quote.eastmoney.com/sz300768.html)
-19. [证通电子 (002197)](https://quote.eastmoney.com/sz002197.html)
-20. [京北方 (002987)](https://quote.eastmoney.com/sz002987.html)
+11. [南天信息 (000948)](https://quote.eastmoney.com/sz000948.html)
+12. [吉大正元 (003029)](https://quote.eastmoney.com/sz003029.html)
+13. [用友网络 (600588)](https://quote.eastmoney.com/sh600588.html)
+14. [中新赛克 (002912)](https://quote.eastmoney.com/sz002912.html)
+15. [证通电子 (002197)](https://quote.eastmoney.com/sz002197.html)
+16. [粤宏远Ａ (000573)](https://quote.eastmoney.com/sz000573.html)
+17. [宁波华翔 (002048)](https://quote.eastmoney.com/sz002048.html)
+18. [宁波东力 (002164)](https://quote.eastmoney.com/sz002164.html)
+19. [贵州茅台 (600519)](https://quote.eastmoney.com/sh600519.html)
+20. [迪普科技 (300768)](https://quote.eastmoney.com/sz300768.html)

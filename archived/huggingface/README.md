@@ -1,6 +1,6 @@
 # Hugging Face热榜
 
-> 更新时间：2027-01-01 17:47:39
+> 更新时间：2027-01-02 02:13:59
 
 ## Trending Models
 
@@ -8,19 +8,19 @@
 2. [openbmb/MiniCPM-o-5_5](https://huggingface.co/openbmb/MiniCPM-o-5_5)
 3. [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)
 4. [sand-ai/MAGI-2](https://huggingface.co/sand-ai/MAGI-2)
-5. [FermionResearch/Neutrino-2](https://huggingface.co/FermionResearch/Neutrino-2)
-6. [neuphonic/neutts-mini-1](https://huggingface.co/neuphonic/neutts-mini-1)
+5. [neuphonic/neutts-mini-1](https://huggingface.co/neuphonic/neutts-mini-1)
+6. [FermionResearch/Neutrino-2](https://huggingface.co/FermionResearch/Neutrino-2)
 7. [meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B)
-8. [inclusionAI/Ling-3.3-flash](https://huggingface.co/inclusionAI/Ling-3.3-flash)
-9. [unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF)
+8. [unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF)
+9. [Lightricks/LTX-2.5](https://huggingface.co/Lightricks/LTX-2.5)
 10. [mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview)
-11. [Lightricks/LTX-2.5](https://huggingface.co/Lightricks/LTX-2.5)
-12. [zai-org/GLM-5.4](https://huggingface.co/zai-org/GLM-5.4)
-13. [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)
-14. [facebook/stem-fission](https://huggingface.co/facebook/stem-fission)
-15. [riverai-org/River-1-Base](https://huggingface.co/riverai-org/River-1-Base)
-16. [nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF](https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF)
-17. [AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF)
-18. [Agnes-AI/Agnes-3.1-Flash](https://huggingface.co/Agnes-AI/Agnes-3.1-Flash)
-19. [nvidia/Nemotron-Labs-Cascade-3-30B-A3B](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B)
-20. [oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF](https://huggingface.co/oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF)
+11. [zai-org/GLM-5.4](https://huggingface.co/zai-org/GLM-5.4)
+12. [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)
+13. [inclusionAI/Ling-3.3-flash](https://huggingface.co/inclusionAI/Ling-3.3-flash)
+14. [riverai-org/River-1-Base](https://huggingface.co/riverai-org/River-1-Base)
+15. [facebook/stem-fission](https://huggingface.co/facebook/stem-fission)
+16. [Agnes-AI/Agnes-3.1-Flash](https://huggingface.co/Agnes-AI/Agnes-3.1-Flash)
+17. [nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF](https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF)
+18. [AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF)
+19. [oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF](https://huggingface.co/oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF)
+20. [nvidia/Nemotron-Labs-Cascade-3-30B-A3B](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B)
