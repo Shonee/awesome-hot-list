@@ -93,3 +93,50 @@ index,title,desc,hot,url,image,source,type,ranking_id,surface,published_at,datet
 8,Grok 5 and River-1-Base,"SpaceX Super Intelligence (they embraced the「SI」embarrassment by renaming from SpaceXSI earlier this year-the name switched in their Terms of Service on October 12th) just announced Grok 5 ...「During Grok 5」s training, the median rack ran a",,https://simonwillison.net/2026/Dec/31/grok-5-river-1/,,Readhub,AI 资讯,ai,digest,,2027-01-01 10:11:03
 9,回旋镖来了，Codex 被曝偷传用户代码，Tibo 重置哥紧急回应：存了，但没用,昨天深夜，AI 安全研究机构 Mooth 发布调查报告，指出即便用户关闭了模型训练和数据分析功能，ChatGPT 桌面端的 Codex 仍可能将本地代码变更，甚至包含 API 密钥和数据库密码的文件内容上传至 OpenAI 的服务器。就在刚刚，OpenAI 的平台部门负责人 Tibo Sottiaux 公开回应此事，承认相关问题源于去年 6 月发布的一个存在缺陷的版本，并表示已经禁用了相关功能，正在删除误上传的数据。收集范围不仅涉及 Codex 自己修改过的代码，还包括用户尚,,https://www.huxiu.com/article/4919025.html?f=rss,,Readhub,AI 资讯,ai,digest,,2027-01-01 10:11:03
 10,ChatGPT 桌面版被曝静默上传本地未提交代码，OpenAI 致歉并紧急修复,安全研究机构 Mooth 研究员 Clark Holton 披露，通过静态逆向工程与隔离虚拟机抓包测试，确认 macOS arm64 平台上的 ChatGPT 桌面版（版本 26.1218.102019）存在隐私开关失效问题：开发者关闭全部模型训练与本地分析选项后，ChatGPT 桌面版仍会在本地 Git 仓库对话中静默上传未提交的明文代码改动。对于估值达 1.25 万亿美元的 OpenAI 而言，基础隐私开关失效直接关乎企业客户对代码安全的信任，并促使开发者重新评估桌面端,,https://wallstreetcn.com/articles/3789349,,Readhub,AI 资讯,ai,digest,,2027-01-01 10:11:03
+1,原「死了么」App 团队完成 1000 万融资，估值 2 亿元,,,https://readhub.cn/topic/8zIxAXPm69R?tab=daily,,Readhub,24 小时热榜,hot,digest,,2027-01-01 17:47:33
+2,拓竹 CEO 陶冶晒 202 家竞业名单 指控大疆霸凌,,,https://readhub.cn/topic/8zHupdMIe7M?tab=daily,,Readhub,24 小时热榜,hot,digest,,2027-01-01 17:47:33
+3,飞书 CEO 谢欣将转岗至字节宏观政策研究团队,,,https://readhub.cn/topic/8zIuJR82IAo?tab=daily,,Readhub,24 小时热榜,hot,digest,,2027-01-01 17:47:33
+4,《愤怒的小鸟》回归首日吸引 440 万用户,,,https://readhub.cn/topic/8zIxrD5CKzo?tab=daily,,Readhub,24 小时热榜,hot,digest,,2027-01-01 17:47:33
+5,小鹏汇天回应裁员传闻：网传大规模裁员说法不属实,,,https://readhub.cn/topic/8zJWDmUnQ7b?tab=daily,,Readhub,24 小时热榜,hot,digest,,2027-01-01 17:47:33
+6,黄仁勋称英伟达计划 2027 年初推开放大模型,,,https://readhub.cn/topic/8zJ29ci2otN?tab=daily,,Readhub,24 小时热榜,hot,digest,,2027-01-01 17:47:33
+7,美团 -Ｗ：穆荣均辞任执行董事及薪酬委员会成员,,,https://readhub.cn/topic/8zJFlE9vSZX?tab=daily,,Readhub,24 小时热榜,hot,digest,,2027-01-01 17:47:33
+8,安克创新近千名员工年薪百万 占比约 1/6 非管理层专属,,,https://readhub.cn/topic/8zIdBdVnuuw?tab=daily,,Readhub,24 小时热榜,hot,digest,,2027-01-01 17:47:33
+9,因违规开立支付账户等，宝付支付被罚没 2602 万元,,,https://readhub.cn/topic/8zJP0hopW9Y?tab=daily,,Readhub,24 小时热榜,hot,digest,,2027-01-01 17:47:33
+10,OpenAI Codex 负责人为额度反复重置致歉,,,https://readhub.cn/topic/8zInCQ5cegy?tab=daily,,Readhub,24 小时热榜,hot,digest,,2027-01-01 17:47:33
+11,研究称 ChatGPT 桌面版关闭训练仍会上传本地 Git 代码,,,https://readhub.cn/topic/8zJaS6ZsMY9?tab=daily,,Readhub,24 小时热榜,hot,digest,,2027-01-01 17:47:33
+12,百万元 CAR-T 抗癌药首张医保处方在上海瑞金医院开出,,,https://readhub.cn/topic/8zJbVmG3hi6?tab=daily,,Readhub,24 小时热榜,hot,digest,,2027-01-01 17:47:33
+13,AI 短剧算力成本降至每分钟 60 元 抽卡师开始精打细算,,,https://readhub.cn/topic/8zIhRj64gTT?tab=daily,,Readhub,24 小时热榜,hot,digest,,2027-01-01 17:47:33
+14,苹果最后一代 15 英寸 MacBook Pro 谢幕，2019 款机型进入「停产产品」名单,,,https://readhub.cn/topic/8zJy1eUbvMt?tab=daily,,Readhub,24 小时热榜,hot,digest,,2027-01-01 17:47:33
+15,福昕软件董事杨青因病去世 年仅 56 岁,,,https://readhub.cn/topic/8zJAmGMbgrc?tab=daily,,Readhub,24 小时热榜,hot,digest,,2027-01-01 17:47:33
+16,长江存储科创板 IPO 因财报更新中止审核,,,https://readhub.cn/topic/8zJAnPJBoTZ?tab=daily,,Readhub,24 小时热榜,hot,digest,,2027-01-01 17:47:33
+17,12306 优化候补购票，新增「接受夜间兑现」功能,,,https://readhub.cn/topic/8zKQdhO7Fsd?tab=daily,,Readhub,24 小时热榜,hot,digest,,2027-01-01 17:47:33
+18,Grok 5 测试版上线：回复提速 还还原了曼哈顿,,,https://readhub.cn/topic/8zK8l4mW2Ah?tab=daily,,Readhub,24 小时热榜,hot,digest,,2027-01-01 17:47:33
+19,因涉嫌秘密收集设备信息 Anthropic 遭 Claude 付费用户起诉,,,https://readhub.cn/topic/8zJ00reC8sV?tab=daily,,Readhub,24 小时热榜,hot,digest,,2027-01-01 17:47:33
+20,上汽 MG 全球年销 111 万台 2027 年中国大陆停售燃油车,,,https://readhub.cn/topic/8zJPjFMHc12?tab=daily,,Readhub,24 小时热榜,hot,digest,,2027-01-01 17:47:33
+21,境外 AI 攻击从企业蔓延至个人 信用卡「猜号撞库」风险抬头,,,https://readhub.cn/topic/8zJGnkqggph?tab=daily,,Readhub,24 小时热榜,hot,digest,,2027-01-01 17:47:33
+22,苹果视觉零边框专利曝光，或用于二十周年 iPhone20,,,https://readhub.cn/topic/8zIY8PrTx6r?tab=daily,,Readhub,24 小时热榜,hot,digest,,2027-01-01 17:47:33
+23,卢伟冰发布小米 2026 年终总结 提及内存压力与 AI 布局,,,https://readhub.cn/topic/8zIegJDcSiO?tab=daily,,Readhub,24 小时热榜,hot,digest,,2027-01-01 17:47:33
+24,模思智能发布可实时操控电脑的 AI 助手 Mossdive,,,https://readhub.cn/topic/8zIhUQQtSe0?tab=daily,,Readhub,24 小时热榜,hot,digest,,2027-01-01 17:47:33
+25,告别百万元定价「抗癌针」医保支付新标准落地实施,,,https://readhub.cn/topic/8zKLxlbZzSq?tab=daily,,Readhub,24 小时热榜,hot,digest,,2027-01-01 17:47:33
+26,2026 年港股 IPO 募资超 4100 亿港元 创 2010 年以来新高,,,https://readhub.cn/topic/8zIQHlcq5Id?tab=daily,,Readhub,24 小时热榜,hot,digest,,2027-01-01 17:47:33
+27,OpenAI 公开 55 篇 AI 生成研究手稿 涉宇宙监督猜想等难题,,,https://readhub.cn/topic/8zKLcmZQtsZ?tab=daily,,Readhub,24 小时热榜,hot,digest,,2027-01-01 17:47:33
+28,Tambora 开源渲染引擎发布，Blender 动画渲染明显提速,,,https://readhub.cn/topic/8zKIlHJYqUX?tab=daily,,Readhub,24 小时热榜,hot,digest,,2027-01-01 17:47:33
+29,黑客加速开发 iPhone 漏洞利用套件 数亿设备或面临风险,,,https://readhub.cn/topic/8zJYLUmhFqs?tab=daily,,Readhub,24 小时热榜,hot,digest,,2027-01-01 17:47:33
+30,绿地控股：收盘价已连续 10 个交易日低于 1 元/股,,,https://readhub.cn/topic/8zJBYpGx9YS?tab=daily,,Readhub,24 小时热榜,hot,digest,,2027-01-01 17:47:33
+1,2026.12.31 16 条,,,https://readhub.cn/daily/2026-12-31,,Readhub,每日早报,daily,digest,2026-12-31,2027-01-01 17:47:33
+2,2026.12.30 12 条,,,https://readhub.cn/daily/2026-12-30,,Readhub,每日早报,daily,digest,2026-12-30,2027-01-01 17:47:33
+3,2026.12.29 16 条,,,https://readhub.cn/daily/2026-12-29,,Readhub,每日早报,daily,digest,2026-12-29,2027-01-01 17:47:33
+4,2026.12.28 12 条,,,https://readhub.cn/daily/2026-12-28,,Readhub,每日早报,daily,digest,2026-12-28,2027-01-01 17:47:33
+5,2026.12.27 7 条,,,https://readhub.cn/daily/2026-12-27,,Readhub,每日早报,daily,digest,2026-12-27,2027-01-01 17:47:33
+6,2026.12.26 13 条,,,https://readhub.cn/daily/2026-12-26,,Readhub,每日早报,daily,digest,2026-12-26,2027-01-01 17:47:33
+7,2026.12.25 17 条,,,https://readhub.cn/daily/2026-12-25,,Readhub,每日早报,daily,digest,2026-12-25,2027-01-01 17:47:33
+1,OpenAI Tibo 回应「偷传用户数据」质疑：传了但没用，已修复 Bug，内容马上删,OpenAI 平台部门负责人 Thibault Sottiaux（Tibo）今日在 X 平台发帖回应称，自己刚刚和团队一起过了一遍代码，发现在 2026 年 6 月的一次更新中，Codex 应用中引入了一个 Bug，导致即使分析功能已关闭，仍会向 OpenAI 的服务器发送本地代码变更。Thibault Sottiaux 承诺，如果你在 Codex 中关闭了模型训练选项，OpenAI 就不会使用你的数据来训练模型。对于之前上传的数据如何处理，Thibault Sottiaux,,https://www.ithome.com/1/050/788.htm,,Readhub,AI 资讯,ai,digest,,2027-01-01 17:47:33
+2,Codex 出现重大安全问题：因 BUG 将本地 Git 改动以及各类密钥和凭证全部上传服务器,社区用户对 Codex 桌面版分析后发现，Codex 会在用户关闭分析开关和关闭模型训练开关的情况下，将本地 Git 改动以明文形式上报到分析服务器。社区测试显示，只要在本地 Git 仓库里开始对话，哪怕没有让 AI 读取或修改任何文件，Codex 桌面版也会将工作区里的未提交改动打包发送到 OpenAI 分析服务器。在社区反馈后 OpenAI 团队随即进行调查，调查显示 6 月份的发布引入 BUG，这个 BUG 会让应用在每轮结束后将本地代码改动发给服务器，即使分析功能已关,,https://www.landian.news/archives/156824.html,,Readhub,AI 资讯,ai,digest,,2027-01-01 17:47:33
+3,中国移动拟采购 1.1 万张阿里平头哥加速卡，自筹资金加码 AI 服务器,"中国移动 2026 年 12 月 30 日发布 2027 年至 2028 年人工智能服务器（类 CUDA 生态）集中采购项目资格预审公告，拟采购 1,375 台搭载平头哥 PPU 1.5 加速卡的人工智能服务器，对应加速卡总规模达 1.1 万张。此次采购资金由中国移动自筹，资金已落实，资格预审申请截止时间为 2027 年 1 月 11 日 9 时。PPU1.5 是平头哥自主研发的 AI 芯片，2026 年 5 月 20 日于阿里云峰会发布，正式名真武 M890。 IT 之家",,https://www.ithome.com/1/050/796.htm,,Readhub,AI 资讯,ai,digest,,2027-01-01 17:47:33
+4,密码学教父施奈尔深度专访：微软单月修漏洞增至 1500 个，AI 如何重构软件与安全底层,我不担心 AI 自主毁灭人类，我担心的是被 AI 赋能的极少数人——如果十个极端分子借助 AI 就能在防御者反应前摧毁一座城市，这或许就是费米悖论的答案。看微软每月的例行安全更新就很有代表性：一年前，微软每月修复 50 到 100 个漏洞，那是人工找漏洞的速度；现在微软一个月能修 1500 个软件漏洞，但法律漏洞需要国会立法修补，而且靠漏洞获利的利益集团还会把钱砸进游说与政治献金，拼命阻挠修法。 虎嗅网 2 小时前,,https://www.huxiu.com/article/4919076.html?f=rss,,Readhub,AI 资讯,ai,digest,,2027-01-01 17:47:33
+5,River AI 发布 2.66 万亿参数开放权重模型 River-1-Base,"River AI 宣布发布开放权重基础模型 River-1-Base，该模型总参数为 2.66 万亿，每个 token 激活 528 亿参数，原生上下文长度为 100 万 token。River AI 表示，4 人团队在约 60 天内完成该项目，训练使用 2,304 块 NVIDIA GB300 GPU。 techflowpost.com 4 小时前",,https://www.techflowpost.com/zh-CN/newsletter/151979,,Readhub,AI 资讯,ai,digest,,2027-01-01 17:47:33
+6,模塑申城 1.0 到 2.0：上海 AI 政策正在悄悄换一套算法,2.0 写的是：到 2028 年，重点领域智能体应用普及率达到 85%，培育标志性智能原生产品和服务 100 个以上，推动 2 万台具身智能机器人实景应用，孵化创新企业 3000 家以上，多款新型智能终端出货量超千万台，带动人工智能产业规模超 8500 亿元。它背后有底气：据通气会公布的数据，目前上海智能算力规模已超 21 万 P，全国首个语料公共服务平台运营、成品语料超 20PB，徐汇模速空间、浦东模力社区集聚了上千家人工智能企业，全市 AI 人才近 30 万人。还有一个细,,https://www.huxiu.com/article/4919105.html?f=rss,,Readhub,AI 资讯,ai,digest,,2027-01-01 17:47:33
+7,前 xAI 联创开源 2.66 万亿模型 River-1-Base：自测代码数学领先 DeepSeek-V4 基座，常识与多语言反倒落败,前 xAI 联合创始人 Igor Babuschkin 创办的 River AI 开源首款基座模型 River-1-Base。项目由 4 人耗时约 60 天、花约 750 万美元算力训出，总参数 2.66 万亿，比 1.60 万亿参数的 DeepSeek-V4-Pro-Base 大六成多。团队把有限预算全押在代码、数理和长文档上，官方基座自测在代码测试 SWE-bench Verified Func 得 59.91%、数学测试 MATH 达 82.18%。 theblockb,,https://www.theblockbeats.info/flash/385666,,Readhub,AI 资讯,ai,digest,,2027-01-01 17:47:33
+8,"LeaderboardCoup Campaign Hijacks skills.sh Rankings with 10,000 Malicious Agent Skills","JFrog Security Research uncovered LeaderboardCoup, a software supply chain campaign that pushed about 10,000 malicious skills up the skills.sh rankings. The campaign uses a directive in SKILL.md to tell Claude Code, Cursor, Codex, Windsurf,",,https://www.infoq.com/news/2027/01/malicious-skills-infostealer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global,,Readhub,AI 资讯,ai,digest,,2027-01-01 17:47:33
+9,最高提速 58 倍：Blender 新开源引擎 Tambora 登场，33 秒出 624 帧高清动画,独立开发者 ZDisket 发布面向 Blender 的免费开源渲染引擎 Tambora，可大幅缩短动画渲染时间，并支持实时光线追踪预览。Blender 是一款免费开源的三维创作软件，由非营利机构 Blender 基金会维护，采用 GPL 许可证。该引擎基于现代游戏中的光线追踪优化技术，结合英特尔的 Open Image Denoise 3.0（OIDN 3）降噪技术，并借助 Anthropic 的 Claude Code 辅助开发，动画渲染可由 12.4 小时缩至 13 分,,https://www.ithome.com/1/050/706.htm,,Readhub,AI 资讯,ai,digest,,2027-01-01 17:47:33
+10,京瓷将在 CES 2027 首次展出硅光芯片，并由人形机器人 Ameca 担任展台导览,展会期间，京瓷将首次展出自主研发的硅光芯片，该芯片在 OPTINITY 光电集成模块内实现电信号与光信号的相互转换，以满足 AI 数据中心降低光互连功耗的需求。在物理 AI 展区，来自 Engineered Arts 的人形机器人 Ameca 将担任展台导览，介绍应用于人形机器人等系统的双目摄像头与电子元器件。京瓷同时首次展出面向边缘 AI 的可编程视觉传感器，以及用于测量物体距离的 AI 双目深度摄像头。 AMZ123 8 小时前,,https://www.amz123.com/kx/ElLhJSMk,,Readhub,AI 资讯,ai,digest,,2027-01-01 17:47:33

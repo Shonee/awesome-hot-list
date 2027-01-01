@@ -1,6 +1,6 @@
 # GitHub热榜
 
-> 更新时间：2027-01-01 05:24:56
+> 更新时间：2027-01-01 17:47:34
 
 ## 每日趋势
 
@@ -45,19 +45,20 @@
 8. [orca](https://github.com/stablyai/orca)
 9. [Horizon](https://github.com/Thysrael/Horizon)
 10. [plugins](https://github.com/openai/plugins)
-11. [reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)
-12. [gemini-skills](https://github.com/google-gemini/gemini-skills)
-13. [awesome-design-md](https://github.com/VoltAgent/awesome-design-md)
-14. [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)
-15. [context-mode](https://github.com/mksglu/context-mode)
-16. [plugins](https://github.com/cursor/plugins)
-17. [skills](https://github.com/wondelai/skills)
-18. [Skills](https://github.com/MengTo/Skills)
-19. [openui](https://github.com/thesysdev/openui)
-20. [claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)
-21. [unsloth](https://github.com/unslothai/unsloth)
-22. [Wan2.2](https://github.com/Wan-Video/Wan2.2)
-23. [agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
+11. [claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills)
+12. [reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)
+13. [gemini-skills](https://github.com/google-gemini/gemini-skills)
+14. [awesome-design-md](https://github.com/VoltAgent/awesome-design-md)
+15. [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)
+16. [context-mode](https://github.com/mksglu/context-mode)
+17. [plugins](https://github.com/cursor/plugins)
+18. [skills](https://github.com/wondelai/skills)
+19. [Skills](https://github.com/MengTo/Skills)
+20. [openui](https://github.com/thesysdev/openui)
+21. [claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)
+22. [unsloth](https://github.com/unslothai/unsloth)
+23. [Wan2.2](https://github.com/Wan-Video/Wan2.2)
+24. [agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
 
 ## Java
 
@@ -91,15 +92,16 @@
 8. [linkedin-skills](https://github.com/sergebulaev/linkedin-skills)
 9. [NOCA](https://github.com/NVIDIA/NOCA)
 10. [deer-flow](https://github.com/bytedance/deer-flow)
-11. [mlflow](https://github.com/mlflow/mlflow)
-12. [VoxCPM](https://github.com/OpenBMB/VoxCPM)
-13. [Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam)
-14. [warp](https://github.com/NVIDIA/warp)
-15. [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
-16. [GNM](https://github.com/google/GNM)
-17. [gs-quant](https://github.com/goldmansachs/gs-quant)
-18. [techo5-dot](https://github.com/HuskerMinion/techo5-dot)
-19. [future-agi](https://github.com/future-agi/future-agi)
+11. [ex-ussr-kinship-research](https://github.com/DenisSergeevitch/ex-ussr-kinship-research)
+12. [mlflow](https://github.com/mlflow/mlflow)
+13. [VoxCPM](https://github.com/OpenBMB/VoxCPM)
+14. [Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam)
+15. [warp](https://github.com/NVIDIA/warp)
+16. [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
+17. [GNM](https://github.com/google/GNM)
+18. [gs-quant](https://github.com/goldmansachs/gs-quant)
+19. [techo5-dot](https://github.com/HuskerMinion/techo5-dot)
+20. [future-agi](https://github.com/future-agi/future-agi)
 
 ## Go
 
@@ -126,14 +128,15 @@
 
 ## HTML
 
-1. [agent-wechat](https://github.com/thisnick/agent-wechat)
-2. [transitions.dev](https://github.com/Jakubantalik/transitions.dev)
-3. [unstructured](https://github.com/Unstructured-IO/unstructured)
-4. [pm-claude-skills](https://github.com/mohitagw15856/pm-claude-skills)
-5. [claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)
-6. [home-assistant.io](https://github.com/home-assistant/home-assistant.io)
-7. [openfoodfacts-server](https://github.com/openfoodfacts/openfoodfacts-server)
-8. [website](https://github.com/kubernetes/website)
+1. [claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills)
+2. [agent-wechat](https://github.com/thisnick/agent-wechat)
+3. [transitions.dev](https://github.com/Jakubantalik/transitions.dev)
+4. [unstructured](https://github.com/Unstructured-IO/unstructured)
+5. [pm-claude-skills](https://github.com/mohitagw15856/pm-claude-skills)
+6. [claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)
+7. [home-assistant.io](https://github.com/home-assistant/home-assistant.io)
+8. [openfoodfacts-server](https://github.com/openfoodfacts/openfoodfacts-server)
+9. [website](https://github.com/kubernetes/website)
 
 ## JavaScript
 
