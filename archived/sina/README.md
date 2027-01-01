@@ -1,6 +1,6 @@
 # 新浪热榜
 
-> 更新时间：2027-01-02 02:13:54
+> 更新时间：2027-01-02 07:42:53
 
 ## 新闻热榜
 
@@ -27,23 +27,23 @@
 
 ## 财经热榜
 
-1. [北交所就市值配售规则公开征求意见，网上申购设1万元市值门槛](https://finance.sina.com.cn/roll/2027-01-01/doc-inkhawan4397029.shtml)
-2. [中国外汇 | 朱鹤新：深化构建“四个更加”外汇管理体制机制  为加快建设金融强国贡献外汇力量](https://finance.sina.com.cn/roll/2027-01-01/doc-inkhawaq0006708.shtml)
-3. [特斯拉首次公开展示第三代人形机器人Optimus实际运行画面](https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhawas0627275.shtml)
-4. [新中国人民银行法多方面完善中央银行制度](https://finance.sina.com.cn/roll/2027-01-01/doc-inkharuu0659615.shtml)
-5. [晓数点丨券商1月金股出炉，涉及消费、半导体等领域](https://finance.sina.com.cn/roll/2027-01-01/doc-inkhcnym5444636.shtml)
-6. [博道基金董事长莫泰山展望2027：拥抱变化 A股权益投资重回阿尔法时代](https://finance.sina.com.cn/money/fund/jjrw/2027-01-01/doc-inkhawas0627139.shtml)
-7. [多部法律法规今起施行：整治“心机商标”乱象，新车禁用全隐藏式门把手](https://finance.sina.com.cn/jjxw/2027-01-01/doc-inkharus0089953.shtml)
-8. [加拿大总理回应美加征汽车关税：毫无正当理由](https://finance.sina.com.cn/world/gjcj/2027-01-01/doc-inkhawap9997958.shtml)
-9. [iPhone遭恶意攻击！苹果回应→](https://finance.sina.com.cn/wm/2027-01-01/doc-inkhamns4495643.shtml)
-10. [告别百万元定价！“抗癌针”医保支付新标准落地实施](https://finance.sina.com.cn/stock/med/2027-01-01/doc-inkhcakq0575791.shtml)
-11. [韩股2026年遭史无前例的抛售攻势 规模达262万亿韩元](https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcthi5458106.shtml)
-12. [全球央行集体“叛变”：2026，降息梦碎的加息年！](https://finance.sina.com.cn/world/2027-01-01/doc-inkhcakr5599813.shtml)
-13. [2026年造车新势力交付成绩单揭晓：零跑销售超百万辆摘销冠，“蔚小理”未达年度销量目标](https://finance.sina.com.cn/roll/2027-01-01/doc-inkhcnyk0430011.shtml)
-14. [沪指站上3600点，A股反弹能否延续？春季躁动与配置思路来了](https://finance.sina.com.cn/stock/roll/2027-01-01/doc-inkhawaq0033665.shtml)
-15. [出口飙涨超10000%！国产新爆款→](https://finance.sina.com.cn/wm/2027-01-01/doc-inkhcxqe0300918.shtml)
-16. [2026年房企成绩单出炉：4家房企销售突破2000亿元，万科掉出TOP10](https://finance.sina.com.cn/roll/2027-01-01/doc-inkhcakr5594446.shtml)
-17. [新年第一天，小米汽车上热搜！雷军发声](https://finance.sina.com.cn/jjxw/2027-01-01/doc-inkhcakk4354228.shtml)
-18. [特斯拉展示第三代擎天柱机器人：踢足球、搬沙发、分拣商品](https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhawan4401908.shtml)
-19. [1月1日美股成交额前20：美光收跌2.61% 连续第九个交易日下跌](https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkharus0044971.shtml)
-20. [晕了晕了！2026年机构大动作调仓，行业主题类ETF净流入逾2700亿元，这个题材最受资金追捧（附名单）](https://finance.sina.com.cn/roll/2027-01-01/doc-inkhcakk4350572.shtml)
+1. [大摩最新预测：2027年全球AI领域芯片融资规模将突破3500亿美元 同比暴涨135%](https://finance.sina.com.cn/stock/bxjj/2027-01-01/doc-inkhchsi9921044.shtml)
+2. [2026年美股收官，存储芯片巨头全年涨超138%](https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhawak8555853.shtml)
+3. [印巴交换囚犯与核设施清单](https://finance.sina.com.cn/world/2027-01-01/doc-inkhcnym5524719.shtml)
+4. [Sand.ai 开源 MAGI-2，总参数规模4800亿](https://finance.sina.com.cn/tech/2027-01-01/doc-inkhchsi9884385.shtml)
+5. [40克大金镯暴跌26000元，金饰价格年内跌超650元，现货黄金回撤超2000美元](https://finance.sina.com.cn/jjxw/2027-01-01/doc-inkhcthh0391597.shtml)
+6. [Meta首席AI官就失言风波向员工致歉：不认为人类“愚蠢或可被替代”](https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhamns4485267.shtml)
+7. [商务部：坚决反对美2026年网联汽车安全法案](https://finance.sina.com.cn/stock/zqgd/2027-01-01/doc-inkhcnye4198843.shtml)
+8. [美国大豆出口激增 芝加哥大豆期货料创六年来最大年度涨幅](https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhafeu4584294.shtml)
+9. [华尔街标普500年度预测大考：潮水退去，看看谁在裸泳](https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcxpy4118673.shtml)
+10. [飞天、精品茅台领涨 习酒君品四连阳古井贡古20反弹 五粮液双品齐跌青花汾青花郎走低 白酒总价三连阳告终](https://finance.sina.com.cn/chanjing/jync/2027-01-01/doc-inkhawak8562259.shtml)
+11. [高盛：中国变压器对美出口价格韧性弱于韩国，维持思源电气、华明装备、国电南瑞“买入”评级](https://finance.sina.com.cn/roll/2026-12-31/doc-inkfzyxa0878938.shtml)
+12. [现场视频！天安门广场举行新年首场升旗仪式](https://finance.sina.com.cn/jjxw/2027-01-01/doc-inkhcnyf9840630.shtml)
+13. [1月1日隔夜要闻：美股以四连跌结束2026年交易 油价大涨 国债收益率创新高](https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhamns4524933.shtml)
+14. [中国社科院重磅发声！琉球主权地位长期未定，日本这下坐不住了？](https://finance.sina.com.cn/wm/2027-01-01/doc-inkhafeu4555152.shtml)
+15. [商务部：坚决反对美2026年网联汽车安全法案，将适时公布反制措施](https://finance.sina.com.cn/wm/2027-01-01/doc-inkhchsh4308688.shtml)
+16. [2027年趋势一览 AI、能源、消费、汽车、私募有这些标的值得关注](https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnym5518439.shtml)
+17. [跨年夜，已故游本昌账号突然更新，网友刷屏怀念](https://finance.sina.com.cn/wm/2027-01-01/doc-inkhcnye4200827.shtml)
+18. [恒大地产集团破产！](https://finance.sina.com.cn/wm/2027-01-01/doc-inkhcakh8463346.shtml)
+19. [特朗普宣布将加拿大汽车关税提高至35%，加拿大政府警告将采取反制措施](https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnyf9816728.shtml)
+20. [原油：油价年末再度飙升 供应过剩预期面临地缘政治风险的考验](https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkharuu0626214.shtml)
