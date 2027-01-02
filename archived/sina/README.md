@@ -1,6 +1,6 @@
 # 新浪热榜
 
-> 更新时间：2027-01-02 07:42:53
+> 更新时间：2027-01-02 11:43:17
 
 ## 新闻热榜
 
@@ -27,23 +27,23 @@
 
 ## 财经热榜
 
-1. [大摩最新预测：2027年全球AI领域芯片融资规模将突破3500亿美元 同比暴涨135%](https://finance.sina.com.cn/stock/bxjj/2027-01-01/doc-inkhchsi9921044.shtml)
-2. [2026年美股收官，存储芯片巨头全年涨超138%](https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhawak8555853.shtml)
-3. [印巴交换囚犯与核设施清单](https://finance.sina.com.cn/world/2027-01-01/doc-inkhcnym5524719.shtml)
-4. [Sand.ai 开源 MAGI-2，总参数规模4800亿](https://finance.sina.com.cn/tech/2027-01-01/doc-inkhchsi9884385.shtml)
-5. [40克大金镯暴跌26000元，金饰价格年内跌超650元，现货黄金回撤超2000美元](https://finance.sina.com.cn/jjxw/2027-01-01/doc-inkhcthh0391597.shtml)
-6. [Meta首席AI官就失言风波向员工致歉：不认为人类“愚蠢或可被替代”](https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhamns4485267.shtml)
-7. [商务部：坚决反对美2026年网联汽车安全法案](https://finance.sina.com.cn/stock/zqgd/2027-01-01/doc-inkhcnye4198843.shtml)
-8. [美国大豆出口激增 芝加哥大豆期货料创六年来最大年度涨幅](https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhafeu4584294.shtml)
-9. [华尔街标普500年度预测大考：潮水退去，看看谁在裸泳](https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcxpy4118673.shtml)
-10. [飞天、精品茅台领涨 习酒君品四连阳古井贡古20反弹 五粮液双品齐跌青花汾青花郎走低 白酒总价三连阳告终](https://finance.sina.com.cn/chanjing/jync/2027-01-01/doc-inkhawak8562259.shtml)
-11. [高盛：中国变压器对美出口价格韧性弱于韩国，维持思源电气、华明装备、国电南瑞“买入”评级](https://finance.sina.com.cn/roll/2026-12-31/doc-inkfzyxa0878938.shtml)
-12. [现场视频！天安门广场举行新年首场升旗仪式](https://finance.sina.com.cn/jjxw/2027-01-01/doc-inkhcnyf9840630.shtml)
-13. [1月1日隔夜要闻：美股以四连跌结束2026年交易 油价大涨 国债收益率创新高](https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhamns4524933.shtml)
-14. [中国社科院重磅发声！琉球主权地位长期未定，日本这下坐不住了？](https://finance.sina.com.cn/wm/2027-01-01/doc-inkhafeu4555152.shtml)
-15. [商务部：坚决反对美2026年网联汽车安全法案，将适时公布反制措施](https://finance.sina.com.cn/wm/2027-01-01/doc-inkhchsh4308688.shtml)
-16. [2027年趋势一览 AI、能源、消费、汽车、私募有这些标的值得关注](https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnym5518439.shtml)
-17. [跨年夜，已故游本昌账号突然更新，网友刷屏怀念](https://finance.sina.com.cn/wm/2027-01-01/doc-inkhcnye4200827.shtml)
-18. [恒大地产集团破产！](https://finance.sina.com.cn/wm/2027-01-01/doc-inkhcakh8463346.shtml)
-19. [特朗普宣布将加拿大汽车关税提高至35%，加拿大政府警告将采取反制措施](https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnyf9816728.shtml)
-20. [原油：油价年末再度飙升 供应过剩预期面临地缘政治风险的考验](https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkharuu0626214.shtml)
+1. [特朗普发表声明证实对伊朗发动新一轮打击](https://finance.sina.com.cn/stock/usstock/c/2027-01-02/doc-inkheyzn3765910.shtml)
+2. [刚刚，美伊战事升级！国际油价大幅飙升](https://finance.sina.com.cn/stock/2027-01-02/doc-inkheyzn3769189.shtml)
+3. [消息人士：以色列试图刺杀伊朗最高领袖穆杰塔巴·哈梅内伊](https://finance.sina.com.cn/world/2027-01-02/doc-inkheyzt5040608.shtml)
+4. [冲突进一步重大升级！特朗普下令发动袭击，伊朗发射导弹回应，以色列全境拉响警报](https://finance.sina.com.cn/world/2027-01-02/doc-inkheyzr9978373.shtml)
+5. [美媒称美军对伊朗使用“炸弹之母”](https://finance.sina.com.cn/world/2027-01-02/doc-inkhffip9902928.shtml)
+6. [利空突袭！英伟达、英特尔、SK海力士、闪迪，直线跳水！美军使用GBU-43炸弹，伊朗果断回击](https://finance.sina.com.cn/stock/2027-01-02/doc-inkhffir4980898.shtml)
+7. [报道：美国和以色列对伊朗发动大规模打击](https://finance.sina.com.cn/stock/usstock/c/2027-01-02/doc-inkheyzp9373544.shtml)
+8. [美国和以色列再度空袭伊朗 中东局势升级威胁全球经济](https://finance.sina.com.cn/world/2027-01-02/doc-inkheyzr9980613.shtml)
+9. [AI网络攻击席卷美国政府系统！已有五州宣布进入紧急状态](https://finance.sina.com.cn/stock/t/2027-01-02/doc-inkhekcy0197782.shtml)
+10. [报道：特朗普下令对伊朗发动新一轮打击，战事持续10个月后再度升级](https://finance.sina.com.cn/stock/usstock/c/2027-01-02/doc-inkheyzt5007158.shtml)
+11. [古巴承认在遭美国轰炸的设施内制造“防御性”无人机](https://finance.sina.com.cn/stock/usstock/c/2027-01-02/doc-inkheqmx5141798.shtml)
+12. [A股业绩利好，最高预增340%](https://finance.sina.com.cn/stock/2027-01-02/doc-inkhffip9886283.shtml)
+13. [美国民主党称将设法阻止特朗普升级对伊战争 议员拟提弹劾案](https://finance.sina.com.cn/world/2027-01-02/doc-inkhffim9323617.shtml)
+14. [美以袭击伊朗预计将持续3至7天，B-1轰炸机等数十架美军机空袭伊朗，伊朗：已展开毁灭性果断回击](https://finance.sina.com.cn/stock/marketresearch/2027-01-02/doc-inkhffim9279361.shtml)
+15. [特朗普在美国元旦伊朗问题会议前与以色列总理艾森科特通话](https://finance.sina.com.cn/stock/usstock/c/2027-01-02/doc-inkheqmx5144409.shtml)
+16. [特朗普提高汽车关税，卡尼面临新的贸易困境](https://finance.sina.com.cn/stock/usstock/c/2027-01-02/doc-inkhekcy0198319.shtml)
+17. [四个全国优秀县委书记塌了3个：评优金身，为何成了贪腐遮羞布？](https://finance.sina.com.cn/wm/2027-01-02/doc-inkhffip9873514.shtml)
+18. [伊朗宣布关闭领空！特朗普，发表声明](https://finance.sina.com.cn/jjxw/2027-01-02/doc-inkhffit0776668.shtml)
+19. [报道：美国准备对古巴发动可能的第二轮打击，重申全面要求](https://finance.sina.com.cn/stock/usstock/c/2027-01-02/doc-inkheutu0054564.shtml)
+20. [突发！原油暗盘，直线拉升！特朗普下令，对伊朗发动新一轮大规模空袭，伊朗多地传出爆炸声](https://finance.sina.com.cn/world/2027-01-02/doc-inkheyzn3762888.shtml)

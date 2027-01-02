@@ -1,29 +1,29 @@
 # 博客园热榜
 
-> 更新时间：2027-01-02 07:42:48
+> 更新时间：2027-01-02 11:43:07
 
 ## 最新帖子
 
-1. [Crawlab 开源版归档之后，我们用 .NET 11 手搓了企业级分布式爬虫底座 Maguire V7](https://www.cnblogs.com/NOBB2333/p/24140146)
-2. [如何使用three.js/WebGL实现3D医院导览 之 诊区定位与跨楼层路线](https://www.cnblogs.com/yeyunfei/p/23647047/threejs-webgl-3d-hospital-01)
-3. [【Azure 服务】什么是Azure Microsoft Entra ID？](https://www.cnblogs.com/lulight/p/24140022)
-4. [RAG 的 7 个步骤，从数据源到带出处的回答](https://www.cnblogs.com/wang_yb/p/24139784)
-5. [检索增强生成（RAG）的关键技术和思想](https://www.cnblogs.com/iris-water/p/24139500)
-6. [别再把 Git 当网盘：一个项目负责人的团队协作全流程](https://www.cnblogs.com/onlybwj/p/24139225)
-7. [教程 03：开源 .NET RPC 框架 Vane.Rpc 的参数怎么传——被「请求正文为空」骗走的两小时](https://www.cnblogs.com/netcasewqs/p/24138672)
-8. [AI 智能体开发从零到企业实战（第 12 篇）：Prompt Engineering 提示词工程——如何让 AI 更准确地理解你的指令？](https://www.cnblogs.com/sun-10387834/p/24084439)
-9. [GPT、Claude、Gemini 和 DeepSeek，程序员到底该用哪个？](https://www.cnblogs.com/data-magnifier/p/24137878)
-10. [MQTT 消息可靠性 | 窗口从 16 调到 256，P99 反而更差：积压只是换了个地方排队](https://www.cnblogs.com/hugogoos/p/24059889)
-11. [教程 02：开源 .NET RPC 框架 Vane.Rpc 的契约放哪儿——改个名字就坏了，怎么改才不炸](https://www.cnblogs.com/netcasewqs/p/24135009)
-12. [800 克的机器人会自己站起来，microduck 把步态交给了策略](https://www.cnblogs.com/codernavcom/p/24134996)
-13. [AScript正式发布A3模板](https://www.cnblogs.com/rockey627/p/24134981)
-14. [[开源项目] SimdDrawing 是 .NET 的纯托管中文文字与二维矢量图形绘制库，支持 Native AOT，全程不使用 Skia、ImageSharp、FreeType、GDI+ 等原生库](https://www.cnblogs.com/yhuse/p/24134727/SimdDrawing)
-15. [2026 年终总结：从自己写代码，到指挥一群 AI 干活](https://www.cnblogs.com/chaogex/p/24134422)
-16. [开发业务 Agent，是自己搭一套，还是在 Coding Agent 上扩展？](https://www.cnblogs.com/Qiniu-developer/p/24133768)
-17. [使用 NVIDIA NOCA 搭建一个可回放的桌面 Agent](https://www.cnblogs.com/zhanggaoxing/p/24131758)
-18. [Agent 模式下，你和代码还有联系吗？](https://www.cnblogs.com/Zhang-Xiang/p/24130909)
-19. [安全防护：一文读懂 Microsoft 365 SSO](https://www.cnblogs.com/bgyb/p/24101395)
-20. [装上就能用：Vane.Rpc 从 NuGet 到第一次远程调用](https://www.cnblogs.com/netcasewqs/p/24129485)
+1. [Vibe Coding 实战经验总结：五条开发线的交叉复盘](https://www.cnblogs.com/zhenl/p/24143070)
+2. [kindle KOReader导出高亮笔记到印象笔记（yinxiang.com)](https://www.cnblogs.com/lovemiffy/p/24142814)
+3. [教程 04：开源 .NET RPC 框架 Vane.Rpc 的超时、取消与重试——谁在掐表，掐的是哪一段](https://www.cnblogs.com/netcasewqs/p/24138757)
+4. [Crawlab 开源版归档之后，我们用 .NET 11 手搓了企业级分布式爬虫底座 Maguire V7](https://www.cnblogs.com/NOBB2333/p/24140146)
+5. [如何使用three.js/WebGL实现3D医院导览 之 诊区定位与跨楼层路线](https://www.cnblogs.com/yeyunfei/p/23647047/threejs-webgl-3d-hospital-01)
+6. [【Azure 服务】什么是Azure Microsoft Entra ID？](https://www.cnblogs.com/lulight/p/24140022)
+7. [RAG 的 7 个步骤，从数据源到带出处的回答](https://www.cnblogs.com/wang_yb/p/24139784)
+8. [检索增强生成（RAG）的关键技术和思想](https://www.cnblogs.com/iris-water/p/24139500)
+9. [别再把 Git 当网盘：一个项目负责人的团队协作全流程](https://www.cnblogs.com/onlybwj/p/24139225)
+10. [教程 03：开源 .NET RPC 框架 Vane.Rpc 的参数怎么传——被「请求正文为空」骗走的两小时](https://www.cnblogs.com/netcasewqs/p/24138672)
+11. [AI 智能体开发从零到企业实战（第 12 篇）：Prompt Engineering 提示词工程——如何让 AI 更准确地理解你的指令？](https://www.cnblogs.com/sun-10387834/p/24084439)
+12. [GPT、Claude、Gemini 和 DeepSeek，程序员到底该用哪个？](https://www.cnblogs.com/data-magnifier/p/24137878)
+13. [MQTT 消息可靠性 | 窗口从 16 调到 256，P99 反而更差：积压只是换了个地方排队](https://www.cnblogs.com/hugogoos/p/24059889)
+14. [教程 02：开源 .NET RPC 框架 Vane.Rpc 的契约放哪儿——改个名字就坏了，怎么改才不炸](https://www.cnblogs.com/netcasewqs/p/24135009)
+15. [800 克的机器人会自己站起来，microduck 把步态交给了策略](https://www.cnblogs.com/codernavcom/p/24134996)
+16. [AScript正式发布A3模板](https://www.cnblogs.com/rockey627/p/24134981)
+17. [[开源项目] SimdDrawing 是 .NET 的纯托管中文文字与二维矢量图形绘制库，支持 Native AOT，全程不使用 Skia、ImageSharp、FreeType、GDI+ 等原生库](https://www.cnblogs.com/yhuse/p/24134727/SimdDrawing)
+18. [2026 年终总结：从自己写代码，到指挥一群 AI 干活](https://www.cnblogs.com/chaogex/p/24134422)
+19. [开发业务 Agent，是自己搭一套，还是在 Coding Agent 上扩展？](https://www.cnblogs.com/Qiniu-developer/p/24133768)
+20. [使用 NVIDIA NOCA 搭建一个可回放的桌面 Agent](https://www.cnblogs.com/zhanggaoxing/p/24131758)
 
 ## 精华帖子
 
@@ -50,9 +50,9 @@
 
 ## 48 小时阅读排行
 
-1. [Java 的成功成了 AI 时代的包袱，C# 又如何？](https://www.cnblogs.com/shanyou/p/24126966)
-2. [2026年度总结](https://www.cnblogs.com/ztn195/p/24111672)
-3. [Agent 模式下，你和代码还有联系吗？](https://www.cnblogs.com/Zhang-Xiang/p/24130909)
-4. [最近爆火的Skydive的平替Opensky的翻车体验](https://www.cnblogs.com/zhangs1986/p/24124449)
-5. [Git 分支模型与协作规范](https://www.cnblogs.com/codigger/p/24128156)
-6. [2026 年终总结：从自己写代码，到指挥一群 AI 干活](https://www.cnblogs.com/chaogex/p/24134422)
+1. [Agent 模式下，你和代码还有联系吗？](https://www.cnblogs.com/Zhang-Xiang/p/24130909)
+2. [2026 年终总结：从自己写代码，到指挥一群 AI 干活](https://www.cnblogs.com/chaogex/p/24134422)
+3. [使用 NVIDIA NOCA 搭建一个可回放的桌面 Agent](https://www.cnblogs.com/zhanggaoxing/p/24131758)
+4. [[开源项目] SimdDrawing 是 .NET 的纯托管中文文字与二维矢量图形绘制库，支持 Native AOT，全程不使用 Skia、ImageSharp、FreeType、GDI+ 等原生库](https://www.cnblogs.com/yhuse/p/24134727/SimdDrawing)
+5. [GPT、Claude、Gemini 和 DeepSeek，程序员到底该用哪个？](https://www.cnblogs.com/data-magnifier/p/24137878)
+6. [开发业务 Agent，是自己搭一套，还是在 Coding Agent 上扩展？](https://www.cnblogs.com/Qiniu-developer/p/24133768)

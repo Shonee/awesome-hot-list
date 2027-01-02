@@ -1,6 +1,6 @@
 # 游民星空热榜
 
-> 更新时间：2027-01-02 07:42:53
+> 更新时间：2027-01-02 11:43:15
 
 ## 热点资讯排行
 
@@ -14,8 +14,8 @@
 8. [程序员借助Astra GPT-6开发网页小游戏模拟身材模型](https://www.gamersky.com/news/202612/2283413.shtml)
 9. [挑眉哥太大方！把女友做成魅魔Boss免费给大家打](https://www.gamersky.com/news/202612/2283775.shtml)
 10. [《漫威争锋》白皇后MOD](https://www.gamersky.com/news/202612/2282498.shtml)
-11. [网传Steam或改退款规则！取代](https://www.gamersky.com/news/202612/2280968.shtml)
-12. [《最后生还者3》新爆料2028年推出！主角不是艾莉](https://www.gamersky.com/news/202612/2282764.shtml)
-13. [女coser上台被批太胖！体型不还原不配cos？](https://www.gamersky.com/news/202701/2284191.shtml)
+11. [女coser上台被批太胖！体型不还原不配cos？](https://www.gamersky.com/news/202701/2284191.shtml)
+12. [网传Steam或改退款规则！取代](https://www.gamersky.com/news/202612/2280968.shtml)
+13. [《最后生还者3》新爆料2028年推出！主角不是艾莉](https://www.gamersky.com/news/202612/2282764.shtml)
 14. [情敌见面！给他爱6女主竟能杀曼迪 警告离她男人远点](https://www.gamersky.com/news/202612/2280661.shtml)
 15. [Opus仅7小时做出狙击游戏！画面惊艳 质感直逼3A](https://www.gamersky.com/news/202612/2280947.shtml)
