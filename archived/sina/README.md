@@ -1,6 +1,6 @@
 # 新浪热榜
 
-> 更新时间：2027-01-02 11:43:17
+> 更新时间：2027-01-02 18:52:32
 
 ## 新闻热榜
 
@@ -28,22 +28,22 @@
 ## 财经热榜
 
 1. [特朗普发表声明证实对伊朗发动新一轮打击](https://finance.sina.com.cn/stock/usstock/c/2027-01-02/doc-inkheyzn3765910.shtml)
-2. [刚刚，美伊战事升级！国际油价大幅飙升](https://finance.sina.com.cn/stock/2027-01-02/doc-inkheyzn3769189.shtml)
-3. [消息人士：以色列试图刺杀伊朗最高领袖穆杰塔巴·哈梅内伊](https://finance.sina.com.cn/world/2027-01-02/doc-inkheyzt5040608.shtml)
-4. [冲突进一步重大升级！特朗普下令发动袭击，伊朗发射导弹回应，以色列全境拉响警报](https://finance.sina.com.cn/world/2027-01-02/doc-inkheyzr9978373.shtml)
-5. [美媒称美军对伊朗使用“炸弹之母”](https://finance.sina.com.cn/world/2027-01-02/doc-inkhffip9902928.shtml)
-6. [利空突袭！英伟达、英特尔、SK海力士、闪迪，直线跳水！美军使用GBU-43炸弹，伊朗果断回击](https://finance.sina.com.cn/stock/2027-01-02/doc-inkhffir4980898.shtml)
-7. [报道：美国和以色列对伊朗发动大规模打击](https://finance.sina.com.cn/stock/usstock/c/2027-01-02/doc-inkheyzp9373544.shtml)
-8. [美国和以色列再度空袭伊朗 中东局势升级威胁全球经济](https://finance.sina.com.cn/world/2027-01-02/doc-inkheyzr9980613.shtml)
-9. [AI网络攻击席卷美国政府系统！已有五州宣布进入紧急状态](https://finance.sina.com.cn/stock/t/2027-01-02/doc-inkhekcy0197782.shtml)
-10. [报道：特朗普下令对伊朗发动新一轮打击，战事持续10个月后再度升级](https://finance.sina.com.cn/stock/usstock/c/2027-01-02/doc-inkheyzt5007158.shtml)
-11. [古巴承认在遭美国轰炸的设施内制造“防御性”无人机](https://finance.sina.com.cn/stock/usstock/c/2027-01-02/doc-inkheqmx5141798.shtml)
+2. [利空突袭！英伟达、英特尔、SK海力士、闪迪，直线跳水！美军使用GBU-43炸弹，伊朗果断回击](https://finance.sina.com.cn/stock/2027-01-02/doc-inkhffir4980898.shtml)
+3. [刚刚，美伊战事升级！国际油价大幅飙升](https://finance.sina.com.cn/stock/2027-01-02/doc-inkheyzn3769189.shtml)
+4. [美以再袭伊朗：有何图谋？为何现在？](https://finance.sina.com.cn/world/2027-01-02/doc-inkhfmrm9837913.shtml)
+5. [消息人士：以色列试图刺杀伊朗最高领袖穆杰塔巴·哈梅内伊](https://finance.sina.com.cn/world/2027-01-02/doc-inkheyzt5040608.shtml)
+6. [美媒称美军对伊朗使用“炸弹之母”](https://finance.sina.com.cn/world/2027-01-02/doc-inkhffip9902928.shtml)
+7. [冲突进一步重大升级！特朗普下令发动袭击，伊朗发射导弹回应，以色列全境拉响警报](https://finance.sina.com.cn/world/2027-01-02/doc-inkheyzr9978373.shtml)
+8. [不只是穆杰塔巴·哈梅内伊，美以还以哪些伊朗高层官员为目标？](https://finance.sina.com.cn/world/2027-01-02/doc-inkhfrxf9183131.shtml)
+9. [美以袭击伊朗预计将持续3至7天，B-1轰炸机等数十架美军机空袭伊朗，伊朗：已展开毁灭性果断回击](https://finance.sina.com.cn/stock/marketresearch/2027-01-02/doc-inkhffim9279361.shtml)
+10. [阿里·巴盖里身亡](https://finance.sina.com.cn/wm/2027-01-02/doc-inkhfrxf9179297.shtml)
+11. [国产芯片，大单来了](https://finance.sina.com.cn/stock/t/2027-01-02/doc-inkhffit0810955.shtml)
 12. [A股业绩利好，最高预增340%](https://finance.sina.com.cn/stock/2027-01-02/doc-inkhffip9886283.shtml)
-13. [美国民主党称将设法阻止特朗普升级对伊战争 议员拟提弹劾案](https://finance.sina.com.cn/world/2027-01-02/doc-inkhffim9323617.shtml)
-14. [美以袭击伊朗预计将持续3至7天，B-1轰炸机等数十架美军机空袭伊朗，伊朗：已展开毁灭性果断回击](https://finance.sina.com.cn/stock/marketresearch/2027-01-02/doc-inkhffim9279361.shtml)
-15. [特朗普在美国元旦伊朗问题会议前与以色列总理艾森科特通话](https://finance.sina.com.cn/stock/usstock/c/2027-01-02/doc-inkheqmx5144409.shtml)
-16. [特朗普提高汽车关税，卡尼面临新的贸易困境](https://finance.sina.com.cn/stock/usstock/c/2027-01-02/doc-inkhekcy0198319.shtml)
-17. [四个全国优秀县委书记塌了3个：评优金身，为何成了贪腐遮羞布？](https://finance.sina.com.cn/wm/2027-01-02/doc-inkhffip9873514.shtml)
-18. [伊朗宣布关闭领空！特朗普，发表声明](https://finance.sina.com.cn/jjxw/2027-01-02/doc-inkhffit0776668.shtml)
-19. [报道：美国准备对古巴发动可能的第二轮打击，重申全面要求](https://finance.sina.com.cn/stock/usstock/c/2027-01-02/doc-inkheutu0054564.shtml)
-20. [突发！原油暗盘，直线拉升！特朗普下令，对伊朗发动新一轮大规模空袭，伊朗多地传出爆炸声](https://finance.sina.com.cn/world/2027-01-02/doc-inkheyzn3762888.shtml)
+13. [一文读懂丨更多细节披露 美战机长途奔袭重击伊朗](https://finance.sina.com.cn/roll/2027-01-02/doc-inkhfrxf9225934.shtml)
+14. [AI网络攻击席卷美国政府系统！已有五州宣布进入紧急状态](https://finance.sina.com.cn/stock/t/2027-01-02/doc-inkhekcy0197782.shtml)
+15. [伊朗宣布关闭领空！特朗普，发表声明](https://finance.sina.com.cn/jjxw/2027-01-02/doc-inkhffit0776668.shtml)
+16. [美国和以色列再度空袭伊朗 中东局势升级威胁全球经济](https://finance.sina.com.cn/world/2027-01-02/doc-inkheyzr9980613.shtml)
+17. [美国民主党称将设法阻止特朗普升级对伊战争 议员拟提弹劾案](https://finance.sina.com.cn/world/2027-01-02/doc-inkhffim9323617.shtml)
+18. [报道：美国和以色列对伊朗发动大规模打击](https://finance.sina.com.cn/stock/usstock/c/2027-01-02/doc-inkheyzp9373544.shtml)
+19. [报道：特朗普下令对伊朗发动新一轮打击，战事持续10个月后再度升级](https://finance.sina.com.cn/stock/usstock/c/2027-01-02/doc-inkheyzt5007158.shtml)
+20. [遭美军巨型炸弹打击的岛屿，曾卷入过往美伊争端](https://finance.sina.com.cn/world/2027-01-02/doc-inkhfrxm4805726.shtml)
